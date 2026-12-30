@@ -18,6 +18,8 @@ export interface SubjectMeta {
   description: Record<Locale, string>;
   searchPlaceholder?: Record<Locale, string>;
   cardGeneralFormLabel?: Record<Locale, string>;
+  rootSubtitle?: Record<Locale, string>;
+  textbookAttribution?: Record<Locale, string>;
   plannedModules?: Record<Locale, string[]>;
 }
 

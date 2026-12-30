@@ -202,6 +202,8 @@ export const App: React.FC = () => {
               hasContinuation={Boolean(activeSubject.hasContinuation)}
               subjectAccent={activeSubject.accentColor}
               subjectTitle={activeSubject.title[locale]}
+              subjectSubtitle={activeSubject.rootSubtitle?.[locale]}
+              textbookAttribution={activeSubject.textbookAttribution?.[locale]}
               branches={courseData.branches}
               topicsByBranch={courseData.topicsByBranch}
               strings={effectiveStrings}

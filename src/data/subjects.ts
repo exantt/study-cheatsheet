@@ -57,6 +57,16 @@ export const SUBJECTS: SubjectMeta[] = [
       tr: 'Temel Formül',
       ru: 'Основная формула',
     },
+    rootSubtitle: {
+      en: 'Thermodynamics I · 6 parts · 26 topics · 149 examples & problems',
+      tr: 'Termodinamik I · 6 bölüm · 26 konu · 149 örnek ve problem',
+      ru: 'Термодинамика I · 6 разделов · 26 тем · 149 примеров и задач',
+    },
+    textbookAttribution: {
+      en: 'Based on "Mühendisler İçin Termodinamiğin Esasları, Vol. 1" — R. Yamankaradeniz et al.',
+      tr: 'Kaynak: "Mühendisler İçin Termodinamiğin Esasları — Cilt 1", R. Yamankaradeniz ve ark.',
+      ru: 'На основе учебника «Mühendisler İçin Termodinamiğin Esasları, Cilt 1» (Р. Яманкарадениз и др.)',
+    },
   },
 ];
 

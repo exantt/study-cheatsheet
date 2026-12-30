@@ -6,7 +6,7 @@ import React, {
   useRef,
   useState,
 } from 'react';
-import { Maximize2, Minus, Plus } from 'lucide-react';
+import { BookOpen, Maximize2, Minus, Plus } from 'lucide-react';
 import type { Branch, BranchId, FlowchartLayout, Locale, Topic, UIStrings } from '../types/course';
 import { TopicCard } from './TopicCard';
 
@@ -21,6 +21,8 @@ interface FlowchartCanvasProps {
   hasContinuation?: boolean;
   subjectAccent?: string;
   subjectTitle?: string;
+  subjectSubtitle?: string;
+  textbookAttribution?: string;
   branches: Branch[];
   topicsByBranch: Record<BranchId, Topic[]>;
   strings: UIStrings;
@@ -58,6 +60,8 @@ export const FlowchartCanvas = forwardRef<FlowchartCanvasHandle, FlowchartCanvas
       hasContinuation = false,
       subjectAccent,
       subjectTitle,
+      subjectSubtitle,
+      textbookAttribution,
       branches,
       topicsByBranch,
       strings,
@@ -644,6 +648,21 @@ export const FlowchartCanvas = forwardRef<FlowchartCanvasHandle, FlowchartCanvas
         <div ref={viewportRef} className="canvas-viewport">
           {layout === 'sequence' ? (
             <div ref={treeRef} className="flowchart-tree flowchart-tree--sequence">
+              <div className="flowchart-root flowchart-root--sequence">
+                <div className="root-node">
+                  <h1 className="root-node__title">{subjectTitle ?? strings.rootNodeTitle}</h1>
+                  <p className="root-node__subtitle">
+                    {subjectSubtitle ?? strings.rootNodeSubtitle}
+                  </p>
+                  {textbookAttribution && (
+                    <p className="root-node__source">
+                      <BookOpen size={13} aria-hidden="true" />
+                      <span>{textbookAttribution}</span>
+                    </p>
+                  )}
+                </div>
+              </div>
+
               <div className="flowchart-sequence">
                 {branches.map((branch, idx) => {
                   const branchTopics = topicsByBranch[branch.id] ?? [];
@@ -770,6 +789,12 @@ export const FlowchartCanvas = forwardRef<FlowchartCanvasHandle, FlowchartCanvas
                 <div className="root-node">
                   <h1 className="root-node__title">{strings.rootNodeTitle}</h1>
                   <p className="root-node__subtitle">{strings.rootNodeSubtitle}</p>
+                  {textbookAttribution && (
+                    <p className="root-node__source">
+                      <BookOpen size={13} aria-hidden="true" />
+                      <span>{textbookAttribution}</span>
+                    </p>
+                  )}
                 </div>
                 <div className="root-stem" aria-hidden="true" />
               </div>

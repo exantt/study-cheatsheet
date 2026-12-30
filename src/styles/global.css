@@ -670,6 +670,27 @@ input:focus-visible {
   letter-spacing: 0.01em;
 }
 
+.root-node__source {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin: 10px auto 0;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--bg-recessed);
+  border: 1px solid var(--border-subtle);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  line-height: 1.35;
+}
+
+.root-node__source svg {
+  color: var(--subject-accent, var(--accent));
+  flex-shrink: 0;
+}
+
 .root-stem {
   width: 2px;
   height: 36px;
@@ -772,8 +793,25 @@ input:focus-visible {
 
 /* Sequential horizontal chain layout (Thermodynamics sketch) */
 .flowchart-tree--sequence {
-  align-items: flex-start;
-  padding: 28px 40px 56px;
+  align-items: center;
+  padding: 20px 40px 56px;
+}
+
+.flowchart-root--sequence {
+  margin-bottom: 34px;
+}
+
+@media (max-width: 767px) {
+  .flowchart-root--sequence {
+    align-self: flex-start;
+    margin-left: 16px;
+    margin-bottom: 24px;
+  }
+
+  .flowchart-root--sequence .root-node {
+    padding: 18px 24px;
+    max-width: 480px;
+  }
 }
 
 .flowchart-sequence {
