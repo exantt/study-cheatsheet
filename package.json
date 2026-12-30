@@ -1,9 +1,9 @@
 {
-  "name": "difeq-cheat-sheet",
+  "name": "study-cheatsheet",
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "Interactive flowchart cheat sheet for an undergraduate Differential Equations course.",
+  "description": "Interactive flowchart study cheat sheets for university courses (starting with Differential Equations).",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",

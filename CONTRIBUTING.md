@@ -1,6 +1,6 @@
 # Contributing
 
-Thank you for helping expand the Differential Equations Interactive Cheat Sheet! All code, identifiers, and documentation in this repository are maintained in English.
+Thank you for helping expand the Study Cheatsheet! All code, identifiers, and documentation in this repository are maintained in English.
 
 ## Adding a Worked Lecture Example
 

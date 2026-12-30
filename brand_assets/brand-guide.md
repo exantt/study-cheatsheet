@@ -1,4 +1,4 @@
-# Brand & Design Guide — Differential Equations Cheat Sheet
+# Brand & Design Guide — Study Cheatsheet
 
 ## Identity
 An academic white-paper interactive cheat sheet for a university Differential Equations course. The visual tone prioritizes calm readability, mathematical precision, and fast visual navigation across an orthogonal taxonomy diagram.

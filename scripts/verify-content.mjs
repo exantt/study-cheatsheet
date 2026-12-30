@@ -12,7 +12,7 @@ const require = createRequire(path.join(projectRoot, 'package.json'));
 const katex = require('katex');
 const esbuild = require('esbuild');
 
-const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), 'difeq-verify-'));
+const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), 'study-cheatsheet-verify-'));
 const locales = ['en', 'tr', 'ru'];
 const CYRILLIC_RE = /[А-Яа-яЁё]/;
 

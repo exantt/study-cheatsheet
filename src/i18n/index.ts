@@ -5,7 +5,8 @@ import { tr } from './tr';
 
 export const DEFAULT_LOCALE: Locale = 'en';
 
-const STORAGE_KEY = 'difeq-locale';
+const STORAGE_KEY = 'study-cheatsheet-locale';
+const LEGACY_STORAGE_KEY = 'difeq-locale';
 
 export interface LocaleMeta {
   code: Locale;
@@ -33,6 +34,11 @@ export function getInitialLocale(): Locale {
   try {
     const saved = window.localStorage.getItem(STORAGE_KEY);
     if (isValidLocale(saved)) return saved;
+    const legacy = window.localStorage.getItem(LEGACY_STORAGE_KEY);
+    if (isValidLocale(legacy)) {
+      window.localStorage.setItem(STORAGE_KEY, legacy);
+      return legacy;
+    }
   } catch {
     // Ignore storage access errors (private browsing / sandboxed iframes)
   }

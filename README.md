@@ -1,11 +1,11 @@
-# Interactive University Cheat Sheets (Differential Equations)
+# Study Cheatsheet — Interactive University Cheat Sheets
 
 An interactive flowchart-based study cheat sheet built with **React 18 + TypeScript + Vite 6 + KaTeX**. It currently covers a full undergraduate **Differential Equations** course (Lectures 1–14, 5 branches, 28 topics with deep beginner-friendly theory, and 222 worked examples) in **3 languages**: **English (`en`, default)**, **Turkish (`tr`)**, and **Russian (`ru`)**.
 
 This repository is now a **standalone project** designed to evolve into a **multi-subject university cheat sheet platform** (reusing the same flowchart canvas, theory modal, KaTeX renderer, and i18n architecture for additional courses).
 
-- **Live Site:** https://exantt.github.io/difeq-cheatsheet/
-- **Repository:** https://github.com/exantt/difeq-cheatsheet
+- **Live Site:** https://exantt.github.io/study-cheatsheet/
+- **Repository:** https://github.com/exantt/study-cheatsheet
 
 ---
 
@@ -35,7 +35,7 @@ npm run preview   # Preview built dist/ locally
   - Desktop initial load fits horizontally across all 5 columns anchored near the top (~`71%` at `1440×900`).
   - Floating bottom-right toolbar (`−`, `%` reset to `100%`, `+`, `Fit all`) and keyboard shortcuts (`+` / `-` / `0`).
 - **Full Localization (`EN` / `TR` / `RU`):**
-  - Default language is **English (`en`)**; choice persists in `localStorage['difeq-locale']`.
+  - Default language is **English (`en`)**; choice persists in `localStorage['study-cheatsheet-locale']`.
   - 3-position segmented switcher (`EN | TR | RU`) in both the floating top bar **and** inside the open topic modal header (live in-place translation without closing the modal).
   - Non-default course bundles (`tr`, `ru`) are lazy-loaded and code-split automatically by Vite.
   - Secondary English course terms are shown underneath titles in `TR` and `RU`, and automatically hidden in `EN` mode to avoid duplication.
@@ -48,7 +48,7 @@ npm run preview   # Preview built dist/ locally
 ## Project Structure
 
 ```text
-difeq-cheatsheet/
+study-cheatsheet/
 ├── .github/workflows/deploy.yml   # GitHub Pages CI/CD (push to main)
 ├── brand_assets/brand-guide.md    # Design tokens, typography, shadows & motion rules
 ├── scripts/
@@ -175,8 +175,8 @@ The UI components (`FlowchartCanvas`, `TopicCard`, `TheoryModal`, `MathText`, `T
    - Update URL hash routing to `#<subjectId>/topic/<topicId>` while keeping a backwards-compatible fallback for legacy `#topic/<id>` links pointing to `difeq`.
 4. **Extend Content Verification:**
    - Update `scripts/verify-content.mjs` to iterate over every registered subject and locale.
-5. **Update Deployment Naming (optional):**
-   - Because `vite.config.ts` uses `base: './'`, renaming the GitHub repo later works automatically with zero config changes.
+5. **Deployment Hosting:**
+   - Because `vite.config.ts` uses `base: './'`, GitHub Pages subpath hosting works seamlessly without extra config.
 
 ---
 
@@ -188,7 +188,7 @@ The UI components (`FlowchartCanvas`, `TopicCard`, `TheoryModal`, `MathText`, `T
 3. `actions/configure-pages@v5` + `actions/upload-pages-artifact@v3` (`./dist`)
 4. `actions/deploy-pages@v4`
 
-GitHub Pages is configured for **Source: GitHub Actions** with HTTPS enforced at `https://exantt.github.io/difeq-cheatsheet/`.
+GitHub Pages is configured for **Source: GitHub Actions** with HTTPS enforced at `https://exantt.github.io/study-cheatsheet/`.
 
 ## License
 
