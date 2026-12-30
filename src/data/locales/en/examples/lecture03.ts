@@ -3,7 +3,7 @@ import type { WorkedExample } from '../../../../types/course';
 export const linearFirstOrderExamples: WorkedExample[] = [
   {
     id: 'linear-first-order-ex-1',
-    source: 'diff eq 26 27 3.pdf, p. 2 (Example 2)',
+    source: 'Lecture 3, p. 2 (Example 2)',
     problem: 'Find the general solution of the equation ($x \\neq 0$):',
     problemMath: "x\\frac{dy}{dx} + 2y = x^2",
     steps: [
@@ -32,7 +32,7 @@ export const linearFirstOrderExamples: WorkedExample[] = [
   },
   {
     id: 'linear-first-order-ex-2',
-    source: 'diff eq 26 27 3.pdf, p. 2 (Example 1)',
+    source: 'Lecture 3, p. 2 (Example 1)',
     problem: 'Solve the linear differential equation:',
     problemMath: "y' + xy = x",
     steps: [
@@ -56,7 +56,7 @@ export const linearFirstOrderExamples: WorkedExample[] = [
   },
   {
     id: 'linear-first-order-ex-3',
-    source: 'diff eq 26 27 3.pdf, p. 3 (Example 1 — IVP)',
+    source: 'Lecture 3, p. 3 (Example 1 — IVP)',
     problem: 'Solve the initial-value problem:',
     problemMath: "xy' + 3y = 2x^5, \\qquad y(2) = 1",
     steps: [
@@ -81,7 +81,7 @@ export const linearFirstOrderExamples: WorkedExample[] = [
   },
   {
     id: 'linear-first-order-ex-4',
-    source: 'diff eq 26 27 3.pdf, p. 3 (Example 2)',
+    source: 'Lecture 3, p. 3 (Example 2)',
     problem: 'Solve the differential equation ($x \\neq 0$):',
     problemMath: "\\frac{dy}{dx} + \\left(\\frac{2x + 1}{x}\\right)y = e^{-2x}",
     steps: [
@@ -105,7 +105,7 @@ export const linearFirstOrderExamples: WorkedExample[] = [
   },
   {
     id: 'linear-first-order-ex-5',
-    source: 'diff eq 26 27 3.pdf, p. 4',
+    source: 'Lecture 3, p. 4',
     problem: 'Solve the equation as a first-order linear DE:',
     problemMath: '(1 + x^2)\\,dy + (2xy - \\tan x)\\,dx = 0',
     steps: [
@@ -125,7 +125,7 @@ export const linearFirstOrderExamples: WorkedExample[] = [
   },
   {
     id: 'linear-first-order-ex-6',
-    source: 'diff eq 26 27 3.pdf, p. 5 (Example — IVP)',
+    source: 'Lecture 3, p. 5 (Example — IVP)',
     problem: 'Solve the initial-value problem:',
     problemMath: "(1 + x^2)y' + 4xy = (1 + x^2)^{-2}, \\qquad y(0) = 1",
     steps: [
@@ -149,7 +149,7 @@ export const linearFirstOrderExamples: WorkedExample[] = [
   },
   {
     id: 'linear-first-order-ex-7',
-    source: 'diff eq 26 27 3.pdf, p. 5 (Exercise 1)',
+    source: 'Lecture 3, p. 5 (Exercise 1)',
     problem: 'Solve the exercise:',
     problemMath: "y' = \\csc x - y\\cot x",
     steps: [
@@ -168,7 +168,7 @@ export const linearFirstOrderExamples: WorkedExample[] = [
   },
   {
     id: 'linear-first-order-ex-8',
-    source: 'diff eq 26 27 3.pdf, p. 5 (Exercise 2 — IVP)',
+    source: 'Lecture 3, p. 5 (Exercise 2 — IVP)',
     problem: 'Solve the initial-value problem:',
     problemMath: "y' - 3y = -9x, \\qquad y(2) = 13",
     steps: [
@@ -192,7 +192,7 @@ export const linearFirstOrderExamples: WorkedExample[] = [
   },
   {
     id: 'linear-first-order-ex-9',
-    source: 'diff eq 26 27 3.pdf, p. 5 (Exercise 3)',
+    source: 'Lecture 3, p. 5 (Exercise 3)',
     problem: 'Solve the exercise:',
     problemMath: "y' + \\frac{1}{x}y = \\sin x",
     steps: [
@@ -214,7 +214,7 @@ export const linearFirstOrderExamples: WorkedExample[] = [
 export const homogeneousExamples: WorkedExample[] = [
   {
     id: 'homogeneous-ex-1',
-    source: 'diff eq 26 27 3.pdf, p. 9',
+    source: 'Lecture 3, p. 9',
     problem: 'Solve the differential equation:',
     problemMath: "y' = e^{y/x} + \\frac{y}{x}",
     steps: [
@@ -244,7 +244,7 @@ export const homogeneousExamples: WorkedExample[] = [
   },
   {
     id: 'homogeneous-ex-2',
-    source: 'diff eq 26 27 3.pdf, p. 6',
+    source: 'Lecture 3, p. 6',
     problem: 'Check the homogeneity of the functions and determine their degree:',
     problemMath: "f_1(x,y) = x^2 - 2xy, \\qquad f_2(x,y) = \\frac{2x + y}{x - 2y}",
     steps: [
@@ -263,7 +263,7 @@ export const homogeneousExamples: WorkedExample[] = [
   },
   {
     id: 'homogeneous-ex-3',
-    source: 'diff eq 26 27 3.pdf, p. 7',
+    source: 'Lecture 3, p. 7',
     problem: 'Solve the homogeneous equation:',
     problemMath: 'x\\,dy = \\left(y + x e^{-y/x}\\right)dx',
     steps: [
@@ -282,7 +282,7 @@ export const homogeneousExamples: WorkedExample[] = [
   },
   {
     id: 'homogeneous-ex-4',
-    source: 'diff eq 26 27 3.pdf, p. 8',
+    source: 'Lecture 3, p. 8',
     problem: 'Show that the equation is homogeneous and solve it:',
     problemMath: 'x\\cos\\!\\left(\\frac{y}{x}\\right)\\frac{dy}{dx} = y\\cos\\!\\left(\\frac{y}{x}\\right) + x',
     steps: [
@@ -306,7 +306,7 @@ export const homogeneousExamples: WorkedExample[] = [
   },
   {
     id: 'homogeneous-ex-5',
-    source: 'diff eq 26 27 3.pdf, p. 10',
+    source: 'Lecture 3, p. 10',
     problem: 'Solve the homogeneous equation:',
     problemMath: '\\left(-x\\cot\\!\\left(\\frac{y}{x}\\right) + 2y\\right)dx - 2x\\,dy = 0',
     steps: [
@@ -330,7 +330,7 @@ export const homogeneousExamples: WorkedExample[] = [
   },
   {
     id: 'homogeneous-ex-6',
-    source: 'diff eq 26 27 3.pdf, p. 11',
+    source: 'Lecture 3, p. 11',
     problem: 'Solve the homogeneous equation:',
     problemMath: "x^2 y' = y^2 + xy - x^2",
     steps: [
@@ -354,7 +354,7 @@ export const homogeneousExamples: WorkedExample[] = [
   },
   {
     id: 'homogeneous-ex-7',
-    source: 'diff eq 26 27 3.pdf, p. 12',
+    source: 'Lecture 3, p. 12',
     problem: 'Solve the homogeneous equation:',
     problemMath: '2x^3 y\\,dx + (x^4 + y^4)\\,dy = 0',
     steps: [
@@ -382,7 +382,7 @@ export const homogeneousExamples: WorkedExample[] = [
 export const reducibleHomogeneousExamples: WorkedExample[] = [
   {
     id: 'reducible-homogeneous-ex-1',
-    source: 'diff eq 26 27 3.pdf, p. 14',
+    source: 'Lecture 3, p. 14',
     problem: 'Solve the differential equation:',
     problemMath: '\\frac{dy}{dx} = \\frac{2x + y}{4x + 2y - 1}',
     steps: [
@@ -417,7 +417,7 @@ export const reducibleHomogeneousExamples: WorkedExample[] = [
   },
   {
     id: 'reducible-homogeneous-ex-2',
-    source: 'diff eq 26 27 3.pdf, p. 13',
+    source: 'Lecture 3, p. 13',
     problem: 'Solve the equation (parallel-lines case):',
     problemMath: '(2x + 3y + 1)\\,dx + (4x + 6y + 1)\\,dy = 0',
     steps: [
@@ -447,7 +447,7 @@ export const reducibleHomogeneousExamples: WorkedExample[] = [
   },
   {
     id: 'reducible-homogeneous-ex-3',
-    source: 'diff eq 26 27 3.pdf, p. 15',
+    source: 'Lecture 3, p. 15',
     problem: 'Solve the equation (intersecting-lines case):',
     problemMath: '(x - 2y + 1)\\,dx + (4x - 3y - 6)\\,dy = 0',
     steps: [
@@ -477,7 +477,7 @@ export const reducibleHomogeneousExamples: WorkedExample[] = [
   },
   {
     id: 'reducible-homogeneous-ex-4',
-    source: 'diff eq 26 27 3.pdf, p. 16',
+    source: 'Lecture 3, p. 16',
     problem: 'Solve the equation (intersecting-lines case):',
     problemMath: "y' = \\frac{2x - y + 9}{x - 3y + 2}",
     steps: [
@@ -506,7 +506,7 @@ export const reducibleHomogeneousExamples: WorkedExample[] = [
   },
   {
     id: 'reducible-homogeneous-ex-5',
-    source: 'diff eq 26 27 3.pdf, p. 17 (Exercise 1)',
+    source: 'Lecture 3, p. 17 (Exercise 1)',
     problem: 'Solve the exercise:',
     problemMath: '(x - y + 3)\\,dx + (2x + 4y - 1)\\,dy = 0',
     steps: [
@@ -531,7 +531,7 @@ export const reducibleHomogeneousExamples: WorkedExample[] = [
   },
   {
     id: 'reducible-homogeneous-ex-6',
-    source: 'diff eq 26 27 3.pdf, p. 17 (Exercise 2)',
+    source: 'Lecture 3, p. 17 (Exercise 2)',
     problem: 'Solve the exercise:',
     problemMath: "y' = \\frac{x - y + 1}{x + y + 3}",
     steps: [

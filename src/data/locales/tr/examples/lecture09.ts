@@ -3,7 +3,7 @@ import type { WorkedExample } from '../../../../types/course';
 export const homogeneousConstCoeffExamples: WorkedExample[] = [
   {
     id: 'hom-const-coeff-ex-1',
-    source: 'diff eq 26 27 9 .pdf, s. 5 (Example 11 — IVP)',
+    source: 'Ders 9, s. 5 (Example 11 — IVP)',
     problem: 'Başlangıç değer problemini (BDP) çözün:',
     problemMath: "y'' - 6y' + 13y = 0, \\quad y(0) = 0, \\quad y'(0) = 10",
     steps: [
@@ -32,7 +32,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-2',
-    source: 'diff eq 26 27 9 .pdf, s. 1 (Example 1)',
+    source: 'Ders 9, s. 1 (Example 1)',
     problem: 'Denklemin genel çözümünü bulun:',
     problemMath: "y'' - 3y' - 4y = 0",
     steps: [
@@ -46,7 +46,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-3',
-    source: 'diff eq 26 27 9 .pdf, s. 2 (Example 2)',
+    source: 'Ders 9, s. 2 (Example 2)',
     problem: 'Denklemin genel çözümünü bulun:',
     problemMath: "y'' + 2y' = 0",
     steps: [
@@ -60,7 +60,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-4',
-    source: 'diff eq 26 27 9 .pdf, s. 2 (Example 3)',
+    source: 'Ders 9, s. 2 (Example 3)',
     problem: '3. mertebeden denklemin genel çözümünü bulun:',
     problemMath: '\\frac{d^3 y}{dx^3} - \\frac{d^2 y}{dx^2} - 2\\frac{dy}{dx} = 0',
     steps: [
@@ -74,7 +74,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-5',
-    source: 'diff eq 26 27 9 .pdf, s. 2 (Example 4)',
+    source: 'Ders 9, s. 2 (Example 4)',
     problem: 'Denklemin genel çözümünü bulun:',
     problemMath: "2y'' - 7y' + 3y = 0",
     steps: [
@@ -88,7 +88,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-6',
-    source: 'diff eq 26 27 9 .pdf, s. 3 (Example 5)',
+    source: 'Ders 9, s. 3 (Example 5)',
     problem: 'Denklemin genel çözümünü bulun:',
     problemMath: "y'' - 8y' + 16y = 0",
     steps: [
@@ -102,7 +102,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-7',
-    source: 'diff eq 26 27 9 .pdf, s. 3 (Example 6)',
+    source: 'Ders 9, s. 3 (Example 6)',
     problem: 'Denklemin genel çözümünü bulun:',
     problemMath: "9y'' - 12y' + 4y = 0",
     steps: [
@@ -116,7 +116,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-8',
-    source: 'diff eq 26 27 9 .pdf, s. 3 (Example 7 — IVP)',
+    source: 'Ders 9, s. 3 (Example 7 — IVP)',
     problem: 'Başlangıç değer problemini çözün:',
     problemMath: "y'' + 2y' + y = 0, \\qquad y(0) = 5, \\quad y'(0) = -3",
     steps: [
@@ -135,7 +135,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-9',
-    source: 'diff eq 26 27 9 .pdf, s. 4 (Example 8)',
+    source: 'Ders 9, s. 4 (Example 8)',
     problem: '4. mertebeden denklemin genel çözümünü bulun:',
     problemMath: '\\frac{d^4 y}{dx^4} - 5\\frac{d^3 y}{dx^3} + 6\\frac{d^2 y}{dx^2} + 4\\frac{dy}{dx} - 8y = 0',
     steps: [
@@ -149,7 +149,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-10',
-    source: 'diff eq 26 27 9 .pdf, s. 4 (Example 9)',
+    source: 'Ders 9, s. 4 (Example 9)',
     problem: 'Verilen karakteristik denkleme sahip diferansiyel denklemin genel çözümünü yazın:',
     problemMath: '(r - 1)^2\\left(r + \\frac{1}{2}\\right)^2 = 0',
     steps: [
@@ -163,7 +163,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-11',
-    source: 'diff eq 26 27 9 .pdf, s. 5 (Example 10)',
+    source: 'Ders 9, s. 5 (Example 10)',
     problem: 'Denklemin genel çözümünü bulun:',
     problemMath: "y'' - 4y' + 5y = 0",
     steps: [
@@ -177,7 +177,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-12',
-    source: 'diff eq 26 27 9 .pdf, s. 6 (Example 12 — IVP)',
+    source: 'Ders 9, s. 6 (Example 12 — IVP)',
     problem: 'Başlangıç değer problemini çözün:',
     problemMath: "\\frac{d^2 y}{dx^2} - 6\\frac{dy}{dx} + 25y = 0, \\qquad y(0) = -3, \\quad y'(0) = -1",
     steps: [
@@ -196,7 +196,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-13',
-    source: 'diff eq 26 27 9 .pdf, s. 6 (Example 13)',
+    source: 'Ders 9, s. 6 (Example 13)',
     problem: 'Denklemin genel çözümünü bulun:',
     problemMath: "y''' - y = 0",
     steps: [
@@ -210,7 +210,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-14',
-    source: 'diff eq 26 27 9 .pdf, s. 7 (Example 14)',
+    source: 'Ders 9, s. 7 (Example 14)',
     problem: 'Karakteristik denkleme göre genel çözümü yazın:',
     problemMath: '(r - 2)(r + 1)^2(r^2 + 4) = 0',
     steps: [
@@ -224,7 +224,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-15',
-    source: 'diff eq 26 27 9 .pdf, s. 7 (Example 15)',
+    source: 'Ders 9, s. 7 (Example 15)',
     problem: '5. mertebeden denklemin genel çözümünü bulun:',
     problemMath: "9y^{(5)} - 6y^{(4)} + y''' = 0",
     steps: [
@@ -238,7 +238,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-16',
-    source: 'diff eq 26 27 9 .pdf, s. 7 (Example 16)',
+    source: 'Ders 9, s. 7 (Example 16)',
     problem: '4. mertebeden denklemin genel çözümünü bulun:',
     problemMath: "y^{(4)} + 3y'' - 4y = 0",
     steps: [
@@ -252,7 +252,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-17',
-    source: 'diff eq 26 27 9 .pdf, s. 8 (Example 1)',
+    source: 'Ders 9, s. 8 (Example 1)',
     problem: 'Homojen denklemi çözün:',
     problemMath: "y''' - 3y'' + 3y' - y = 0",
     steps: [
@@ -266,7 +266,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-18',
-    source: 'diff eq 26 27 9 .pdf, s. 8 (Example 2)',
+    source: 'Ders 9, s. 8 (Example 2)',
     problem: 'Homojen denklemi çözün:',
     problemMath: "y''' - y'' + y' - y = 0",
     steps: [
@@ -280,7 +280,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-19',
-    source: 'diff eq 26 27 9 .pdf, s. 9 (Example 1)',
+    source: 'Ders 9, s. 9 (Example 1)',
     problem: '5. mertebeden homojen denklemi çözün:',
     problemMath: "y^{(5)} - y''' - 4y' = 0",
     steps: [
@@ -300,7 +300,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-20',
-    source: 'diff eq 26 27 9 .pdf, s. 9 (Example 2)',
+    source: 'Ders 9, s. 9 (Example 2)',
     problem: '4. mertebeden homojen denklemi çözün:',
     problemMath: "y^{(4)} - 2y'' + y = 0",
     steps: [
@@ -314,7 +314,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-21',
-    source: 'diff eq 26 27 9 .pdf, s. 9 (Example 3)',
+    source: 'Ders 9, s. 9 (Example 3)',
     problem: '4. mertebeden homojen denklemi çözün:',
     problemMath: 'y^{(4)} - y = 0',
     steps: [
@@ -328,7 +328,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-22',
-    source: 'diff eq 26 27 9 .pdf, s. 10 (Example 1)',
+    source: 'Ders 9, s. 10 (Example 1)',
     problem: '6. mertebeden homojen denklemi çözün:',
     problemMath: "y^{(6)} + 8y^{(4)} + 16y'' = 0",
     steps: [
@@ -343,7 +343,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-23',
-    source: 'diff eq 26 27 9 .pdf, s. 10 (Example 2)',
+    source: 'Ders 9, s. 10 (Example 2)',
     problem: '5. mertebeden denklemi çözün:',
     problemMath: 'y^{(5)} = 0',
     steps: [
@@ -357,7 +357,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-24',
-    source: 'diff eq 26 27 9 .pdf, s. 10 (Example 3)',
+    source: 'Ders 9, s. 10 (Example 3)',
     problem: '5. mertebeden homojen denklemi çözün:',
     problemMath: "y^{(5)} + 5y^{(4)} - 2y''' - 10y'' + y' + 5y = 0",
     steps: [
@@ -371,7 +371,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-25',
-    source: 'diff eq 26 27 9 .pdf, s. 11 (IVP)',
+    source: 'Ders 9, s. 11 (IVP)',
     problem: '4. mertebeden başlangıç değer problemini çözün:',
     problemMath:
       "y^{(4)} - 3y''' + 3y'' - y' = 0, \\quad y(0)=0,\\; y'(0)=0,\\; y''(0)=1,\\; y'''(0)=1",

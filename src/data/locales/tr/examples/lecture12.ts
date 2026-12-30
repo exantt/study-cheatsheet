@@ -3,7 +3,7 @@ import type { WorkedExample } from '../../../../types/course';
 export const variationOfParametersExamples: WorkedExample[] = [
   {
     id: 'variation-of-parameters-ex-1',
-    source: 'diff eq 26 27 12 .pdf, s. 2',
+    source: 'Ders 12, s. 2',
     problem: 'Denklemin genel çözümünü bulun:',
     problemMath: "y'' + y = \\frac{1}{\\cos x}",
     steps: [
@@ -37,7 +37,7 @@ export const variationOfParametersExamples: WorkedExample[] = [
   },
   {
     id: 'variation-of-parameters-ex-2',
-    source: 'diff eq 26 27 12 .pdf, s. 3',
+    source: 'Ders 12, s. 3',
     problem: 'Parametrelerin değişimi yöntemiyle genel çözümü bulun:',
     problemMath: "y'' - 2y' + y = \\frac{e^x}{x}",
     steps: [
@@ -61,7 +61,7 @@ export const variationOfParametersExamples: WorkedExample[] = [
   },
   {
     id: 'variation-of-parameters-ex-3',
-    source: 'diff eq 26 27 12 .pdf, s. 4',
+    source: 'Ders 12, s. 4',
     problem:
       'Homojen denklemin TÇK\'sinin $y_1 = x,\\; y_2 = x^2$ olduğunu bilerek denklemin genel çözümünü bulun ($x > 0$):',
     problemMath: "x^2 y'' - 2xy' + 2y = x^{9/2}, \\qquad y_1 = x, \\quad y_2 = x^2",
@@ -86,7 +86,7 @@ export const variationOfParametersExamples: WorkedExample[] = [
   },
   {
     id: 'variation-of-parameters-ex-4',
-    source: 'diff eq 26 27 12 .pdf, s. 5',
+    source: 'Ders 12, s. 5',
     problem: 'Parametrelerin değişimi yöntemiyle genel çözümü bulun:',
     problemMath: "y'' + 4y' + 4y = e^{-2x} x^{-2}",
     steps: [
@@ -110,7 +110,7 @@ export const variationOfParametersExamples: WorkedExample[] = [
   },
   {
     id: 'variation-of-parameters-ex-5',
-    source: 'diff eq 26 27 12 .pdf, s. 6',
+    source: 'Ders 12, s. 6',
     problem: 'Parametrelerin değişimi yöntemiyle genel çözümü bulun:',
     problemMath: "y'' - 5y' + 6y = x^2 e^{3x}",
     steps: [
@@ -137,7 +137,7 @@ export const variationOfParametersExamples: WorkedExample[] = [
 export const cauchyEulerExamples: WorkedExample[] = [
   {
     id: 'cauchy-euler-ex-1',
-    source: 'diff eq 26 27 12 .pdf, s. 10',
+    source: 'Ders 12, s. 10',
     problem: '$x > 0$ için Cauchy–Euler denklemini çözün:',
     problemMath: "x^2 y'' + xy' - y = x^3",
     steps: [
@@ -166,7 +166,7 @@ export const cauchyEulerExamples: WorkedExample[] = [
   },
   {
     id: 'cauchy-euler-ex-2',
-    source: 'diff eq 26 27 12 .pdf, s. 8 (Example 1)',
+    source: 'Ders 12, s. 8 (Example 1)',
     problem: 'Homojen Cauchy–Euler denklemini çözün ($x > 0$):',
     problemMath: "x^2 y'' + xy' - 4y = 0",
     steps: [
@@ -185,7 +185,7 @@ export const cauchyEulerExamples: WorkedExample[] = [
   },
   {
     id: 'cauchy-euler-ex-3',
-    source: 'diff eq 26 27 12 .pdf, s. 8 (Example 2)',
+    source: 'Ders 12, s. 8 (Example 2)',
     problem: 'Homojen Cauchy–Euler denklemini çözün ($x > 0$):',
     problemMath: "x^2 y'' + xy' + y = 0",
     steps: [
@@ -204,7 +204,7 @@ export const cauchyEulerExamples: WorkedExample[] = [
   },
   {
     id: 'cauchy-euler-ex-4',
-    source: 'diff eq 26 27 12 .pdf, s. 9',
+    source: 'Ders 12, s. 9',
     problem: 'Homojen olmayan Cauchy–Euler denklemini çözün ($x > 0$):',
     problemMath: "x^2 y'' + xy' = x + x^2",
     steps: [

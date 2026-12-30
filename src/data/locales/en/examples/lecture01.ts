@@ -3,7 +3,7 @@ import type { WorkedExample } from '../../../../types/course';
 export const classificationExamples: WorkedExample[] = [
   {
     id: 'classification-ex-1',
-    source: 'diff eq 26 27 1.pdf, p. 3 and 6',
+    source: 'Lecture 1, p. 3 and 6',
     problem:
       'Part A: determine the order and degree of the equation. Part B: for the equation with the squared derivative, identify the general, particular, and singular solutions.',
     problemMath:
@@ -33,7 +33,7 @@ export const classificationExamples: WorkedExample[] = [
   },
   {
     id: 'classification-ex-2',
-    source: 'diff eq 26 27 1.pdf, p. 3',
+    source: 'Lecture 1, p. 3',
     problem: 'Determine the order and degree of the following equations:',
     problemMath:
       "(y''')^3 = (1 + y')^{5/2}; \\quad \\sin(y') + y = 0; \\quad \\ln(y') + y = 0; \\quad \\cos(y'') + y' = 0",
@@ -56,7 +56,7 @@ export const classificationExamples: WorkedExample[] = [
   },
   {
     id: 'classification-ex-3',
-    source: 'diff eq 26 27 1.pdf, p. 5',
+    source: 'Lecture 1, p. 5',
     problem: 'Perform a full classification of the four differential equations (order, degree, linearity, coefficients, homogeneity):',
     problemMath:
       "\\text{(1) } y''+5y'+6y=0; \\quad \\text{(2) } y^{(4)}+x^3y'''-xe^xy=\\sin x; \\quad \\text{(3) } y''+2y'-y^2=0; \\quad \\text{(4) } (y^{(4)})^2+x^3(y''')^3-xe^xy=\\sin x",
@@ -77,7 +77,7 @@ export const classificationExamples: WorkedExample[] = [
   },
   {
     id: 'classification-ex-4',
-    source: 'diff eq 26 27 1.pdf, p. 5',
+    source: 'Lecture 1, p. 5',
     problem: 'Find the general solution and give examples of particular solutions of the equation:',
     problemMath: "y' = 3x^2",
     steps: [
@@ -98,7 +98,7 @@ export const classificationExamples: WorkedExample[] = [
   },
   {
     id: 'classification-ex-5',
-    source: 'diff eq 26 27 1.pdf, p. 6',
+    source: 'Lecture 1, p. 6',
     problem: 'Verify that the function $y = c_1 \\sin 2x + c_2 \\cos 2x$ is a solution of the equation:',
     problemMath: "y'' + 4y = 0",
     steps: [
@@ -117,7 +117,7 @@ export const classificationExamples: WorkedExample[] = [
   },
   {
     id: 'classification-ex-6',
-    source: 'diff eq 26 27 1.pdf, p. 7 (Example 1)',
+    source: 'Lecture 1, p. 7 (Example 1)',
     problem: 'Show that the function $y(t) = e^{2t} - \\frac{3}{2}$ is a solution of the equation:',
     problemMath: "\\frac{dy}{dt} = 2y + 3",
     steps: [
@@ -136,7 +136,7 @@ export const classificationExamples: WorkedExample[] = [
   },
   {
     id: 'classification-ex-7',
-    source: 'diff eq 26 27 1.pdf, p. 7 (Example 2)',
+    source: 'Lecture 1, p. 7 (Example 2)',
     problem: 'Verify that $f(x) = (x^3 + c)e^{-3x}$ is a solution of the equation (for any $c$):',
     problemMath: "y' + 3y = 3x^2 e^{-3x}",
     steps: [
@@ -155,7 +155,7 @@ export const classificationExamples: WorkedExample[] = [
   },
   {
     id: 'classification-ex-8',
-    source: 'diff eq 26 27 1.pdf, p. 8',
+    source: 'Lecture 1, p. 8',
     problem: 'Verify that the function $y = e^x + 1$ is a solution of the equation:',
     problemMath: "y'' - y' = 0",
     steps: [
@@ -177,7 +177,7 @@ export const classificationExamples: WorkedExample[] = [
 export const familyOfCurvesExamples: WorkedExample[] = [
   {
     id: 'family-of-curves-ex-1',
-    source: 'diff eq 26 27 1.pdf, p. 12',
+    source: 'Lecture 1, p. 12',
     problem: 'Find the differential equation of the family of parabolas:',
     problemMath: 'y = cx^2',
     steps: [
@@ -204,7 +204,7 @@ export const familyOfCurvesExamples: WorkedExample[] = [
   },
   {
     id: 'family-of-curves-ex-2',
-    source: 'diff eq 26 27 1.pdf, p. 9 (Example 1)',
+    source: 'Lecture 1, p. 9 (Example 1)',
     problem: 'Find the general solution of the equation by direct integration:',
     problemMath: "y' = x",
     steps: [
@@ -218,7 +218,7 @@ export const familyOfCurvesExamples: WorkedExample[] = [
   },
   {
     id: 'family-of-curves-ex-3',
-    source: 'diff eq 26 27 1.pdf, p. 9 (Example 2)',
+    source: 'Lecture 1, p. 9 (Example 2)',
     problem: 'Find the general solution of the second-order equation:',
     problemMath: "y'' = \\sin x",
     steps: [
@@ -238,7 +238,7 @@ export const familyOfCurvesExamples: WorkedExample[] = [
   },
   {
     id: 'family-of-curves-ex-4',
-    source: 'diff eq 26 27 1.pdf, p. 10',
+    source: 'Lecture 1, p. 10',
     problem: 'Determine which problem is an initial-value problem (IVP) and which is a boundary-value problem (BVP):',
     problemMath:
       "\\text{(1) } y'' + 2y' = e^x,\\; y(\\pi)=1,\\; y'(\\pi)=2; \\qquad \\text{(2) } y'' + 2y' = e^x,\\; y(0)=1,\\; y(1)=1",
@@ -253,7 +253,7 @@ export const familyOfCurvesExamples: WorkedExample[] = [
   },
   {
     id: 'family-of-curves-ex-5',
-    source: 'diff eq 26 27 1.pdf, p. 11',
+    source: 'Lecture 1, p. 11',
     problem: 'Solve the initial-value problem (find the particular solution):',
     problemMath: "y' = x^3, \\qquad y(1) = 2",
     steps: [
@@ -272,7 +272,7 @@ export const familyOfCurvesExamples: WorkedExample[] = [
   },
   {
     id: 'family-of-curves-ex-6',
-    source: 'diff eq 26 27 1.pdf, p. 13 (Example 1)',
+    source: 'Lecture 1, p. 13 (Example 1)',
     problem: 'Find the differential equation of the family of hyperbolas:',
     problemMath: '3x^2 - y^2 = c',
     steps: [
@@ -287,7 +287,7 @@ export const familyOfCurvesExamples: WorkedExample[] = [
   },
   {
     id: 'family-of-curves-ex-7',
-    source: 'diff eq 26 27 1.pdf, p. 13 (Example 2)',
+    source: 'Lecture 1, p. 13 (Example 2)',
     problem: 'Find the differential equation of the two-parameter family of curves:',
     problemMath: 'y = Ae^x + Be^{-x}',
     steps: [
@@ -306,7 +306,7 @@ export const familyOfCurvesExamples: WorkedExample[] = [
   },
   {
     id: 'family-of-curves-ex-8',
-    source: 'diff eq 26 27 1.pdf, p. 14',
+    source: 'Lecture 1, p. 14',
     problem: 'Find the differential equation of the two-parameter family of curves:',
     problemMath: 'y = c_1 \\sin x + c_2 \\cos x',
     steps: [

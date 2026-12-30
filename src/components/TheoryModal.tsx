@@ -8,11 +8,13 @@ import {
   FileText,
   Lightbulb,
   ListOrdered,
+  Table2,
   X,
 } from 'lucide-react';
-import type { Branch, Locale, Topic, UIStrings } from '../types/course';
+import type { Branch, Locale, PropertyTableDef, Topic, UIStrings } from '../types/course';
 import { LOCALES } from '../i18n';
 import { MathFormula, RichMathText } from './MathText';
+import { ExampleTablesPanel } from './ExampleTablesPanel';
 
 interface TheoryModalProps {
   locale: Locale;
@@ -21,6 +23,7 @@ interface TheoryModalProps {
   branch?: Branch;
   prevTopic?: Topic;
   nextTopic?: Topic;
+  propertyTables?: Record<string, PropertyTableDef>;
   strings: UIStrings;
   onClose: () => void;
   onNavigate: (topic: Topic) => void;
@@ -33,6 +36,7 @@ export const TheoryModal: React.FC<TheoryModalProps> = ({
   branch,
   prevTopic,
   nextTopic,
+  propertyTables,
   strings,
   onClose,
   onNavigate,
@@ -40,15 +44,29 @@ export const TheoryModal: React.FC<TheoryModalProps> = ({
   const scrollRef = useRef<HTMLDivElement>(null);
   const closeBtnRef = useRef<HTMLButtonElement>(null);
   const [collapsedIds, setCollapsedIds] = useState<Set<string>>(() => new Set());
+  const [openTableIds, setOpenTableIds] = useState<Set<string>>(() => new Set());
 
-  // Scroll to top, reset collapsed solutions, and manage focus only when switching topic ID
+  // Scroll to top, reset collapsed solutions/tables, and manage focus only when switching topic ID
   const topicId = topic?.id ?? null;
   useEffect(() => {
     if (!topicId) return;
     setCollapsedIds(new Set());
+    setOpenTableIds(new Set());
     if (scrollRef.current) scrollRef.current.scrollTop = 0;
     closeBtnRef.current?.focus();
   }, [topicId]);
+
+  const toggleTables = (id: string) => {
+    setOpenTableIds((prev) => {
+      const next = new Set(prev);
+      if (next.has(id)) {
+        next.delete(id);
+      } else {
+        next.add(id);
+      }
+      return next;
+    });
+  };
 
   const toggleExample = (id: string) => {
     setCollapsedIds((prev) => {
@@ -123,10 +141,6 @@ export const TheoryModal: React.FC<TheoryModalProps> = ({
               <span className="modal-badge modal-badge--branch">
                 <span className="modal-badge__dot" aria-hidden="true" />
                 {branch?.title}
-              </span>
-              <span className="modal-badge modal-badge--source">
-                <FileText size={12} aria-hidden="true" />
-                {topic.sourcePdf}
               </span>
             </div>
             <h2 id="modal-topic-title" className="modal-title">
@@ -350,6 +364,8 @@ export const TheoryModal: React.FC<TheoryModalProps> = ({
             <div className="examples-list">
               {topic.examples.map((ex, exIdx) => {
                 const isCollapsed = collapsedIds.has(ex.id);
+                const hasTables = Boolean(propertyTables && ex.tableRefs && ex.tableRefs.length > 0);
+                const tablesOpen = openTableIds.has(ex.id);
                 return (
                   <article key={ex.id} className="example-card">
                     <div className="example-card__header">
@@ -360,6 +376,23 @@ export const TheoryModal: React.FC<TheoryModalProps> = ({
                         <span className="example-card__source">
                           {strings.modalSourceLabel}: {ex.source}
                         </span>
+                        {hasTables && ex.tableRefs && (
+                          <button
+                            type="button"
+                            className={`example-tables-btn${
+                              tablesOpen ? ' example-tables-btn--open' : ''
+                            }`}
+                            aria-expanded={tablesOpen}
+                            onClick={() => toggleTables(ex.id)}
+                          >
+                            <Table2 size={13} aria-hidden="true" />
+                            <span>
+                              {tablesOpen
+                                ? strings.modalHideTables
+                                : strings.modalShowTables(ex.tableRefs.length)}
+                            </span>
+                          </button>
+                        )}
                         <button
                           type="button"
                           className="example-toggle-btn"
@@ -389,6 +422,15 @@ export const TheoryModal: React.FC<TheoryModalProps> = ({
                     <div className="formula-well formula-well--problem">
                       <MathFormula latex={ex.problemMath} displayMode />
                     </div>
+
+                    {hasTables && tablesOpen && propertyTables && ex.tableRefs && (
+                      <ExampleTablesPanel
+                        tableRefs={ex.tableRefs}
+                        tablesById={propertyTables}
+                        locale={locale}
+                        strings={strings}
+                      />
+                    )}
 
                     {!isCollapsed && (
                       <>

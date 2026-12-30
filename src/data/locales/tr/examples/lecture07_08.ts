@@ -3,7 +3,7 @@ import type { WorkedExample } from '../../../../types/course';
 export const higherOrderTheoryExamples: WorkedExample[] = [
   {
     id: 'higher-order-theory-ex-1',
-    source: 'diff eq 26 27 7.pdf, s. 7 (Example 2)',
+    source: 'Ders 7, s. 7 (Example 2)',
     problem:
       "$y_p = x^2 - 2$ fonksiyonunun $y'' + y = x^2$ denkleminin bir özel çözümü olduğunu ve $\\sin x$ ile $\\cos x$ fonksiyonlarının $y'' + y = 0$ homojen denkleminin çözümleri olduğunu bilerek genel çözümü bulun.",
     problemMath: "y'' + y = x^2",
@@ -28,7 +28,7 @@ export const higherOrderTheoryExamples: WorkedExample[] = [
   },
   {
     id: 'higher-order-theory-ex-2',
-    source: 'diff eq 26 27 7.pdf, s. 1',
+    source: 'Ders 7, s. 1',
     problem: '3. mertebeden iki lineer diferansiyel denklemi sınıflandırın:',
     problemMath:
       '\\frac{d^3 y}{dx^3} + 2x\\frac{d^2 y}{dx^2} + y = \\sin x \\qquad \\text{ve} \\qquad \\frac{d^3 y}{dx^3} + 3\\frac{dy}{dx} - 2y = 0',
@@ -49,7 +49,7 @@ export const higherOrderTheoryExamples: WorkedExample[] = [
   },
   {
     id: 'higher-order-theory-ex-3',
-    source: 'diff eq 26 27 7.pdf, s. 2 (Example 1)',
+    source: 'Ders 7, s. 2 (Example 1)',
     problem: '$\\sin x$ ve $\\cos x$ fonksiyonlarının herhangi bir lineer kombinasyonunun şu denklemi sağladığını doğrulayın:',
     problemMath: "y'' + y = 0, \\qquad y = c_1 \\sin x + c_2 \\cos x",
     steps: [
@@ -68,7 +68,7 @@ export const higherOrderTheoryExamples: WorkedExample[] = [
   },
   {
     id: 'higher-order-theory-ex-4',
-    source: 'diff eq 26 27 7.pdf, s. 2 (Examples 2 ve 3)',
+    source: 'Ders 7, s. 2 (Examples 2 ve 3)',
     problem: 'İki fonksiyon kümesinin lineer bağımlılığını gösterin:',
     problemMath: '\\{x,\\; 2x\\}\\; ([0, 1] \\text{ üzerinde}) \\qquad \\text{ve} \\qquad \\{\\sin x,\\; 3\\sin x,\\; -\\sin x\\}\\; ([-1, 2] \\text{ üzerinde})',
     steps: [
@@ -87,7 +87,7 @@ export const higherOrderTheoryExamples: WorkedExample[] = [
   },
   {
     id: 'higher-order-theory-ex-5',
-    source: 'diff eq 26 27 7.pdf, s. 3',
+    source: 'Ders 7, s. 3',
     problem: '$\\{1, x, x^2\\}$ ve $\\{e^x, -2e^x\\}$ kümelerinin lineer bağımsızlığını inceleyin:',
     problemMath: 'c_1 + c_2 x + c_3 x^2 = 0 \\qquad \\text{ve} \\qquad c_1 e^x + c_2(-2e^x) = 0',
     steps: [
@@ -106,7 +106,7 @@ export const higherOrderTheoryExamples: WorkedExample[] = [
   },
   {
     id: 'higher-order-theory-ex-6',
-    source: 'diff eq 26 27 7.pdf, s. 4 (Examples 1 ve 2)',
+    source: 'Ders 7, s. 4 (Examples 1 ve 2)',
     problem: 'Bilinen Temel Çözüm Kümesini (TÇK) kullanarak iki homojen denklemin genel çözümünü yazın:',
     problemMath: "y'' + y = 0 \\quad (\\sin x, \\cos x) \\qquad \\text{ve} \\qquad y''' - 2y'' - y' + 2y = 0 \\quad (e^x, e^{-x}, e^{2x})",
     steps: [
@@ -125,7 +125,7 @@ export const higherOrderTheoryExamples: WorkedExample[] = [
   },
   {
     id: 'higher-order-theory-ex-7',
-    source: 'diff eq 26 27 7.pdf, s. 5',
+    source: 'Ders 7, s. 5',
     problem: '$e^x, e^{2x}, e^{3x}$ çözümlerinin Wronskiyenini hesaplayın ve denklemin genel çözümünü yazın:',
     problemMath: "y''' - 6y'' + 11y' - 6y = 0",
     steps: [
@@ -144,7 +144,7 @@ export const higherOrderTheoryExamples: WorkedExample[] = [
   },
   {
     id: 'higher-order-theory-ex-8',
-    source: 'diff eq 26 27 7.pdf, s. 6',
+    source: 'Ders 7, s. 6',
     problem: 'Wronskiyen yardımıyla $y_1 = e^{2x}$ ve $y_2 = e^{-2x}$ fonksiyonlarının şu denklemin bir TÇK\'sini oluşturduğunu kanıtlayın:',
     problemMath: "y'' - 4y = 0",
     steps: [
@@ -158,7 +158,7 @@ export const higherOrderTheoryExamples: WorkedExample[] = [
   },
   {
     id: 'higher-order-theory-ex-9',
-    source: 'diff eq 26 27 7.pdf, s. 7 (Example 1)',
+    source: 'Ders 7, s. 7 (Example 1)',
     problem: 'Homojen olmayan denklem için tamamlayıcı fonksiyonu $y_c$ yazın:',
     problemMath: "y'' - y = \\cos x",
     steps: [
@@ -180,7 +180,7 @@ export const higherOrderTheoryExamples: WorkedExample[] = [
 export const differentialOperatorsExamples: WorkedExample[] = [
   {
     id: 'differential-operators-ex-1',
-    source: 'diff eq 26 27 8 .pdf, s. 7 (Property vii)',
+    source: 'Ders 8, s. 7 (Property vii)',
     problem:
       'Değişken katsayılı operatörlerin ($L_1 = D,\\; L_2 = x$) çarpımı ile sabit katsayılı operatörlerin ($L_1 = D + 2,\\; L_2 = D - 3$) çarpımını karşılaştırın.',
     problemMath: 'L_1 L_2 \\stackrel{?}{=} L_2 L_1',
@@ -206,7 +206,7 @@ export const differentialOperatorsExamples: WorkedExample[] = [
   },
   {
     id: 'differential-operators-ex-2',
-    source: 'diff eq 26 27 8 .pdf, s. 1',
+    source: 'Ders 8, s. 1',
     problem: '$D = \\frac{d}{dx}$ diferansiyel operatörünü üç fonksiyona uygulayın:',
     problemMath: 'D(e^{-3x}), \\qquad D(6x^5 - 4x), \\qquad D(\\tan 3x)',
     steps: [
@@ -220,7 +220,7 @@ export const differentialOperatorsExamples: WorkedExample[] = [
   },
   {
     id: 'differential-operators-ex-3',
-    source: 'diff eq 26 27 8 .pdf, s. 2 (Example 1)',
+    source: 'Ders 8, s. 2 (Example 1)',
     problem: '$L = D^2 + 2D - 4$ operatörünü $y = e^{2x}$ fonksiyonuna uygulayın:',
     problemMath: '(D^2 + 2D - 4)e^{2x}',
     steps: [
@@ -239,7 +239,7 @@ export const differentialOperatorsExamples: WorkedExample[] = [
   },
   {
     id: 'differential-operators-ex-4',
-    source: 'diff eq 26 27 8 .pdf, s. 2 (Example 2)',
+    source: 'Ders 8, s. 2 (Example 2)',
     problem: '$L = D^2 - 3D + 2$ operatörünü $y = \\sin x$ fonksiyonuna uygulayın:',
     problemMath: '(D^2 - 3D + 2)\\sin x',
     steps: [
@@ -258,7 +258,7 @@ export const differentialOperatorsExamples: WorkedExample[] = [
   },
   {
     id: 'differential-operators-ex-5',
-    source: 'diff eq 26 27 8 .pdf, s. 3 (Example 1)',
+    source: 'Ders 8, s. 3 (Example 1)',
     problem: 'Sabit katsayılı $L_1 = D + 1$ ve $L_2 = D - 1$ operatörlerinin çarpımını bulun:',
     problemMath: '(L_1 L_2)y = L_1(L_2 y)',
     steps: [
@@ -272,7 +272,7 @@ export const differentialOperatorsExamples: WorkedExample[] = [
   },
   {
     id: 'differential-operators-ex-6',
-    source: 'diff eq 26 27 8 .pdf, s. 3 (Example 2)',
+    source: 'Ders 8, s. 3 (Example 2)',
     problem: 'Değişken katsayılı $L_1 = xD + 1$ ve $L_2 = xD - 1$ operatörlerinin çarpımını bulun:',
     problemMath: '(xD + 1)(xD - 1)y',
     steps: [
@@ -292,7 +292,7 @@ export const differentialOperatorsExamples: WorkedExample[] = [
   },
   {
     id: 'differential-operators-ex-7',
-    source: 'diff eq 26 27 8 .pdf, s. 4',
+    source: 'Ders 8, s. 4',
     problem: '$L_1 = D$ ve $L_2 = xD$ için $L_1 L_2$ ve $L_2 L_1$ çarpımlarını bulun ve değişmelilik özelliğini kontrol edin:',
     problemMath: 'L_1 = D, \\qquad L_2 = xD',
     steps: [
@@ -311,7 +311,7 @@ export const differentialOperatorsExamples: WorkedExample[] = [
   },
   {
     id: 'differential-operators-ex-8',
-    source: 'diff eq 26 27 8 .pdf, s. 5 (Properties i ve ii)',
+    source: 'Ders 8, s. 5 (Properties i ve ii)',
     problem: 'Operatör toplamanın değişme ve birleşme özelliklerini kontrol edin:',
     problemMath: '\\text{(i) } L_1 = D^2 + 2D,\\; L_2 = 3D - 1; \\qquad \\text{(ii) } L_1 = D^2,\\; L_2 = 2D,\\; L_3 = 4',
     steps: [
@@ -330,7 +330,7 @@ export const differentialOperatorsExamples: WorkedExample[] = [
   },
   {
     id: 'differential-operators-ex-9',
-    source: 'diff eq 26 27 8 .pdf, s. 6 (Properties iii, iv, v)',
+    source: 'Ders 8, s. 6 (Properties iii, iv, v)',
     problem: 'Dağılma özelliklerini (iii, iv) ve çarpmanın birleşme özelliğini (v) kontrol edin:',
     problemMath:
       '\\text{(iii) } x(D+2); \\qquad \\text{(iv) } 3(D^2 - D); \\qquad \\text{(v) } D\\bigl((D+1)(D-2)\\bigr)',
@@ -355,7 +355,7 @@ export const differentialOperatorsExamples: WorkedExample[] = [
   },
   {
     id: 'differential-operators-ex-10',
-    source: 'diff eq 26 27 8 .pdf, s. 7 (Property vi)',
+    source: 'Ders 8, s. 7 (Property vi)',
     problem: '$L_1 = D,\\; L_2 = D^2,\\; L_3 = 3x$ için çarpmanın toplama üzerine dağılma özelliğini kontrol edin:',
     problemMath: 'L_1(L_2 + L_3)y \\stackrel{?}{=} (L_1 L_2 + L_1 L_3)y',
     steps: [

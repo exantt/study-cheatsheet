@@ -3,7 +3,7 @@ import type { WorkedExample } from '../../../../types/course';
 export const bernoulliExamples: WorkedExample[] = [
   {
     id: 'bernoulli-ex-1',
-    source: 'diff eq 26 27 4.pdf, p. 1',
+    source: 'Lecture 4, p. 1',
     problem: 'Solve the Bernoulli differential equation:',
     problemMath: '\\frac{dy}{dx} + y = xy^3',
     steps: [
@@ -33,7 +33,7 @@ export const bernoulliExamples: WorkedExample[] = [
   },
   {
     id: 'bernoulli-ex-2',
-    source: 'diff eq 26 27 4.pdf, p. 2 (Example 1)',
+    source: 'Lecture 4, p. 2 (Example 1)',
     problem: 'Solve the Bernoulli equation:',
     problemMath: "3y^2 y' + y^3 = e^{-x}",
     steps: [
@@ -57,7 +57,7 @@ export const bernoulliExamples: WorkedExample[] = [
   },
   {
     id: 'bernoulli-ex-3',
-    source: 'diff eq 26 27 4.pdf, p. 2 (Example 2)',
+    source: 'Lecture 4, p. 2 (Example 2)',
     problem: 'Solve the Bernoulli equation:',
     problemMath: "x\\frac{dy}{dx} + y = -2x^6 y^4",
     steps: [
@@ -81,7 +81,7 @@ export const bernoulliExamples: WorkedExample[] = [
   },
   {
     id: 'bernoulli-ex-4',
-    source: 'diff eq 26 27 4.pdf, p. 3 (Example)',
+    source: 'Lecture 4, p. 3 (Example)',
     problem: 'Solve the Bernoulli equation ($a \\in \\mathbb{R}$):',
     problemMath: "(1 - x^2)y' - xy = axy^2 \\quad (a \\in \\mathbb{R})",
     steps: [
@@ -106,7 +106,7 @@ export const bernoulliExamples: WorkedExample[] = [
   },
   {
     id: 'bernoulli-ex-5',
-    source: 'diff eq 26 27 4.pdf, p. 3 (Exercise 1)',
+    source: 'Lecture 4, p. 3 (Exercise 1)',
     problem: 'Solve the exercise:',
     problemMath: "xy' = 2(y - \\sqrt{xy})",
     steps: [
@@ -130,7 +130,7 @@ export const bernoulliExamples: WorkedExample[] = [
   },
   {
     id: 'bernoulli-ex-6',
-    source: 'diff eq 26 27 4.pdf, p. 3 (Exercise 2)',
+    source: 'Lecture 4, p. 3 (Exercise 2)',
     problem: 'Solve the exercise (Bernoulli equation in $x(y)$):',
     problemMath: '2y\\,dx + x(x^2 \\ln y - 1)\\,dy = 0',
     steps: [
@@ -157,7 +157,7 @@ export const bernoulliExamples: WorkedExample[] = [
 export const riccatiExamples: WorkedExample[] = [
   {
     id: 'riccati-ex-1',
-    source: 'diff eq 26 27 4.pdf, p. 5',
+    source: 'Lecture 4, p. 5',
     problem: 'Solve the Riccati equation, given the particular solution $y_1 = \\frac{2}{x}$:',
     problemMath: "y' + y^2 + \\frac{1}{x}y - \\frac{4}{x^2} = 0, \\qquad y_1 = \\frac{2}{x}",
     steps: [
@@ -192,7 +192,7 @@ export const riccatiExamples: WorkedExample[] = [
   },
   {
     id: 'riccati-ex-2',
-    source: 'diff eq 26 27 4.pdf, p. 4',
+    source: 'Lecture 4, p. 4',
     problem: 'Solve the Riccati equation, given the particular solution $y_1 = 1$:',
     problemMath: "\\frac{dy}{dx} = (1 - x)y^2 + (2x - 1)y - x, \\qquad y_1 = 1",
     steps: [
@@ -216,7 +216,7 @@ export const riccatiExamples: WorkedExample[] = [
   },
   {
     id: 'riccati-ex-3',
-    source: 'diff eq 26 27 4.pdf, p. 6 (Example)',
+    source: 'Lecture 4, p. 6 (Example)',
     problem: 'Solve the Riccati equation, given the particular solution $y_1 = x$:',
     problemMath: "y' + 2xy = 1 + x^2 + y^2, \\qquad y_1 = x",
     steps: [
@@ -235,7 +235,7 @@ export const riccatiExamples: WorkedExample[] = [
   },
   {
     id: 'riccati-ex-4',
-    source: 'diff eq 26 27 4.pdf, p. 6 (Exercise 1)',
+    source: 'Lecture 4, p. 6 (Exercise 1)',
     problem: 'Solve the exercise (spot a simple particular solution $y_1$):',
     problemMath: "xy' - y^2 + (2x + 1)y = x^2 + 2x",
     steps: [
@@ -259,7 +259,7 @@ export const riccatiExamples: WorkedExample[] = [
   },
   {
     id: 'riccati-ex-5',
-    source: 'diff eq 26 27 4.pdf, p. 6 (Exercise 2)',
+    source: 'Lecture 4, p. 6 (Exercise 2)',
     problem: 'Solve the exercise (find a particular solution $y_1$):',
     problemMath: "e^{-x}\\frac{dy}{dx} + y^2 - 2ye^x = 1 - e^{2x}",
     steps: [
@@ -286,7 +286,7 @@ export const riccatiExamples: WorkedExample[] = [
 export const applicationsExamples: WorkedExample[] = [
   {
     id: 'applications-ex-1',
-    source: 'diff eq 26 27 4.pdf, p. 9 (Example 1)',
+    source: 'Lecture 4, p. 9 (Example 1)',
     problem:
       'A body at temperature $80^\\circ F$ is placed at $t = 0$ in a medium with constant temperature $50^\\circ F$. After $5$ minutes, its temperature drops to $70^\\circ F$. Find: (a) the temperature after $10$ minutes; (b) the time when the temperature reaches $60^\\circ F$.',
     problemMath: '\\frac{dT}{dt} = -k(T - 50), \\quad T(0)=80, \\quad T(5)=70',
@@ -322,7 +322,7 @@ export const applicationsExamples: WorkedExample[] = [
   },
   {
     id: 'applications-ex-2',
-    source: 'diff eq 26 27 4.pdf, p. 10 (Example 2)',
+    source: 'Lecture 4, p. 10 (Example 2)',
     problem:
       'A cup of coffee has an initial temperature of $150^\\circ F$. After $1$ minute, its temperature is $135^\\circ F$. The room temperature is $70^\\circ F$. Find: (a) the temperature of the coffee after $t$ minutes; (b) how many minutes it takes to cool to $75^\\circ F$.',
     problemMath: '\\frac{dT}{dt} = -k(T - 70), \\quad T(0)=150, \\quad T(1)=135',
@@ -348,7 +348,7 @@ export const applicationsExamples: WorkedExample[] = [
   },
   {
     id: 'applications-ex-3',
-    source: 'diff eq 26 27 4.pdf, p. 11 (Growth & Decay — Example 1)',
+    source: 'Lecture 4, p. 11 (Growth & Decay — Example 1)',
     problem:
       'A bacterial culture grows at a rate proportional to its current size. After $1$ hour there are $1000$ bacteria, and after $4$ hours there are $3000$. Find: (a) the number of bacteria at time $t$; (b) the initial count at $t = 0$.',
     problemMath: '\\frac{dN}{dt} = kN, \\quad N(1) = 1000, \\quad N(4) = 3000',
@@ -374,7 +374,7 @@ export const applicationsExamples: WorkedExample[] = [
   },
   {
     id: 'applications-ex-4',
-    source: 'diff eq 26 27 4.pdf, p. 12 (Growth & Decay — Example 2)',
+    source: 'Lecture 4, p. 12 (Growth & Decay — Example 2)',
     problem:
       'A country’s population grows proportionally to its size. In $2$ years it doubled, and after $3$ years it reached $20\\,000$ people. Estimate the initial population.',
     problemMath: '\\frac{dN}{dt} = kN, \\quad N(2) = 2N_0, \\quad N(3) = 20\\,000',

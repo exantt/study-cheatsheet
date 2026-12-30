@@ -3,7 +3,7 @@ import type { WorkedExample } from '../../../../types/course';
 export const classificationExamples: WorkedExample[] = [
   {
     id: 'classification-ex-1',
-    source: 'diff eq 26 27 1.pdf, s. 3 ve 6',
+    source: 'Ders 1, s. 3 ve 6',
     problem:
       'Bölüm A: denklemin mertebesini ve derecesini belirleyin. Bölüm B: türevin karesini içeren denklem için genel, özel ve tekil çözümleri belirtin.',
     problemMath:
@@ -33,7 +33,7 @@ export const classificationExamples: WorkedExample[] = [
   },
   {
     id: 'classification-ex-2',
-    source: 'diff eq 26 27 1.pdf, s. 3',
+    source: 'Ders 1, s. 3',
     problem: 'Aşağıdaki denklemlerin mertebesini ve derecesini belirleyin:',
     problemMath:
       "(y''')^3 = (1 + y')^{5/2}; \\quad \\sin(y') + y = 0; \\quad \\ln(y') + y = 0; \\quad \\cos(y'') + y' = 0",
@@ -56,7 +56,7 @@ export const classificationExamples: WorkedExample[] = [
   },
   {
     id: 'classification-ex-3',
-    source: 'diff eq 26 27 1.pdf, s. 5',
+    source: 'Ders 1, s. 5',
     problem: 'Dört diferansiyel denklemin tam sınıflandırmasını yapın (mertebe, derece, lineerlik, katsayılar, homojenlik):',
     problemMath:
       "\\text{(1) } y''+5y'+6y=0; \\quad \\text{(2) } y^{(4)}+x^3y'''-xe^xy=\\sin x; \\quad \\text{(3) } y''+2y'-y^2=0; \\quad \\text{(4) } (y^{(4)})^2+x^3(y''')^3-xe^xy=\\sin x",
@@ -77,7 +77,7 @@ export const classificationExamples: WorkedExample[] = [
   },
   {
     id: 'classification-ex-4',
-    source: 'diff eq 26 27 1.pdf, s. 5',
+    source: 'Ders 1, s. 5',
     problem: 'Denklemin genel çözümünü bulun ve özel çözümlerine örnekler verin:',
     problemMath: "y' = 3x^2",
     steps: [
@@ -98,7 +98,7 @@ export const classificationExamples: WorkedExample[] = [
   },
   {
     id: 'classification-ex-5',
-    source: 'diff eq 26 27 1.pdf, s. 6',
+    source: 'Ders 1, s. 6',
     problem: '$y = c_1 \\sin 2x + c_2 \\cos 2x$ fonksiyonunun şu denklemin çözümü olduğunu doğrulayın:',
     problemMath: "y'' + 4y = 0",
     steps: [
@@ -117,7 +117,7 @@ export const classificationExamples: WorkedExample[] = [
   },
   {
     id: 'classification-ex-6',
-    source: 'diff eq 26 27 1.pdf, s. 7 (Example 1)',
+    source: 'Ders 1, s. 7 (Example 1)',
     problem: '$y(t) = e^{2t} - \\frac{3}{2}$ fonksiyonunun şu denklemin çözümü olduğunu gösterin:',
     problemMath: "\\frac{dy}{dt} = 2y + 3",
     steps: [
@@ -136,7 +136,7 @@ export const classificationExamples: WorkedExample[] = [
   },
   {
     id: 'classification-ex-7',
-    source: 'diff eq 26 27 1.pdf, s. 7 (Example 2)',
+    source: 'Ders 1, s. 7 (Example 2)',
     problem: '$f(x) = (x^3 + c)e^{-3x}$ fonksiyonunun (her $c$ için) şu denklemin çözümü olduğunu doğrulayın:',
     problemMath: "y' + 3y = 3x^2 e^{-3x}",
     steps: [
@@ -155,7 +155,7 @@ export const classificationExamples: WorkedExample[] = [
   },
   {
     id: 'classification-ex-8',
-    source: 'diff eq 26 27 1.pdf, s. 8',
+    source: 'Ders 1, s. 8',
     problem: '$y = e^x + 1$ fonksiyonunun şu denklemin çözümü olduğunu doğrulayın:',
     problemMath: "y'' - y' = 0",
     steps: [
@@ -177,7 +177,7 @@ export const classificationExamples: WorkedExample[] = [
 export const familyOfCurvesExamples: WorkedExample[] = [
   {
     id: 'family-of-curves-ex-1',
-    source: 'diff eq 26 27 1.pdf, s. 12',
+    source: 'Ders 1, s. 12',
     problem: 'Parabol ailesinin diferansiyel denklemini bulun:',
     problemMath: 'y = cx^2',
     steps: [
@@ -204,7 +204,7 @@ export const familyOfCurvesExamples: WorkedExample[] = [
   },
   {
     id: 'family-of-curves-ex-2',
-    source: 'diff eq 26 27 1.pdf, s. 9 (Example 1)',
+    source: 'Ders 1, s. 9 (Example 1)',
     problem: 'Denklemin genel çözümünü doğrudan integral alarak bulun:',
     problemMath: "y' = x",
     steps: [
@@ -218,7 +218,7 @@ export const familyOfCurvesExamples: WorkedExample[] = [
   },
   {
     id: 'family-of-curves-ex-3',
-    source: 'diff eq 26 27 1.pdf, s. 9 (Example 2)',
+    source: 'Ders 1, s. 9 (Example 2)',
     problem: 'İkinci mertebeden denklemin genel çözümünü bulun:',
     problemMath: "y'' = \\sin x",
     steps: [
@@ -238,7 +238,7 @@ export const familyOfCurvesExamples: WorkedExample[] = [
   },
   {
     id: 'family-of-curves-ex-4',
-    source: 'diff eq 26 27 1.pdf, s. 10',
+    source: 'Ders 1, s. 10',
     problem: 'Problemlerden hangisinin Başlangıç Değer Problemi (BDP), hangisinin Sınır Değer Problemi (SDP) olduğunu belirleyin:',
     problemMath:
       "\\text{(1) } y'' + 2y' = e^x,\\; y(\\pi)=1,\\; y'(\\pi)=2; \\qquad \\text{(2) } y'' + 2y' = e^x,\\; y(0)=1,\\; y(1)=1",
@@ -253,7 +253,7 @@ export const familyOfCurvesExamples: WorkedExample[] = [
   },
   {
     id: 'family-of-curves-ex-5',
-    source: 'diff eq 26 27 1.pdf, s. 11',
+    source: 'Ders 1, s. 11',
     problem: 'Başlangıç Değer Problemini çözün (özel çözümü bulun):',
     problemMath: "y' = x^3, \\qquad y(1) = 2",
     steps: [
@@ -272,7 +272,7 @@ export const familyOfCurvesExamples: WorkedExample[] = [
   },
   {
     id: 'family-of-curves-ex-6',
-    source: 'diff eq 26 27 1.pdf, s. 13 (Example 1)',
+    source: 'Ders 1, s. 13 (Example 1)',
     problem: 'Hiperbol ailesinin diferansiyel denklemini bulun:',
     problemMath: '3x^2 - y^2 = c',
     steps: [
@@ -287,7 +287,7 @@ export const familyOfCurvesExamples: WorkedExample[] = [
   },
   {
     id: 'family-of-curves-ex-7',
-    source: 'diff eq 26 27 1.pdf, s. 13 (Example 2)',
+    source: 'Ders 1, s. 13 (Example 2)',
     problem: 'İki parametreli eğri ailesinin diferansiyel denklemini bulun:',
     problemMath: 'y = Ae^x + Be^{-x}',
     steps: [
@@ -306,7 +306,7 @@ export const familyOfCurvesExamples: WorkedExample[] = [
   },
   {
     id: 'family-of-curves-ex-8',
-    source: 'diff eq 26 27 1.pdf, s. 14',
+    source: 'Ders 1, s. 14',
     problem: 'İki parametreli eğri ailesinin diferansiyel denklemini bulun:',
     problemMath: 'y = c_1 \\sin x + c_2 \\cos x',
     steps: [

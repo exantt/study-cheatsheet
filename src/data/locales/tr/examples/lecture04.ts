@@ -3,7 +3,7 @@ import type { WorkedExample } from '../../../../types/course';
 export const bernoulliExamples: WorkedExample[] = [
   {
     id: 'bernoulli-ex-1',
-    source: 'diff eq 26 27 4.pdf, s. 1',
+    source: 'Ders 4, s. 1',
     problem: 'Bernoulli diferansiyel denklemini çözün:',
     problemMath: '\\frac{dy}{dx} + y = xy^3',
     steps: [
@@ -33,7 +33,7 @@ export const bernoulliExamples: WorkedExample[] = [
   },
   {
     id: 'bernoulli-ex-2',
-    source: 'diff eq 26 27 4.pdf, s. 2 (Example 1)',
+    source: 'Ders 4, s. 2 (Example 1)',
     problem: 'Bernoulli denklemini çözün:',
     problemMath: "3y^2 y' + y^3 = e^{-x}",
     steps: [
@@ -57,7 +57,7 @@ export const bernoulliExamples: WorkedExample[] = [
   },
   {
     id: 'bernoulli-ex-3',
-    source: 'diff eq 26 27 4.pdf, s. 2 (Example 2)',
+    source: 'Ders 4, s. 2 (Example 2)',
     problem: 'Bernoulli denklemini çözün:',
     problemMath: "x\\frac{dy}{dx} + y = -2x^6 y^4",
     steps: [
@@ -81,7 +81,7 @@ export const bernoulliExamples: WorkedExample[] = [
   },
   {
     id: 'bernoulli-ex-4',
-    source: 'diff eq 26 27 4.pdf, s. 3 (Example)',
+    source: 'Ders 4, s. 3 (Example)',
     problem: 'Bernoulli denklemini çözün ($a \\in \\mathbb{R}$):',
     problemMath: "(1 - x^2)y' - xy = axy^2 \\quad (a \\in \\mathbb{R})",
     steps: [
@@ -106,7 +106,7 @@ export const bernoulliExamples: WorkedExample[] = [
   },
   {
     id: 'bernoulli-ex-5',
-    source: 'diff eq 26 27 4.pdf, s. 3 (Exercise 1)',
+    source: 'Ders 4, s. 3 (Exercise 1)',
     problem: 'Alıştırmayı çözün:',
     problemMath: "xy' = 2(y - \\sqrt{xy})",
     steps: [
@@ -130,7 +130,7 @@ export const bernoulliExamples: WorkedExample[] = [
   },
   {
     id: 'bernoulli-ex-6',
-    source: 'diff eq 26 27 4.pdf, s. 3 (Exercise 2)',
+    source: 'Ders 4, s. 3 (Exercise 2)',
     problem: 'Alıştırmayı çözün ($x(y)$\'ye göre Bernoulli):',
     problemMath: '2y\\,dx + x(x^2 \\ln y - 1)\\,dy = 0',
     steps: [
@@ -157,7 +157,7 @@ export const bernoulliExamples: WorkedExample[] = [
 export const riccatiExamples: WorkedExample[] = [
   {
     id: 'riccati-ex-1',
-    source: 'diff eq 26 27 4.pdf, s. 5',
+    source: 'Ders 4, s. 5',
     problem: '$y_1 = \\frac{2}{x}$ özel çözümünü bilerek Riccati denklemini çözün:',
     problemMath: "y' + y^2 + \\frac{1}{x}y - \\frac{4}{x^2} = 0, \\qquad y_1 = \\frac{2}{x}",
     steps: [
@@ -192,7 +192,7 @@ export const riccatiExamples: WorkedExample[] = [
   },
   {
     id: 'riccati-ex-2',
-    source: 'diff eq 26 27 4.pdf, s. 4',
+    source: 'Ders 4, s. 4',
     problem: '$y_1 = 1$ özel çözümünü bilerek Riccati denklemini çözün:',
     problemMath: "\\frac{dy}{dx} = (1 - x)y^2 + (2x - 1)y - x, \\qquad y_1 = 1",
     steps: [
@@ -216,7 +216,7 @@ export const riccatiExamples: WorkedExample[] = [
   },
   {
     id: 'riccati-ex-3',
-    source: 'diff eq 26 27 4.pdf, s. 6 (Example)',
+    source: 'Ders 4, s. 6 (Example)',
     problem: '$y_1 = x$ özel çözümünü bilerek Riccati denklemini çözün:',
     problemMath: "y' + 2xy = 1 + x^2 + y^2, \\qquad y_1 = x",
     steps: [
@@ -235,7 +235,7 @@ export const riccatiExamples: WorkedExample[] = [
   },
   {
     id: 'riccati-ex-4',
-    source: 'diff eq 26 27 4.pdf, s. 6 (Exercise 1)',
+    source: 'Ders 4, s. 6 (Exercise 1)',
     problem: 'Alıştırmayı çözün (basit bir $y_1$ özel çözümü bulun):',
     problemMath: "xy' - y^2 + (2x + 1)y = x^2 + 2x",
     steps: [
@@ -259,7 +259,7 @@ export const riccatiExamples: WorkedExample[] = [
   },
   {
     id: 'riccati-ex-5',
-    source: 'diff eq 26 27 4.pdf, s. 6 (Exercise 2)',
+    source: 'Ders 4, s. 6 (Exercise 2)',
     problem: 'Alıştırmayı çözün (bir $y_1$ özel çözümü bulun):',
     problemMath: "e^{-x}\\frac{dy}{dx} + y^2 - 2ye^x = 1 - e^{2x}",
     steps: [
@@ -286,7 +286,7 @@ export const riccatiExamples: WorkedExample[] = [
 export const applicationsExamples: WorkedExample[] = [
   {
     id: 'applications-ex-1',
-    source: 'diff eq 26 27 4.pdf, s. 9 (Example 1)',
+    source: 'Ders 4, s. 9 (Example 1)',
     problem:
       'Sıcaklığı $80^\\circ F$ olan bir cisim $t = 0$ anında sıcaklığı sabit $50^\\circ F$ olan bir ortama konuluyor. $5$ dakika sonra cismin sıcaklığı $70^\\circ F$ değerine düşüyor. Bulun: (a) $10$ dakika sonraki sıcaklığı; (b) sıcaklığın $60^\\circ F$ olacağı süreyi.',
     problemMath: '\\frac{dT}{dt} = -k(T - 50), \\quad T(0)=80, \\quad T(5)=70',
@@ -322,7 +322,7 @@ export const applicationsExamples: WorkedExample[] = [
   },
   {
     id: 'applications-ex-2',
-    source: 'diff eq 26 27 4.pdf, s. 10 (Example 2)',
+    source: 'Ders 4, s. 10 (Example 2)',
     problem:
       'Bir fincan kahvenin başlangıç sıcaklığı $150^\\circ F$\'dir. $1$ dakika sonra sıcaklığı $135^\\circ F$ olur. Oda sıcaklığı $70^\\circ F$\'dir. Bulun: (a) $t$ dakika sonraki kahve sıcaklığını; (b) kahvenin $75^\\circ F$ sıcaklığına kaç dakika sonra soğuyacağını.',
     problemMath: '\\frac{dT}{dt} = -k(T - 70), \\quad T(0)=150, \\quad T(1)=135',
@@ -348,7 +348,7 @@ export const applicationsExamples: WorkedExample[] = [
   },
   {
     id: 'applications-ex-3',
-    source: 'diff eq 26 27 4.pdf, s. 11 (Growth & Decay — Example 1)',
+    source: 'Ders 4, s. 11 (Growth & Decay — Example 1)',
     problem:
       'Bir bakteri kültürü mevcut miktarıyla orantılı bir hızda büyümektedir. $1$ saat sonra $1000$ bakteri, $4$ saat sonra $3000$ bakteri gözlemlenir. Bulun: (a) $t$ anındaki bakteri sayısını; (b) $t = 0$ anındaki başlangıç sayısını.',
     problemMath: '\\frac{dN}{dt} = kN, \\quad N(1) = 1000, \\quad N(4) = 3000',
@@ -374,7 +374,7 @@ export const applicationsExamples: WorkedExample[] = [
   },
   {
     id: 'applications-ex-4',
-    source: 'diff eq 26 27 4.pdf, s. 12 (Growth & Decay — Example 2)',
+    source: 'Ders 4, s. 12 (Growth & Decay — Example 2)',
     problem:
       'Bir ülkenin nüfusu mevcut büyüklüğüyle orantılı olarak artmaktadır. $2$ yılda iki katına çıkmış ve $3$ yıl sonra $20\\,000$ kişi olmuştur. Başlangıç nüfusunu tahmin edin.',
     problemMath: '\\frac{dN}{dt} = kN, \\quad N(2) = 2N_0, \\quad N(3) = 20\\,000',

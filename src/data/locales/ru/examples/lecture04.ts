@@ -3,7 +3,7 @@
 export const bernoulliExamples: WorkedExample[] = [
   {
     id: 'bernoulli-ex-1',
-    source: 'diff eq 26 27 4.pdf, стр. 1',
+    source: 'Лекция 4, стр. 1',
     problem: 'Решите дифференциальное уравнение Бернулли:',
     problemMath: '\\frac{dy}{dx} + y = xy^3',
     steps: [
@@ -33,7 +33,7 @@ export const bernoulliExamples: WorkedExample[] = [
   },
   {
     id: 'bernoulli-ex-2',
-    source: 'diff eq 26 27 4.pdf, стр. 2 (Example 1)',
+    source: 'Лекция 4, стр. 2 (Example 1)',
     problem: 'Решите уравнение Бернулли:',
     problemMath: "3y^2 y' + y^3 = e^{-x}",
     steps: [
@@ -57,7 +57,7 @@ export const bernoulliExamples: WorkedExample[] = [
   },
   {
     id: 'bernoulli-ex-3',
-    source: 'diff eq 26 27 4.pdf, стр. 2 (Example 2)',
+    source: 'Лекция 4, стр. 2 (Example 2)',
     problem: 'Решите уравнение Бернулли:',
     problemMath: "x\\frac{dy}{dx} + y = -2x^6 y^4",
     steps: [
@@ -81,7 +81,7 @@ export const bernoulliExamples: WorkedExample[] = [
   },
   {
     id: 'bernoulli-ex-4',
-    source: 'diff eq 26 27 4.pdf, стр. 3 (Example)',
+    source: 'Лекция 4, стр. 3 (Example)',
     problem: 'Решите уравнение Бернулли ($a \\in \\mathbb{R}$):',
     problemMath: "(1 - x^2)y' - xy = axy^2 \\quad (a \\in \\mathbb{R})",
     steps: [
@@ -106,7 +106,7 @@ export const bernoulliExamples: WorkedExample[] = [
   },
   {
     id: 'bernoulli-ex-5',
-    source: 'diff eq 26 27 4.pdf, стр. 3 (Exercise 1)',
+    source: 'Лекция 4, стр. 3 (Exercise 1)',
     problem: 'Решите упражнение:',
     problemMath: "xy' = 2(y - \\sqrt{xy})",
     steps: [
@@ -130,7 +130,7 @@ export const bernoulliExamples: WorkedExample[] = [
   },
   {
     id: 'bernoulli-ex-6',
-    source: 'diff eq 26 27 4.pdf, стр. 3 (Exercise 2)',
+    source: 'Лекция 4, стр. 3 (Exercise 2)',
     problem: 'Решите упражнение (Бернулли относительно $x(y)$):',
     problemMath: '2y\\,dx + x(x^2 \\ln y - 1)\\,dy = 0',
     steps: [
@@ -157,7 +157,7 @@ export const bernoulliExamples: WorkedExample[] = [
 export const riccatiExamples: WorkedExample[] = [
   {
     id: 'riccati-ex-1',
-    source: 'diff eq 26 27 4.pdf, стр. 5',
+    source: 'Лекция 4, стр. 5',
     problem: 'Решите уравнение Риккати, зная частное решение $y_1 = \\frac{2}{x}$:',
     problemMath: "y' + y^2 + \\frac{1}{x}y - \\frac{4}{x^2} = 0, \\qquad y_1 = \\frac{2}{x}",
     steps: [
@@ -192,7 +192,7 @@ export const riccatiExamples: WorkedExample[] = [
   },
   {
     id: 'riccati-ex-2',
-    source: 'diff eq 26 27 4.pdf, стр. 4',
+    source: 'Лекция 4, стр. 4',
     problem: 'Решите уравнение Риккати, зная частное решение $y_1 = 1$:',
     problemMath: "\\frac{dy}{dx} = (1 - x)y^2 + (2x - 1)y - x, \\qquad y_1 = 1",
     steps: [
@@ -216,7 +216,7 @@ export const riccatiExamples: WorkedExample[] = [
   },
   {
     id: 'riccati-ex-3',
-    source: 'diff eq 26 27 4.pdf, стр. 6 (Example)',
+    source: 'Лекция 4, стр. 6 (Example)',
     problem: 'Решите уравнение Риккати, зная частное решение $y_1 = x$:',
     problemMath: "y' + 2xy = 1 + x^2 + y^2, \\qquad y_1 = x",
     steps: [
@@ -235,7 +235,7 @@ export const riccatiExamples: WorkedExample[] = [
   },
   {
     id: 'riccati-ex-4',
-    source: 'diff eq 26 27 4.pdf, стр. 6 (Exercise 1)',
+    source: 'Лекция 4, стр. 6 (Exercise 1)',
     problem: 'Решите упражнение (подберите простое частное решение $y_1$):',
     problemMath: "xy' - y^2 + (2x + 1)y = x^2 + 2x",
     steps: [
@@ -259,7 +259,7 @@ export const riccatiExamples: WorkedExample[] = [
   },
   {
     id: 'riccati-ex-5',
-    source: 'diff eq 26 27 4.pdf, стр. 6 (Exercise 2)',
+    source: 'Лекция 4, стр. 6 (Exercise 2)',
     problem: 'Решите упражнение (подберите частное решение $y_1$):',
     problemMath: "e^{-x}\\frac{dy}{dx} + y^2 - 2ye^x = 1 - e^{2x}",
     steps: [
@@ -286,7 +286,7 @@ export const riccatiExamples: WorkedExample[] = [
 export const applicationsExamples: WorkedExample[] = [
   {
     id: 'applications-ex-1',
-    source: 'diff eq 26 27 4.pdf, стр. 9 (Example 1)',
+    source: 'Лекция 4, стр. 9 (Example 1)',
     problem:
       'Тело температуры $80^\\circ F$ помещают при $t = 0$ в среду с постоянной температурой $50^\\circ F$. Через $5$ минут температура тела упала до $70^\\circ F$. Найдите: (a) температуру через $10$ минут; (b) время, когда температура станет $60^\\circ F$.',
     problemMath: '\\frac{dT}{dt} = -k(T - 50), \\quad T(0)=80, \\quad T(5)=70',
@@ -322,7 +322,7 @@ export const applicationsExamples: WorkedExample[] = [
   },
   {
     id: 'applications-ex-2',
-    source: 'diff eq 26 27 4.pdf, стр. 10 (Example 2)',
+    source: 'Лекция 4, стр. 10 (Example 2)',
     problem:
       'Чашка кофе имеет начальную температуру $150^\\circ F$. Через $1$ минуту её температура равна $135^\\circ F$. Температура комнаты $70^\\circ F$. Найдите: (a) температуру кофе через $t$ минут; (b) через сколько минут кофе остынет до $75^\\circ F$.',
     problemMath: '\\frac{dT}{dt} = -k(T - 70), \\quad T(0)=150, \\quad T(1)=135',
@@ -348,7 +348,7 @@ export const applicationsExamples: WorkedExample[] = [
   },
   {
     id: 'applications-ex-3',
-    source: 'diff eq 26 27 4.pdf, стр. 11 (Growth & Decay — Example 1)',
+    source: 'Лекция 4, стр. 11 (Growth & Decay — Example 1)',
     problem:
       'Культура бактерий растёт со скоростью, пропорциональной текущему количеству. Через $1$ час наблюдается $1000$ бактерий, через $4$ часа — $3000$. Найдите: (a) количество бактерий в момент $t$; (b) начальное количество при $t = 0$.',
     problemMath: '\\frac{dN}{dt} = kN, \\quad N(1) = 1000, \\quad N(4) = 3000',
@@ -374,7 +374,7 @@ export const applicationsExamples: WorkedExample[] = [
   },
   {
     id: 'applications-ex-4',
-    source: 'diff eq 26 27 4.pdf, стр. 12 (Growth & Decay — Example 2)',
+    source: 'Лекция 4, стр. 12 (Growth & Decay — Example 2)',
     problem:
       'Население страны растёт пропорционально своей численности. За $2$ года оно удвоилось, а через $3$ года составило $20\\,000$ человек. Оцените начальную численность населения.',
     problemMath: '\\frac{dN}{dt} = kN, \\quad N(2) = 2N_0, \\quad N(3) = 20\\,000',

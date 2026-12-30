@@ -7,6 +7,7 @@ import {
   laplaceBasicsExamples,
   laplaceOdeSystemsExamples,
 } from '../examples/lecture14';
+import { powerSeriesExamples } from '../examples/lecture15';
 
 export const systemsLaplaceTopics: Topic[] = [
   {
@@ -14,7 +15,6 @@ export const systemsLaplaceTopics: Topic[] = [
     branchId: 'systems-laplace',
     title: 'Normal & Matrix Form of Systems',
     titleEn: 'Normal & Matrix Form',
-    sourcePdf: 'diff eq 26 27 13sol .pdf',
     totalLectureExamples: systemsNormalMatrixExamples.length,
     generalFormLatex: "\\mathbf{x}' = A(t)\\mathbf{x} + \\mathbf{F}(t)",
     previewExampleLatex: "y^{(4)}+3y''-\\sin(t)y'+8y=t^2",
@@ -57,7 +57,6 @@ export const systemsLaplaceTopics: Topic[] = [
     branchId: 'systems-laplace',
     title: 'Operator Elimination for Systems',
     titleEn: 'Operator Elimination',
-    sourcePdf: 'diff eq 26 27 13sol .pdf',
     totalLectureExamples: systemsEliminationExamples.length,
     generalFormLatex: '(L_1 L_4 - L_2 L_3)x = L_4 f_1 - L_2 f_2',
     previewExampleLatex: "x' = y,\\; y' = x",
@@ -101,7 +100,6 @@ export const systemsLaplaceTopics: Topic[] = [
     branchId: 'systems-laplace',
     title: 'Laplace Transform: Table, L⁻¹ & Convolution',
     titleEn: 'Laplace Basics & Convolution',
-    sourcePdf: 'diff eq 26 27 14 (1).pdf',
     totalLectureExamples: laplaceBasicsExamples.length,
     generalFormLatex: 'F(s) = \\int_0^\\infty e^{-st} f(t)\\,dt',
     previewExampleLatex: '\\mathcal{L}^{-1}\\!\\left\\{\\frac{s+4}{s^2+4s+8}\\right\\}',
@@ -171,7 +169,6 @@ export const systemsLaplaceTopics: Topic[] = [
     branchId: 'systems-laplace',
     title: 'Solving IVPs & Systems via Laplace',
     titleEn: 'Solving IVPs & Systems via Laplace',
-    sourcePdf: 'diff eq 26 27 14 (1).pdf',
     totalLectureExamples: laplaceOdeSystemsExamples.length,
     generalFormLatex: "\\mathcal{L}\\{y''\\} = s^2 Y - sy(0) - y'(0)",
     previewExampleLatex: "y'' - 6y' + 5y = 3e^{2t}",
@@ -206,5 +203,77 @@ export const systemsLaplaceTopics: Topic[] = [
       },
     ],
     examples: laplaceOdeSystemsExamples,
+  },
+  {
+    id: 'power-series-solutions',
+    branchId: 'systems-laplace',
+    title: 'Power Series Solutions',
+    titleEn: 'Power Series Solutions',
+    totalLectureExamples: powerSeriesExamples.length,
+    generalFormLatex: 'y(x) = \\sum_{n=0}^{\\infty} c_n(x - a)^n',
+    previewExampleLatex: "(x - 3)y' + 2y = 0",
+    shortHint: 'Substitute a power series, shift indices, and solve the recurrence for cₙ',
+    algorithm: [
+      'Assume a power series solution centered at $a = 0$: $y = \\sum_{n=0}^{\\infty} c_n x^n$.',
+      "Differentiate term by term as many times as needed: $y' = \\sum_{n=1}^{\\infty} n c_n x^{n-1}$ and $y'' = \\sum_{n=2}^{\\infty} n(n - 1)c_n x^{n-2}$.",
+      'Substitute into the DE and distribute any polynomial factors (like $x$, $x^2$, or $x - 3$) directly into the sums.',
+      'Shift summation indices so every series contains $x^n$, and peel off any low-order terms ($n = 0$, $n = 1$, ...) so all remaining sums share the same lower index.',
+      'Combine into a single sum and apply the identity principle (set each coefficient of $x^n$ to $0$) to obtain the recurrence relation.',
+      'Compute coefficients recursively in terms of $c_0$ (and $c_1$ for 2nd order), group by arbitrary constants, and sum into known Maclaurin series whenever possible.',
+    ],
+    theory: [
+      {
+        heading: 'What Is a Power Series?',
+        body: 'Many differential equations with variable coefficients cannot be solved using elementary combinations of $e^x$, $\\sin x$, or polynomials. Instead, we look for a solution as an **infinite polynomial** — a **power series** centered at $x = a$ (most often $a = 0$):\n\nOn any interval $I$ where the partial sums $\\sum_{n=0}^{N} c_n x^n$ approach a finite limit as $N \\to \\infty$, the series converges and defines a smooth function $f(x)$. Even a finite partial sum gives a remarkably accurate approximation — for example, for $e^x$ the partial sum with $N = 10$ tracks the true curve far more closely than $N = 5$.',
+        formula:
+          '\\sum_{n=0}^{\\infty} c_n(x - a)^n = c_0 + c_1(x - a) + c_2(x - a)^2 + \\cdots \\xrightarrow{\\;a = 0\\;} \\sum_{n=0}^{\\infty} c_n x^n',
+      },
+      {
+        heading: 'Common Power Series Expansions',
+        body: 'After solving a recurrence relation, you can often recognize one of these standard series and write the answer in closed form:',
+        table: {
+          headers: ['Function', 'Power series expansion', 'Convergence'],
+          rows: [
+            ['$e^x$', '$\\sum_{n=0}^{\\infty} \\dfrac{x^n}{n!} = 1 + x + \\dfrac{x^2}{2!} + \\dfrac{x^3}{3!} + \\cdots$', 'All $x \\in \\mathbb{R}$'],
+            ['$\\cos x$', '$\\sum_{n=0}^{\\infty} \\dfrac{(-1)^n x^{2n}}{(2n)!} = 1 - \\dfrac{x^2}{2!} + \\dfrac{x^4}{4!} - \\cdots$', 'All $x \\in \\mathbb{R}$'],
+            ['$\\sin x$', '$\\sum_{n=0}^{\\infty} \\dfrac{(-1)^n x^{2n+1}}{(2n + 1)!} = x - \\dfrac{x^3}{3!} + \\dfrac{x^5}{5!} - \\cdots$', 'All $x \\in \\mathbb{R}$'],
+            ['$\\ln(1 + x)$', '$\\sum_{n=1}^{\\infty} \\dfrac{(-1)^{n+1} x^n}{n} = x - \\dfrac{x^2}{2} + \\dfrac{x^3}{3} - \\cdots$', '$-1 < x \\le 1$'],
+            ['$\\dfrac{1}{1 - x}$', '$\\sum_{n=0}^{\\infty} x^n = 1 + x + x^2 + x^3 + \\cdots$', '$|x| < 1$'],
+          ],
+        },
+      },
+      {
+        heading: 'Differentiation, Addition, and Index Shifting',
+        body: 'Within its interval of convergence, a power series behaves just like a polynomial — you can differentiate it term by term (for instance, differentiating $\\frac{1}{1 - x} = \\sum_{n=0}^{\\infty} x^n$ immediately yields $\\frac{1}{(1 - x)^2} = \\sum_{n=1}^{\\infty} n x^{n-1}$). To add or subtract two series, they **must** share the same starting index and the same power $x^n$.',
+        formula:
+          '\\sum_{n=T}^{\\infty} a_n x^n = \\sum_{n=T+k}^{\\infty} a_{n-k} x^{n-k} = \\sum_{n=T-k}^{\\infty} a_{n+k} x^{n+k}',
+        bullets: [
+          '**Peeling off initial terms:** when one sum starts higher than another, pull out the extra leading terms separately: $\\sum_{n=0}^{\\infty} c_n x^n = c_0 + c_1 x + \\sum_{n=2}^{\\infty} c_n x^n$.',
+          '**Dropping zero leading terms:** a sum like $\\sum_{n=1}^{\\infty} n c_n x^n$ can safely start at $n = 0$ because its $n = 0$ term is $0 \\cdot c_0 = 0$.',
+        ],
+      },
+      {
+        heading: 'Identity Principle and Recurrence Relations',
+        body: 'If two power series agree on an open interval $I$, then **all corresponding coefficients are equal**: $\\sum_{n=0}^{\\infty} a_n x^n = \\sum_{n=0}^{\\infty} b_n x^n \\implies a_n = b_n$ for every $n \\ge 0$. In particular, $\\sum_{n=0}^{\\infty} a_n x^n = 0$ forces $a_n = 0$ for every $n \\ge 0$, which yields the **recurrence relation** linking higher coefficients to earlier ones.',
+        callout: {
+          kind: 'warning',
+          text: 'Before setting coefficients to zero, make sure **both** the exponent $x^n$ **and** the lower summation index match across every sum. Handle leftover low-order terms separately (for example, $2c_2 = 0$ when solving $(x^2 + 1)y\'\' + xy\' + 2xy = 0$).',
+        },
+      },
+      {
+        heading: 'Radius of Convergence',
+        body: 'For a power series $\\sum c_n(x - a)^n$, if the limit $\\rho = \\lim_{n \\to \\infty} \\left|\\dfrac{c_n}{c_{n+1}}\\right|$ exists (finite or infinite), then $\\rho$ is the **radius of convergence**:',
+        bullets: [
+          '**$\\rho = 0$:** the series diverges for every $x \\neq a$.',
+          '**$0 < \\rho < \\infty$:** converges for $|x - a| < \\rho$ and diverges for $|x - a| > \\rho$.',
+          '**$\\rho = \\infty$:** converges for every real $x$.',
+        ],
+        callout: {
+          kind: 'tip',
+          text: 'Count your free constants as a sanity check: a **1st-order** DE leaves **one** arbitrary constant ($c_0$), while a **2nd-order** DE leaves **two** arbitrary constants ($c_0$ and $c_1$) corresponding to two linearly independent series solutions.',
+        },
+      },
+    ],
+    examples: powerSeriesExamples,
   },
 ];

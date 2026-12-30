@@ -3,7 +3,7 @@ import type { WorkedExample } from '../../../../types/course';
 export const separableExamples: WorkedExample[] = [
   {
     id: 'separable-ex-1',
-    source: 'diff eq 26 27 2.pdf, s. 1',
+    source: 'Ders 2, s. 1',
     problem: 'Diferansiyel denklemi çözün:',
     problemMath: "y' = x(1 + y^2)",
     steps: [
@@ -30,7 +30,7 @@ export const separableExamples: WorkedExample[] = [
   },
   {
     id: 'separable-ex-2',
-    source: 'diff eq 26 27 2.pdf, s. 2 (Problem)',
+    source: 'Ders 2, s. 2 (Problem)',
     problem: 'Denklemin tüm çözümlerini bulun:',
     problemMath: "y' = 2xy^2",
     steps: [
@@ -51,7 +51,7 @@ export const separableExamples: WorkedExample[] = [
   },
   {
     id: 'separable-ex-3',
-    source: 'diff eq 26 27 2.pdf, s. 2 (Example)',
+    source: 'Ders 2, s. 2 (Example)',
     problem: 'Diferansiyel denklemi çözün:',
     problemMath: '(x - 4)y^4\\,dx - x^3(y^2 - 3)\\,dy = 0',
     steps: [
@@ -75,7 +75,7 @@ export const separableExamples: WorkedExample[] = [
   },
   {
     id: 'separable-ex-4',
-    source: 'diff eq 26 27 2.pdf, s. 3 (Example 1)',
+    source: 'Ders 2, s. 3 (Example 1)',
     problem: 'Diferansiyel denklemi çözün:',
     problemMath: '(1 + y^2)\\,dx + (1 + x^2)\\,dy = 0',
     steps: [
@@ -94,7 +94,7 @@ export const separableExamples: WorkedExample[] = [
   },
   {
     id: 'separable-ex-5',
-    source: 'diff eq 26 27 2.pdf, s. 3 (Example 2)',
+    source: 'Ders 2, s. 3 (Example 2)',
     problem: 'Diferansiyel denklemi çözün ($x \\neq 3$):',
     problemMath: "y' = -\\frac{y}{x - 3} \\quad (x \\neq 3)",
     steps: [
@@ -113,7 +113,7 @@ export const separableExamples: WorkedExample[] = [
   },
   {
     id: 'separable-ex-6',
-    source: 'diff eq 26 27 2.pdf, s. 4 (Example 1)',
+    source: 'Ders 2, s. 4 (Example 1)',
     problem: 'Diferansiyel denklemi çözün:',
     problemMath: '\\frac{dy}{dx} = (x - 2)^2(y - 3)',
     steps: [
@@ -132,7 +132,7 @@ export const separableExamples: WorkedExample[] = [
   },
   {
     id: 'separable-ex-7',
-    source: 'diff eq 26 27 2.pdf, s. 4 (Example 2 — IVP)',
+    source: 'Ders 2, s. 4 (Example 2 — IVP)',
     problem: 'Başlangıç Değer Problemini çözün:',
     problemMath: '\\cos x\\, e^{\\sin x - \\cos y}\\,dx - \\sin y\\,dy = 0, \\qquad y(0) = 0',
     steps: [
@@ -157,7 +157,7 @@ export const separableExamples: WorkedExample[] = [
   },
   {
     id: 'separable-ex-8',
-    source: 'diff eq 26 27 2.pdf, s. 5 (Example 1 ve Exercise 2)',
+    source: 'Ders 2, s. 5 (Example 1 ve Exercise 2)',
     problem: 'Diferansiyel denklemi çözün:',
     problemMath: '(1 + x)\\,dy - y\\,dx = 0',
     steps: [
@@ -176,7 +176,7 @@ export const separableExamples: WorkedExample[] = [
   },
   {
     id: 'separable-ex-9',
-    source: 'diff eq 26 27 2.pdf, s. 5 (Example 2 — IVP)',
+    source: 'Ders 2, s. 5 (Example 2 — IVP)',
     problem: 'Başlangıç Değer Problemini çözün:',
     problemMath: '\\frac{dy}{dx} = -\\frac{x}{y}, \\qquad y(4) = -3',
     steps: [
@@ -195,7 +195,7 @@ export const separableExamples: WorkedExample[] = [
   },
   {
     id: 'separable-ex-10',
-    source: 'diff eq 26 27 2.pdf, s. 5 (Exercise 1)',
+    source: 'Ders 2, s. 5 (Exercise 1)',
     problem: 'Alıştırmayı çözün:',
     problemMath: "y' = \\frac{1}{2}x(1 - y^2)",
     steps: [
@@ -222,7 +222,7 @@ export const separableExamples: WorkedExample[] = [
 export const exactExamples: WorkedExample[] = [
   {
     id: 'exact-ex-1',
-    source: 'diff eq 26 27 2.pdf, s. 9',
+    source: 'Ders 2, s. 9',
     problem: 'Diferansiyel denklemi çözün:',
     problemMath: '(3x^2 + 4xy)\\,dx + (2x^2 + 2y)\\,dy = 0',
     steps: [
@@ -248,7 +248,7 @@ export const exactExamples: WorkedExample[] = [
   },
   {
     id: 'exact-ex-2',
-    source: 'diff eq 26 27 2.pdf, s. 7',
+    source: 'Ders 2, s. 7',
     problem: 'Denklemin hiçbir açık dikdörtgende **tam olmadığını** gösterin:',
     problemMath: '3x^2 y\\,dx + 4x^3\\,dy = 0',
     steps: [
@@ -269,7 +269,7 @@ export const exactExamples: WorkedExample[] = [
   },
   {
     id: 'exact-ex-3',
-    source: 'diff eq 26 27 2.pdf, s. 10',
+    source: 'Ders 2, s. 10',
     problem: 'Diferansiyel denklemi çözün:',
     problemMath: '(3x^2 y + 2xy)\\,dx + (x^3 + x^2 + 2y)\\,dy = 0',
     steps: [
@@ -293,7 +293,7 @@ export const exactExamples: WorkedExample[] = [
   },
   {
     id: 'exact-ex-4',
-    source: 'diff eq 26 27 2.pdf, s. 11 (Example 1)',
+    source: 'Ders 2, s. 11 (Example 1)',
     problem: 'Diferansiyel denklemi çözün:',
     problemMath: '(2xy + 3y^3)\\,dx + (x^2 + 9xy^2)\\,dy = 0',
     steps: [
@@ -312,7 +312,7 @@ export const exactExamples: WorkedExample[] = [
   },
   {
     id: 'exact-ex-5',
-    source: 'diff eq 26 27 2.pdf, s. 11 (Example 2) ve s. 13',
+    source: 'Ders 2, s. 11 (Example 2) ve s. 13',
     problem: 'Diferansiyel denklemi çözün:',
     problemMath: '(1 + x^2)\\,dy + (2xy - \\tan x)\\,dx = 0',
     steps: [
@@ -336,7 +336,7 @@ export const exactExamples: WorkedExample[] = [
   },
   {
     id: 'exact-ex-6',
-    source: 'diff eq 26 27 2.pdf, s. 12',
+    source: 'Ders 2, s. 12',
     problem: 'Diferansiyel denklemi çözün:',
     problemMath: '(e^x \\sin y - 2y\\sin x)\\,dx + (e^x \\cos y + 2\\cos x)\\,dy = 0',
     steps: [
@@ -363,7 +363,7 @@ export const exactExamples: WorkedExample[] = [
 export const integratingFactorExamples: WorkedExample[] = [
   {
     id: 'integrating-factor-ex-1',
-    source: 'diff eq 26 27 2.pdf, s. 15–16',
+    source: 'Ders 2, s. 15–16',
     problem: 'İntegrasyon çarpanını bulun ve denklemi çözün:',
     problemMath: '(x^2 + y^2 + x)\\,dx + xy\\,dy = 0',
     steps: [
@@ -394,7 +394,7 @@ export const integratingFactorExamples: WorkedExample[] = [
   },
   {
     id: 'integrating-factor-ex-2',
-    source: 'diff eq 26 27 2.pdf, s. 14',
+    source: 'Ders 2, s. 14',
     problem: '$\\lambda = xy^2$ ifadesinin denklem ($y \\neq 0$) için bir integrasyon çarpanı olduğunu gösterin ve denklemi çözün:',
     problemMath: '(2y - 6x)\\,dx + (3x - 4x^2 y^{-1})\\,dy = 0',
     steps: [
@@ -418,7 +418,7 @@ export const integratingFactorExamples: WorkedExample[] = [
   },
   {
     id: 'integrating-factor-ex-3',
-    source: 'diff eq 26 27 2.pdf, s. 15 (Örnek 2)',
+    source: 'Ders 2, s. 15 (Örnek 2)',
     problem: 'İntegrasyon çarpanını bulun ve denklemi çözün:',
     problemMath: '(2x - 3)y\\,dx + (y^2 - x^2 + 3x)\\,dy = 0',
     steps: [
@@ -442,7 +442,7 @@ export const integratingFactorExamples: WorkedExample[] = [
   },
   {
     id: 'integrating-factor-ex-4',
-    source: 'diff eq 26 27 2.pdf, s. 17 ve s. 20 (Exercise 2)',
+    source: 'Ders 2, s. 17 ve s. 20 (Exercise 2)',
     problem: 'İntegrasyon çarpanını bulun ve denklemi çözün:',
     problemMath: '(2xy^3 - 2x^3 y^3 - 4xy^2 + 2x)\\,dx + (3x^2 y^2 + 4y)\\,dy = 0',
     steps: [
@@ -471,7 +471,7 @@ export const integratingFactorExamples: WorkedExample[] = [
   },
   {
     id: 'integrating-factor-ex-5',
-    source: 'diff eq 26 27 2.pdf, s. 18',
+    source: 'Ders 2, s. 18',
     problem: 'İntegrasyon çarpanını bulun ve denklemi çözün:',
     problemMath: '2xy^3\\,dx + (3x^2 y^2 + x^2 y^3 + 1)\\,dy = 0',
     steps: [
@@ -495,7 +495,7 @@ export const integratingFactorExamples: WorkedExample[] = [
   },
   {
     id: 'integrating-factor-ex-6',
-    source: 'diff eq 26 27 2.pdf, s. 19 (Örnek) ve s. 20 (Exercise 1)',
+    source: 'Ders 2, s. 19 (Örnek) ve s. 20 (Exercise 1)',
     problem: 'Diferansiyel denklemi çözün:',
     problemMath: '(2xy^2 - 3y^3)\\,dx + (7 - 3xy^2)\\,dy = 0',
     steps: [

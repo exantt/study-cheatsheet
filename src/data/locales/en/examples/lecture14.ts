@@ -3,7 +3,7 @@ import type { WorkedExample } from '../../../../types/course';
 export const laplaceBasicsExamples: WorkedExample[] = [
   {
     id: 'laplace-basics-ex-1',
-    source: 'diff eq 26 27 14 (1).pdf, p. 19 (Example 1)',
+    source: 'Lecture 14, p. 19 (Example 1)',
     problem: 'Compute the inverse Laplace transform (completing the square):',
     problemMath: '\\mathcal{L}^{-1}\\!\\left\\{\\frac{s + 4}{s^2 + 4s + 8}\\right\\}',
     steps: [
@@ -27,7 +27,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-basics-ex-2',
-    source: 'diff eq 26 27 14 (1).pdf, p. 2 (by definition)',
+    source: 'Lecture 14, p. 2 (by definition)',
     problem: 'Compute the Laplace transform of $f(t) = 1$ ($t > 0$) from the definition:',
     problemMath: '\\mathcal{L}\\{1\\} = \\int_0^\\infty e^{-st}\\cdot 1\\,dt',
     steps: [
@@ -41,7 +41,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-basics-ex-3',
-    source: 'diff eq 26 27 14 (1).pdf, p. 3 (Example 1 — by definition)',
+    source: 'Lecture 14, p. 3 (Example 1 — by definition)',
     problem: 'Compute the Laplace transform of $f(t) = t$ ($t > 0$) from the definition:',
     problemMath: '\\mathcal{L}\\{t\\} = \\int_0^\\infty t e^{-st}\\,dt',
     steps: [
@@ -55,7 +55,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-basics-ex-4',
-    source: 'diff eq 26 27 14 (1).pdf, p. 3 (Example 2 — by definition)',
+    source: 'Lecture 14, p. 3 (Example 2 — by definition)',
     problem: 'Compute the Laplace transform of $f(t) = e^{at}$ ($t > 0$) from the definition:',
     problemMath: '\\mathcal{L}\\{e^{at}\\} = \\int_0^\\infty e^{-st} e^{at}\\,dt',
     steps: [
@@ -69,7 +69,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-basics-ex-5',
-    source: 'diff eq 26 27 14 (1).pdf, p. 5 (Example 1)',
+    source: 'Lecture 14, p. 5 (Example 1)',
     problem: 'Compute using the table and linearity:',
     problemMath: '\\mathcal{L}\\{3t^2 + 5\\cos(4t)\\}',
     steps: [
@@ -83,7 +83,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-basics-ex-6',
-    source: 'diff eq 26 27 14 (1).pdf, p. 5 (Example 2)',
+    source: 'Lecture 14, p. 5 (Example 2)',
     problem: 'Compute the Laplace transform:',
     problemMath: '\\mathcal{L}\\{3e^{5t} + 2\\cos(2t)\\}',
     steps: [
@@ -97,7 +97,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-basics-ex-7',
-    source: 'diff eq 26 27 14 (1).pdf, p. 5 (Example 3)',
+    source: 'Lecture 14, p. 5 (Example 3)',
     problem: 'Compute the Laplace transform:',
     problemMath: '\\mathcal{L}\\{5 + e^t + 3\\cos t\\}',
     steps: [
@@ -111,7 +111,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-basics-ex-8',
-    source: 'diff eq 26 27 14 (1).pdf, p. 6 (Example 1)',
+    source: 'Lecture 14, p. 6 (Example 1)',
     problem: 'Compute the transform using the first shift theorem ($n \\in \\mathbb{N}$):',
     problemMath: '\\mathcal{L}\\{x^{n-1} e^{ax}\\}',
     steps: [
@@ -125,7 +125,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-basics-ex-9',
-    source: 'diff eq 26 27 14 (1).pdf, p. 6 (Example 2)',
+    source: 'Lecture 14, p. 6 (Example 2)',
     problem: 'Compute the Laplace transform:',
     problemMath: '\\mathcal{L}\\{x^3 e^{5x}\\}',
     steps: [
@@ -139,7 +139,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-basics-ex-10',
-    source: 'diff eq 26 27 14 (1).pdf, p. 6 (Example 3)',
+    source: 'Lecture 14, p. 6 (Example 3)',
     problem: 'Compute the Laplace transform:',
     problemMath: '\\mathcal{L}\\{e^{-x}\\cos(2x)\\}',
     steps: [
@@ -153,7 +153,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-basics-ex-11',
-    source: 'diff eq 26 27 14 (1).pdf, p. 7 (Example 1)',
+    source: 'Lecture 14, p. 7 (Example 1)',
     problem: 'Compute using differentiation of the transform with respect to $s$:',
     problemMath: '\\mathcal{L}\\{x^3 \\cos x\\}',
     steps: [
@@ -177,7 +177,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-basics-ex-12',
-    source: 'diff eq 26 27 14 (1).pdf, p. 7 (Example 2)',
+    source: 'Lecture 14, p. 7 (Example 2)',
     problem: 'Compute using differentiation of the transform with respect to $s$:',
     problemMath: '\\mathcal{L}\\{x^3 e^{ax}\\}',
     steps: [
@@ -191,7 +191,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-basics-ex-13',
-    source: 'diff eq 26 27 14 (1).pdf, p. 8 (Example 1)',
+    source: 'Lecture 14, p. 8 (Example 1)',
     problem: 'Compute the Laplace transform:',
     problemMath: '\\mathcal{L}\\{4\\cos(4t) - 9\\sin(4t) + 2\\cos(10t)\\}',
     steps: [
@@ -205,7 +205,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-basics-ex-14',
-    source: 'diff eq 26 27 14 (1).pdf, p. 8 (Example 2)',
+    source: 'Lecture 14, p. 8 (Example 2)',
     problem: 'Compute the Laplace transform:',
     problemMath: '\\mathcal{L}\\{e^{3t} + \\cos(6t) - e^{3t}\\cos(6t)\\}',
     steps: [
@@ -219,7 +219,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-basics-ex-15',
-    source: 'diff eq 26 27 14 (1).pdf, p. 9 (Example 1)',
+    source: 'Lecture 14, p. 9 (Example 1)',
     problem: 'Compute the Laplace transform:',
     problemMath: '\\mathcal{L}\\{6e^{-5t} + e^{3t} + 5t^3 - 9\\}',
     steps: [
@@ -233,7 +233,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-basics-ex-16',
-    source: 'diff eq 26 27 14 (1).pdf, p. 9 (Example 2)',
+    source: 'Lecture 14, p. 9 (Example 2)',
     problem: 'Compute the Laplace transform (power-reduction identity for $\\sin^2 x$):',
     problemMath: '\\mathcal{L}\\{e^{7x}\\sin^2 x\\}',
     steps: [
@@ -247,7 +247,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-basics-ex-17',
-    source: 'diff eq 26 27 14 (1).pdf, p. 9 (Example 3)',
+    source: 'Lecture 14, p. 9 (Example 3)',
     problem: 'Compute the Laplace transform:',
     problemMath: '\\mathcal{L}\\{e^{2x}(3\\sin 4x - 4\\cos 4x)\\}',
     steps: [
@@ -261,7 +261,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-basics-ex-18',
-    source: 'diff eq 26 27 14 (1).pdf, p. 10',
+    source: 'Lecture 14, p. 10',
     problem: 'Compute using differentiation of the transform with respect to $s$:',
     problemMath: '\\mathcal{L}\\{x(3\\sin 2x - 2\\cos 2x)\\}',
     steps: [
@@ -280,7 +280,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-basics-ex-19',
-    source: 'diff eq 26 27 14 (1).pdf, p. 11',
+    source: 'Lecture 14, p. 11',
     problem: 'Compute the transform (shift + differentiation with respect to $s$):',
     problemMath: '\\mathcal{L}\\{t \\cdot e^{2t} \\cdot \\cos 7t\\}',
     steps: [
@@ -299,7 +299,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-basics-ex-20',
-    source: 'diff eq 26 27 14 (1).pdf, p. 13 (4 basic examples)',
+    source: 'Lecture 14, p. 13 (4 basic examples)',
     problem: 'Compute the four basic inverse Laplace transforms:',
     problemMath:
       '\\mathcal{L}^{-1}\\!\\left\\{\\frac{1}{s+1}\\right\\}, \\quad \\mathcal{L}^{-1}\\!\\left\\{\\frac{3}{s^2+9}\\right\\}, \\quad \\mathcal{L}^{-1}\\!\\left\\{\\frac{2}{s^3}\\right\\}, \\quad \\mathcal{L}^{-1}\\!\\left\\{\\frac{3}{s^4}\\right\\}',
@@ -314,7 +314,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-basics-ex-21',
-    source: 'diff eq 26 27 14 (1).pdf, p. 14 (Example 1)',
+    source: 'Lecture 14, p. 14 (Example 1)',
     problem: 'Basic inverse transforms with a shift (variable $x$):',
     problemMath:
       '\\mathcal{L}^{-1}\\!\\left\\{\\frac{1}{s}\\right\\}, \\quad \\mathcal{L}^{-1}\\!\\left\\{\\frac{1}{s^2}\\right\\}, \\quad \\mathcal{L}^{-1}\\!\\left\\{\\frac{1}{s+4}\\right\\}, \\quad \\mathcal{L}^{-1}\\!\\left\\{\\frac{1}{(s+4)^2}\\right\\}',
@@ -329,7 +329,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-basics-ex-22',
-    source: 'diff eq 26 27 14 (1).pdf, p. 14 (Example 2)',
+    source: 'Lecture 14, p. 14 (Example 2)',
     problem: 'Compute the inverse transform:',
     problemMath: '\\mathcal{L}^{-1}\\!\\left\\{\\frac{3}{(s - 5)^3}\\right\\}',
     steps: [
@@ -343,7 +343,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-basics-ex-23',
-    source: 'diff eq 26 27 14 (1).pdf, p. 14 (Example 3)',
+    source: 'Lecture 14, p. 14 (Example 3)',
     problem: 'Compute the inverse transform:',
     problemMath: '\\mathcal{L}^{-1}\\!\\left\\{\\frac{3s}{(s + 1)^4}\\right\\}',
     steps: [
@@ -362,7 +362,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-basics-ex-24',
-    source: 'diff eq 26 27 14 (1).pdf, p. 15 (parts a, b, c)',
+    source: 'Lecture 14, p. 15 (parts a, b, c)',
     problem: 'Find the inverse transforms of the three functions:',
     problemMath:
       '\\text{(a) } \\frac{6}{s} - \\frac{1}{s-8} + \\frac{4}{s-3}; \\quad \\text{(b) } \\frac{19}{s+2} - \\frac{1}{3s-5} + \\frac{7}{s^5}; \\quad \\text{(c) } \\frac{6s}{s^2+25} + \\frac{3}{s^2+25}',
@@ -388,7 +388,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-basics-ex-25',
-    source: 'diff eq 26 27 14 (1).pdf, p. 16 (Example 1)',
+    source: 'Lecture 14, p. 16 (Example 1)',
     problem: 'Compute the inverse transform (completing the square):',
     problemMath: '\\mathcal{L}^{-1}\\!\\left\\{\\frac{1}{s^2 + 6s + 13}\\right\\}',
     steps: [
@@ -402,7 +402,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-basics-ex-26',
-    source: 'diff eq 26 27 14 (1).pdf, p. 16 (Example 2 — Partial Fractions)',
+    source: 'Lecture 14, p. 16 (Example 2 — Partial Fractions)',
     problem: 'Compute the inverse transform using partial fractions:',
     problemMath: '\\mathcal{L}^{-1}\\!\\left\\{\\frac{1}{s(s^2 + 1)}\\right\\}',
     steps: [
@@ -421,7 +421,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-basics-ex-27',
-    source: 'diff eq 26 27 14 (1).pdf, p. 17 (Example 1 — Partial Fractions)',
+    source: 'Lecture 14, p. 17 (Example 1 — Partial Fractions)',
     problem: 'Compute the inverse transform using partial fractions:',
     problemMath: '\\mathcal{L}^{-1}\\!\\left[\\frac{1}{s^2 - 2s}\\right]',
     steps: [
@@ -435,7 +435,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-basics-ex-28',
-    source: 'diff eq 26 27 14 (1).pdf, p. 17 (Example 2 — Partial Fractions)',
+    source: 'Lecture 14, p. 17 (Example 2 — Partial Fractions)',
     problem: 'Compute the inverse transform:',
     problemMath: '\\mathcal{L}^{-1}\\!\\left[\\frac{1}{s^2 + 3s + 2}\\right]',
     steps: [
@@ -449,7 +449,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-basics-ex-29',
-    source: 'diff eq 26 27 14 (1).pdf, p. 18 (Example 1 — Partial Fractions)',
+    source: 'Lecture 14, p. 18 (Example 1 — Partial Fractions)',
     problem: 'Compute the inverse transform:',
     problemMath: '\\mathcal{L}^{-1}\\!\\left[\\frac{s^2 - 2s + 3}{s^3 + 3s^2}\\right]',
     steps: [
@@ -463,7 +463,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-basics-ex-30',
-    source: 'diff eq 26 27 14 (1).pdf, p. 18 (Example 2)',
+    source: 'Lecture 14, p. 18 (Example 2)',
     problem: 'Compute the inverse transform:',
     problemMath: '\\mathcal{L}^{-1}\\!\\left\\{\\frac{s}{(s + 1)^5}\\right\\}',
     steps: [
@@ -477,7 +477,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-basics-ex-31',
-    source: 'diff eq 26 27 14 (1).pdf, p. 19 (Example 2)',
+    source: 'Lecture 14, p. 19 (Example 2)',
     problem: 'Compute the inverse transform (completing the square):',
     problemMath: '\\mathcal{L}^{-1}\\!\\left\\{\\frac{1}{s^2 - 2s + 9}\\right\\}',
     steps: [
@@ -491,7 +491,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-basics-ex-32',
-    source: 'diff eq 26 27 14 (1).pdf, p. 21 (Convolution Theorem)',
+    source: 'Lecture 14, p. 21 (Convolution Theorem)',
     problem: 'Compute using the **convolution theorem**:',
     problemMath: '\\mathcal{L}^{-1}\\!\\left[\\frac{1}{s^2 - 2s}\\right]',
     steps: [
@@ -510,7 +510,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-basics-ex-33',
-    source: 'diff eq 26 27 14 (1).pdf, p. 22 (Convolution Theorem)',
+    source: 'Lecture 14, p. 22 (Convolution Theorem)',
     problem: 'Compute using the convolution theorem:',
     problemMath: '\\mathcal{L}^{-1}\\!\\left\\{\\frac{1}{s(s^2 + 2s + 2)}\\right\\}',
     steps: [
@@ -529,7 +529,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-basics-ex-34',
-    source: 'diff eq 26 27 14 (1).pdf, p. 23 (Convolution Theorem)',
+    source: 'Lecture 14, p. 23 (Convolution Theorem)',
     problem: 'Compute using the convolution theorem:',
     problemMath: '\\mathcal{L}^{-1}\\!\\left\\{\\frac{1}{s^2(s^2 + 1)}\\right\\}',
     steps: [
@@ -551,7 +551,7 @@ export const laplaceBasicsExamples: WorkedExample[] = [
 export const laplaceOdeSystemsExamples: WorkedExample[] = [
   {
     id: 'laplace-ode-ex-1',
-    source: 'diff eq 26 27 14 (1).pdf, p. 28',
+    source: 'Lecture 14, p. 28',
     problem: 'Solve the initial value problem using the Laplace transform:',
     problemMath: "y'' - 6y' + 5y = 3e^{2t}, \\qquad y(0) = 2, \\quad y'(0) = 3",
     steps: [
@@ -581,7 +581,7 @@ export const laplaceOdeSystemsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-ode-ex-2',
-    source: 'diff eq 26 27 14 (1).pdf, p. 24',
+    source: 'Lecture 14, p. 24',
     problem: 'Solve the initial value problem using the Laplace transform:',
     problemMath: "y'' + 4y = 0, \\qquad y(0) = a, \\quad y'(0) = b",
     steps: [
@@ -600,7 +600,7 @@ export const laplaceOdeSystemsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-ode-ex-3',
-    source: 'diff eq 26 27 14 (1).pdf, p. 25',
+    source: 'Lecture 14, p. 25',
     problem: 'Solve the initial value problem using the Laplace transform (variable $x$):',
     problemMath: "y' + y = x, \\qquad y(0) = 1",
     steps: [
@@ -619,7 +619,7 @@ export const laplaceOdeSystemsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-ode-ex-4',
-    source: 'diff eq 26 27 14 (1).pdf, p. 26',
+    source: 'Lecture 14, p. 26',
     problem: 'Solve the initial value problem using the Laplace transform:',
     problemMath: "y'' + 4y' - 5y = 0, \\qquad y(0) = 1, \\quad y'(0) = 0",
     steps: [
@@ -638,7 +638,7 @@ export const laplaceOdeSystemsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-ode-ex-5',
-    source: 'diff eq 26 27 14 (1).pdf, p. 27',
+    source: 'Lecture 14, p. 27',
     problem: 'Solve the initial value problem using the Laplace transform:',
     problemMath: '\\frac{dy}{dt} - 2y = e^{5t}, \\qquad y(0) = 3',
     steps: [
@@ -657,7 +657,7 @@ export const laplaceOdeSystemsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-ode-ex-6',
-    source: 'diff eq 26 27 14 (1).pdf, p. 29 (system of DEs)',
+    source: 'Lecture 14, p. 29 (system of DEs)',
     problem: 'Solve the system using the Laplace transform:',
     problemMath:
       '\\begin{cases} x\' - 6x + 3y = 8e^t \\\\ y\' - 2x - y = 4e^t \\end{cases}, \\qquad x(0) = -1, \\quad y(0) = 0',
@@ -682,7 +682,7 @@ export const laplaceOdeSystemsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-ode-ex-7',
-    source: 'diff eq 26 27 14 (1).pdf, p. 31 (system of DEs)',
+    source: 'Lecture 14, p. 31 (system of DEs)',
     problem: 'Solve the system using the Laplace transform:',
     problemMath:
       '\\begin{cases} x\' + y = 3e^{2t} \\\\ y\' + x = 0 \\end{cases}, \\qquad x(0) = 2, \\quad y(0) = 0',
@@ -708,7 +708,7 @@ export const laplaceOdeSystemsExamples: WorkedExample[] = [
   },
   {
     id: 'laplace-ode-ex-8',
-    source: 'diff eq 26 27 14 (1).pdf, p. 32 (system of DEs)',
+    source: 'Lecture 14, p. 32 (system of DEs)',
     problem: 'Solve the system using the Laplace transform:',
     problemMath:
       '\\begin{cases} x\' - 2y = 0 \\\\ y\' + x - 3y = 2 \\end{cases}, \\qquad x(0) = 3, \\quad y(0) = 0',

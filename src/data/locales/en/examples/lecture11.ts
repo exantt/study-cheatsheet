@@ -3,7 +3,7 @@ import type { WorkedExample } from '../../../../types/course';
 export const operatorFactorizationExamples: WorkedExample[] = [
   {
     id: 'operator-factorization-ex-1',
-    source: 'diff eq 26 27 11 .pdf, p. 2',
+    source: 'Lecture 11, p. 2',
     problem: 'Solve by operator factorization:',
     problemMath: "y'' - y = 2e^x",
     steps: [
@@ -32,7 +32,7 @@ export const operatorFactorizationExamples: WorkedExample[] = [
   },
   {
     id: 'operator-factorization-ex-2',
-    source: 'diff eq 26 27 11 .pdf, p. 3',
+    source: 'Lecture 11, p. 3',
     problem: 'Find the general solution by operator factorization:',
     problemMath: "y'' + y' - 6y = 1 - 6x",
     steps: [
@@ -57,7 +57,7 @@ export const operatorFactorizationExamples: WorkedExample[] = [
   },
   {
     id: 'operator-factorization-ex-3',
-    source: 'diff eq 26 27 11 .pdf, p. 4',
+    source: 'Lecture 11, p. 4',
     problem: 'Solve the variable-coefficient equation by operator factorization:',
     problemMath: "xy'' + (x - 1)y' - y = x^2",
     steps: [
@@ -81,7 +81,7 @@ export const operatorFactorizationExamples: WorkedExample[] = [
   },
   {
     id: 'operator-factorization-ex-4',
-    source: 'diff eq 26 27 11 .pdf, p. 5',
+    source: 'Lecture 11, p. 5',
     problem: 'Solve the homogeneous variable-coefficient equation:',
     problemMath: "(x + 1)y'' + (x - 1)y' - 2y = 0",
     steps: [
@@ -105,7 +105,7 @@ export const operatorFactorizationExamples: WorkedExample[] = [
   },
   {
     id: 'operator-factorization-ex-5',
-    source: 'diff eq 26 27 11 .pdf, p. 6',
+    source: 'Lecture 11, p. 6',
     problem: 'Solve the homogeneous variable-coefficient equation:',
     problemMath: "xy'' - (1 + 3x)y' + 3y = 0",
     steps: [
@@ -129,7 +129,7 @@ export const operatorFactorizationExamples: WorkedExample[] = [
   },
   {
     id: 'operator-factorization-ex-6',
-    source: 'diff eq 26 27 11 .pdf, p. 7',
+    source: 'Lecture 11, p. 7',
     problem: 'Solve by operator factorization:',
     problemMath: "y'' - y = 2\\cos x",
     steps: [
@@ -156,7 +156,7 @@ export const operatorFactorizationExamples: WorkedExample[] = [
 export const reductionOfOrderExamples: WorkedExample[] = [
   {
     id: 'reduction-of-order-ex-1',
-    source: 'diff eq 26 27 11 .pdf, p. 8',
+    source: 'Lecture 11, p. 8',
     problem:
       'Given that $y_1 = x$ is a solution of the equation below, find the general solution by reduction of order:',
     problemMath: "x^2 y'' - 4xy' + 4y = 0, \\qquad y_1 = x",
@@ -187,7 +187,7 @@ export const reductionOfOrderExamples: WorkedExample[] = [
   },
   {
     id: 'reduction-of-order-ex-2',
-    source: 'diff eq 26 27 11 .pdf, p. 9',
+    source: 'Lecture 11, p. 9',
     problem:
       'Given that $y_1 = e^x$ is a solution of the homogeneous part, find the general solution:',
     problemMath: "xy'' + 2(1 - x)y' + (x - 2)y = 2e^x, \\qquad y_1 = e^x",
@@ -212,7 +212,7 @@ export const reductionOfOrderExamples: WorkedExample[] = [
   },
   {
     id: 'reduction-of-order-ex-3',
-    source: 'diff eq 26 27 11 .pdf, p. 10',
+    source: 'Lecture 11, p. 10',
     problem: 'Given that $y_1 = e^x$ is a solution of the equation, find the general solution:',
     problemMath: "xy'' - (x + 2)y' + 2y = 0, \\qquad y_1 = e^x",
     steps: [
@@ -236,7 +236,7 @@ export const reductionOfOrderExamples: WorkedExample[] = [
   },
   {
     id: 'reduction-of-order-ex-4',
-    source: 'diff eq 26 27 11 .pdf, p. 11',
+    source: 'Lecture 11, p. 11',
     problem: 'Given that $y_1 = x$ is a solution of the homogeneous part, find the general solution ($x > 0$):',
     problemMath: "x^2 y'' - xy' + y = x, \\qquad y_1 = x",
     steps: [
@@ -260,7 +260,7 @@ export const reductionOfOrderExamples: WorkedExample[] = [
   },
   {
     id: 'reduction-of-order-ex-5',
-    source: 'diff eq 26 27 11 .pdf, p. 12',
+    source: 'Lecture 11, p. 12',
     problem: 'Given that $y_1 = x^2$ is a solution of the homogeneous part, find the general solution:',
     problemMath: "x^2 y'' + xy' - 4y = -6x - 4, \\qquad y_1 = x^2",
     steps: [

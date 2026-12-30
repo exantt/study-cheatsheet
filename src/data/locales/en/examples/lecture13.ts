@@ -3,7 +3,7 @@ import type { WorkedExample } from '../../../../types/course';
 export const systemsNormalMatrixExamples: WorkedExample[] = [
   {
     id: 'systems-normal-ex-1',
-    source: 'diff eq 26 27 13sol .pdf, p. 2 (Example 2)',
+    source: 'Lecture 13, p. 2 (Example 2)',
     problem:
       'Rewrite the 4th-order linear DE as a system of first-order linear DEs (including the initial conditions):',
     problemMath: "y^{(4)} + 3y'' - \\sin(t)y' + 8y = t^2, \\quad y(0)=1,\\; y'(0)=2,\\; y''(0)=3,\\; y'''(0)=4",
@@ -29,7 +29,7 @@ export const systemsNormalMatrixExamples: WorkedExample[] = [
   },
   {
     id: 'systems-normal-ex-2',
-    source: 'diff eq 26 27 13sol .pdf, p. 2 (Example 1)',
+    source: 'Lecture 13, p. 2 (Example 1)',
     problem: 'Rewrite the 2nd-order linear DE as a first-order system (including the initial conditions):',
     problemMath: "2y'' - 5y' + y = 0, \\qquad y(3) = 6, \\quad y'(3) = -1",
     steps: [
@@ -49,7 +49,7 @@ export const systemsNormalMatrixExamples: WorkedExample[] = [
   },
   {
     id: 'systems-normal-ex-3',
-    source: 'diff eq 26 27 13sol .pdf, p. 3 (Example 3)',
+    source: 'Lecture 13, p. 3 (Example 3)',
     problem: 'Convert the system of linear DEs into matrix form:',
     problemMath: "x_1' = 4x_1 + 7x_2, \\qquad x_2' = -2x_1 - 5x_2",
     steps: [
@@ -67,7 +67,7 @@ export const systemsNormalMatrixExamples: WorkedExample[] = [
 export const systemsEliminationExamples: WorkedExample[] = [
   {
     id: 'systems-elimination-ex-1',
-    source: 'diff eq 26 27 13sol .pdf, p. 5',
+    source: 'Lecture 13, p. 5',
     problem: 'Solve the system by the method of elimination:',
     problemMath: '\\begin{cases} \\dfrac{dx}{dt} = y \\\\[6pt] \\dfrac{dy}{dt} = x \\end{cases}',
     steps: [
@@ -96,7 +96,7 @@ export const systemsEliminationExamples: WorkedExample[] = [
   },
   {
     id: 'systems-elimination-ex-2',
-    source: 'diff eq 26 27 13sol .pdf, p. 6',
+    source: 'Lecture 13, p. 6',
     problem: 'Solve the system by the method of elimination:',
     problemMath: "\\begin{cases} x' = 5x + 2y \\\\ y' = -x + 3y \\end{cases}",
     steps: [
@@ -121,7 +121,7 @@ export const systemsEliminationExamples: WorkedExample[] = [
   },
   {
     id: 'systems-elimination-ex-3',
-    source: 'diff eq 26 27 13sol .pdf, p. 7 (IVP)',
+    source: 'Lecture 13, p. 7 (IVP)',
     problem: 'Solve the initial value problem for the system:',
     problemMath: "\\begin{cases} x' = 4x + 6y \\\\ y' = -3x - 5y \\end{cases}, \\qquad x(0) = 1, \\quad y(0) = 0",
     steps: [
@@ -145,7 +145,7 @@ export const systemsEliminationExamples: WorkedExample[] = [
   },
   {
     id: 'systems-elimination-ex-4',
-    source: 'diff eq 26 27 13sol .pdf, p. 8 (IVP)',
+    source: 'Lecture 13, p. 8 (IVP)',
     problem: 'Solve the initial value problem for the system:',
     problemMath: "\\begin{cases} x' = 4x - 3y \\\\ y' = 6x - 7y \\end{cases}, \\qquad x(0) = 2, \\quad y(0) = -1",
     steps: [
@@ -169,7 +169,7 @@ export const systemsEliminationExamples: WorkedExample[] = [
   },
   {
     id: 'systems-elimination-ex-5',
-    source: 'diff eq 26 27 13sol .pdf, p. 9 (2nd-order system)',
+    source: 'Lecture 13, p. 9 (2nd-order system)',
     problem: 'Solve the system of 2nd-order differential equations:',
     problemMath: '\\begin{cases} (D^2 + 3)x - y = 0 \\\\ -2x + (D^2 + 2)y = 0 \\end{cases}',
     steps: [
@@ -194,7 +194,7 @@ export const systemsEliminationExamples: WorkedExample[] = [
   },
   {
     id: 'systems-elimination-ex-6',
-    source: 'diff eq 26 27 13sol .pdf, p. 10 (nonhomogeneous system)',
+    source: 'Lecture 13, p. 10 (nonhomogeneous system)',
     problem: 'Solve the nonhomogeneous system by the method of elimination:',
     problemMath: "\\begin{cases} 2x' - 2y' - 3x = t \\\\ 2x' + 2y' + 3x + 8y = 2 \\end{cases}",
     steps: [

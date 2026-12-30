@@ -3,7 +3,7 @@ import type { WorkedExample } from '../../../../types/course';
 export const solvableForPExamples: WorkedExample[] = [
   {
     id: 'solvable-for-p-ex-1',
-    source: 'diff eq 26 27 5-6.pdf, p. 3',
+    source: 'Lectures 5–6, p. 3',
     problem: "Solve the equation (solvable for $p = y'$):",
     problemMath: "(y')^2 - xy' - 6x^2 = 0",
     steps: [
@@ -32,7 +32,7 @@ export const solvableForPExamples: WorkedExample[] = [
   },
   {
     id: 'solvable-for-p-ex-2',
-    source: 'diff eq 26 27 5-6.pdf, p. 1',
+    source: 'Lectures 5–6, p. 1',
     problem: "Solve the equation ($p = y'$):",
     problemMath: 'p^2 - 5p + 6 = 0',
     steps: [
@@ -51,7 +51,7 @@ export const solvableForPExamples: WorkedExample[] = [
   },
   {
     id: 'solvable-for-p-ex-3',
-    source: 'diff eq 26 27 5-6.pdf, p. 2',
+    source: 'Lectures 5–6, p. 2',
     problem: "Solve the equation ($p = y'$):",
     problemMath: 'p^2 - p - 6 = 0',
     steps: [
@@ -70,7 +70,7 @@ export const solvableForPExamples: WorkedExample[] = [
   },
   {
     id: 'solvable-for-p-ex-4',
-    source: 'diff eq 26 27 5-6.pdf, p. 4 (Example)',
+    source: 'Lectures 5–6, p. 4 (Example)',
     problem: 'Solve the differential equation of degree 3 in the derivative:',
     problemMath: "(y')^3 + y(y')^2 - x^2 y^2 y' - x^2 y^3 = 0",
     steps: [
@@ -89,7 +89,7 @@ export const solvableForPExamples: WorkedExample[] = [
   },
   {
     id: 'solvable-for-p-ex-5',
-    source: 'diff eq 26 27 5-6.pdf, p. 4 (Exercise 1)',
+    source: 'Lectures 5–6, p. 4 (Exercise 1)',
     problem: "Solve the exercise ($p = y'$):",
     problemMath: 'p^3 - 2p^2 - p + 2 = 0',
     steps: [
@@ -108,7 +108,7 @@ export const solvableForPExamples: WorkedExample[] = [
   },
   {
     id: 'solvable-for-p-ex-6',
-    source: 'diff eq 26 27 5-6.pdf, p. 4 (Exercise 2)',
+    source: 'Lectures 5–6, p. 4 (Exercise 2)',
     problem: "Solve the exercise ($p = y'$, $|x| < |a|$):",
     problemMath: '(a^2 - x^2)p^3 + bx(a^2 - x^2)p^2 - p - bx = 0',
     steps: [
@@ -128,7 +128,7 @@ export const solvableForPExamples: WorkedExample[] = [
   },
   {
     id: 'solvable-for-p-ex-7',
-    source: 'diff eq 26 27 5-6.pdf, p. 8',
+    source: 'Lectures 5–6, p. 8',
     problem: "Solve the equation (already factored in $p = y'$):",
     problemMath: "(y' - 1)\\bigl((y')^2 - 4y\\bigr) = 0",
     steps: [
@@ -150,7 +150,7 @@ export const solvableForPExamples: WorkedExample[] = [
 export const solvableForYExamples: WorkedExample[] = [
   {
     id: 'solvable-for-y-ex-1',
-    source: 'diff eq 26 27 5-6.pdf, p. 6',
+    source: 'Lectures 5–6, p. 6',
     problem: 'Solve the differential equation:',
     problemMath: "y = y' + \\ln y' \\quad (y' > 0)",
     steps: [
@@ -179,7 +179,7 @@ export const solvableForYExamples: WorkedExample[] = [
   },
   {
     id: 'solvable-for-y-ex-2',
-    source: 'diff eq 26 27 5-6.pdf, p. 5',
+    source: 'Lectures 5–6, p. 5',
     problem: 'Solve the equation (solvable for $y$):',
     problemMath: "(y')^3 + y' - y = 0",
     steps: [
@@ -199,7 +199,7 @@ export const solvableForYExamples: WorkedExample[] = [
   },
   {
     id: 'solvable-for-y-ex-3',
-    source: 'diff eq 26 27 5-6.pdf, p. 7',
+    source: 'Lectures 5–6, p. 7',
     problem: 'Solve the differential equation:',
     problemMath: "y = x^2 y' + 1",
     steps: [
@@ -222,7 +222,7 @@ export const solvableForYExamples: WorkedExample[] = [
 export const solvableForXExamples: WorkedExample[] = [
   {
     id: 'solvable-for-x-ex-1',
-    source: 'diff eq 26 27 5-6.pdf, p. 11',
+    source: 'Lectures 5–6, p. 11',
     problem: 'Solve the differential equation:',
     problemMath: 'x = 1 + p^2, \\qquad p = \\frac{dy}{dx}',
     steps: [
@@ -247,7 +247,7 @@ export const solvableForXExamples: WorkedExample[] = [
   },
   {
     id: 'solvable-for-x-ex-2',
-    source: 'diff eq 26 27 5-6.pdf, p. 9',
+    source: 'Lectures 5–6, p. 9',
     problem: 'Solve the equation (solvable for $x$):',
     problemMath: 'y = 2px + y^2 p^3',
     steps: [
@@ -276,7 +276,7 @@ export const solvableForXExamples: WorkedExample[] = [
   },
   {
     id: 'solvable-for-x-ex-3',
-    source: 'diff eq 26 27 5-6.pdf, p. 10',
+    source: 'Lectures 5–6, p. 10',
     problem: 'Solve the differential equation ($|p| > 1$):',
     problemMath: 'e^{p - x} = p^2 - 1',
     steps: [
@@ -304,7 +304,7 @@ export const solvableForXExamples: WorkedExample[] = [
 export const clairautExamples: WorkedExample[] = [
   {
     id: 'clairaut-ex-1',
-    source: 'diff eq 26 27 5-6.pdf, p. 12 (Problem 1)',
+    source: 'Lectures 5–6, p. 12 (Problem 1)',
     problem: "Find the general and singular solutions of Clairaut's equation:",
     problemMath: 'y = (x - a)p - p^2',
     steps: [
@@ -328,7 +328,7 @@ export const clairautExamples: WorkedExample[] = [
   },
   {
     id: 'clairaut-ex-2',
-    source: 'diff eq 26 27 5-6.pdf, p. 12 (Problem 2)',
+    source: 'Lectures 5–6, p. 12 (Problem 2)',
     problem: "Find the general and singular solutions of Clairaut's equation:",
     problemMath: 'y = px + \\frac{ap}{(1 + p^2)^{1/2}}',
     steps: [
@@ -356,7 +356,7 @@ export const clairautExamples: WorkedExample[] = [
 export const lagrangeExamples: WorkedExample[] = [
   {
     id: 'lagrange-ex-1',
-    source: 'Illustrative example for the formula in diff eq 26 27 5-6.pdf, p. 12',
+    source: 'Illustrative example for the formula in Lectures 5–6, p. 12',
     problem: "Solve Lagrange's equation:",
     problemMath: 'y = 2xp + p^2',
     steps: [

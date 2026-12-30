@@ -3,7 +3,7 @@ import type { WorkedExample } from '../../../../types/course';
 export const higherOrderTheoryExamples: WorkedExample[] = [
   {
     id: 'higher-order-theory-ex-1',
-    source: 'diff eq 26 27 7.pdf, p. 7 (Example 2)',
+    source: 'Lecture 7, p. 7 (Example 2)',
     problem:
       "Given that $y_p = x^2 - 2$ is a particular solution of $y'' + y = x^2$, and $\\sin x$ and $\\cos x$ are solutions of the homogeneous equation $y'' + y = 0$, find the general solution.",
     problemMath: "y'' + y = x^2",
@@ -28,7 +28,7 @@ export const higherOrderTheoryExamples: WorkedExample[] = [
   },
   {
     id: 'higher-order-theory-ex-2',
-    source: 'diff eq 26 27 7.pdf, p. 1',
+    source: 'Lecture 7, p. 1',
     problem: 'Classify the following two 3rd-order linear differential equations:',
     problemMath:
       '\\frac{d^3 y}{dx^3} + 2x\\frac{d^2 y}{dx^2} + y = \\sin x \\qquad \\text{and} \\qquad \\frac{d^3 y}{dx^3} + 3\\frac{dy}{dx} - 2y = 0',
@@ -49,7 +49,7 @@ export const higherOrderTheoryExamples: WorkedExample[] = [
   },
   {
     id: 'higher-order-theory-ex-3',
-    source: 'diff eq 26 27 7.pdf, p. 2 (Example 1)',
+    source: 'Lecture 7, p. 2 (Example 1)',
     problem: 'Verify that any linear combination of $\\sin x$ and $\\cos x$ solves the equation:',
     problemMath: "y'' + y = 0, \\qquad y = c_1 \\sin x + c_2 \\cos x",
     steps: [
@@ -68,7 +68,7 @@ export const higherOrderTheoryExamples: WorkedExample[] = [
   },
   {
     id: 'higher-order-theory-ex-4',
-    source: 'diff eq 26 27 7.pdf, p. 2 (Examples 2 and 3)',
+    source: 'Lecture 7, p. 2 (Examples 2 and 3)',
     problem: 'Show that the following two sets of functions are linearly dependent:',
     problemMath: '\\{x,\\; 2x\\} \\text{ on } [0, 1] \\qquad \\text{and} \\qquad \\{\\sin x,\\; 3\\sin x,\\; -\\sin x\\} \\text{ on } [-1, 2]',
     steps: [
@@ -87,7 +87,7 @@ export const higherOrderTheoryExamples: WorkedExample[] = [
   },
   {
     id: 'higher-order-theory-ex-5',
-    source: 'diff eq 26 27 7.pdf, p. 3',
+    source: 'Lecture 7, p. 3',
     problem: 'Determine the linear independence of the sets $\\{1, x, x^2\\}$ and $\\{e^x, -2e^x\\}$:',
     problemMath: 'c_1 + c_2 x + c_3 x^2 = 0 \\qquad \\text{and} \\qquad c_1 e^x + c_2(-2e^x) = 0',
     steps: [
@@ -106,7 +106,7 @@ export const higherOrderTheoryExamples: WorkedExample[] = [
   },
   {
     id: 'higher-order-theory-ex-6',
-    source: 'diff eq 26 27 7.pdf, p. 4 (Examples 1 and 2)',
+    source: 'Lecture 7, p. 4 (Examples 1 and 2)',
     problem: 'Write the general solution from the given fundamental set of solutions for two homogeneous equations:',
     problemMath: "y'' + y = 0 \\quad (\\sin x, \\cos x) \\qquad \\text{and} \\qquad y''' - 2y'' - y' + 2y = 0 \\quad (e^x, e^{-x}, e^{2x})",
     steps: [
@@ -125,7 +125,7 @@ export const higherOrderTheoryExamples: WorkedExample[] = [
   },
   {
     id: 'higher-order-theory-ex-7',
-    source: 'diff eq 26 27 7.pdf, p. 5',
+    source: 'Lecture 7, p. 5',
     problem: 'Compute the Wronskian of the solutions $e^x, e^{2x}, e^{3x}$ and write the general solution of:',
     problemMath: "y''' - 6y'' + 11y' - 6y = 0",
     steps: [
@@ -144,7 +144,7 @@ export const higherOrderTheoryExamples: WorkedExample[] = [
   },
   {
     id: 'higher-order-theory-ex-8',
-    source: 'diff eq 26 27 7.pdf, p. 6',
+    source: 'Lecture 7, p. 6',
     problem: 'Prove using the Wronskian that $y_1 = e^{2x}$ and $y_2 = e^{-2x}$ form a fundamental set of solutions of:',
     problemMath: "y'' - 4y = 0",
     steps: [
@@ -158,7 +158,7 @@ export const higherOrderTheoryExamples: WorkedExample[] = [
   },
   {
     id: 'higher-order-theory-ex-9',
-    source: 'diff eq 26 27 7.pdf, p. 7 (Example 1)',
+    source: 'Lecture 7, p. 7 (Example 1)',
     problem: 'Write out the complementary function $y_c$ for the nonhomogeneous equation:',
     problemMath: "y'' - y = \\cos x",
     steps: [
@@ -180,7 +180,7 @@ export const higherOrderTheoryExamples: WorkedExample[] = [
 export const differentialOperatorsExamples: WorkedExample[] = [
   {
     id: 'differential-operators-ex-1',
-    source: 'diff eq 26 27 8 .pdf, p. 7 (Property vii)',
+    source: 'Lecture 8, p. 7 (Property vii)',
     problem:
       'Compare the product of operators with variable coefficients ($L_1 = D,\\; L_2 = x$) and with constant coefficients ($L_1 = D + 2,\\; L_2 = D - 3$).',
     problemMath: 'L_1 L_2 \\stackrel{?}{=} L_2 L_1',
@@ -206,7 +206,7 @@ export const differentialOperatorsExamples: WorkedExample[] = [
   },
   {
     id: 'differential-operators-ex-2',
-    source: 'diff eq 26 27 8 .pdf, p. 1',
+    source: 'Lecture 8, p. 1',
     problem: 'Apply the differentiation operator $D = \\frac{d}{dx}$ to three functions:',
     problemMath: 'D(e^{-3x}), \\qquad D(6x^5 - 4x), \\qquad D(\\tan 3x)',
     steps: [
@@ -220,7 +220,7 @@ export const differentialOperatorsExamples: WorkedExample[] = [
   },
   {
     id: 'differential-operators-ex-3',
-    source: 'diff eq 26 27 8 .pdf, p. 2 (Example 1)',
+    source: 'Lecture 8, p. 2 (Example 1)',
     problem: 'Apply the operator $L = D^2 + 2D - 4$ to the function $y = e^{2x}$:',
     problemMath: '(D^2 + 2D - 4)e^{2x}',
     steps: [
@@ -239,7 +239,7 @@ export const differentialOperatorsExamples: WorkedExample[] = [
   },
   {
     id: 'differential-operators-ex-4',
-    source: 'diff eq 26 27 8 .pdf, p. 2 (Example 2)',
+    source: 'Lecture 8, p. 2 (Example 2)',
     problem: 'Apply the operator $L = D^2 - 3D + 2$ to the function $y = \\sin x$:',
     problemMath: '(D^2 - 3D + 2)\\sin x',
     steps: [
@@ -258,7 +258,7 @@ export const differentialOperatorsExamples: WorkedExample[] = [
   },
   {
     id: 'differential-operators-ex-5',
-    source: 'diff eq 26 27 8 .pdf, p. 3 (Example 1)',
+    source: 'Lecture 8, p. 3 (Example 1)',
     problem: 'Find the product of the constant-coefficient operators $L_1 = D + 1$ and $L_2 = D - 1$:',
     problemMath: '(L_1 L_2)y = L_1(L_2 y)',
     steps: [
@@ -272,7 +272,7 @@ export const differentialOperatorsExamples: WorkedExample[] = [
   },
   {
     id: 'differential-operators-ex-6',
-    source: 'diff eq 26 27 8 .pdf, p. 3 (Example 2)',
+    source: 'Lecture 8, p. 3 (Example 2)',
     problem: 'Find the product of the variable-coefficient operators $L_1 = xD + 1$ and $L_2 = xD - 1$:',
     problemMath: '(xD + 1)(xD - 1)y',
     steps: [
@@ -292,7 +292,7 @@ export const differentialOperatorsExamples: WorkedExample[] = [
   },
   {
     id: 'differential-operators-ex-7',
-    source: 'diff eq 26 27 8 .pdf, p. 4',
+    source: 'Lecture 8, p. 4',
     problem: 'For $L_1 = D$ and $L_2 = xD$, find $L_1 L_2$ and $L_2 L_1$ and check commutativity:',
     problemMath: 'L_1 = D, \\qquad L_2 = xD',
     steps: [
@@ -311,7 +311,7 @@ export const differentialOperatorsExamples: WorkedExample[] = [
   },
   {
     id: 'differential-operators-ex-8',
-    source: 'diff eq 26 27 8 .pdf, p. 5 (Properties i and ii)',
+    source: 'Lecture 8, p. 5 (Properties i and ii)',
     problem: 'Verify commutativity and associativity of operator addition:',
     problemMath: '\\text{(i) } L_1 = D^2 + 2D,\\; L_2 = 3D - 1; \\qquad \\text{(ii) } L_1 = D^2,\\; L_2 = 2D,\\; L_3 = 4',
     steps: [
@@ -330,7 +330,7 @@ export const differentialOperatorsExamples: WorkedExample[] = [
   },
   {
     id: 'differential-operators-ex-9',
-    source: 'diff eq 26 27 8 .pdf, p. 6 (Properties iii, iv, v)',
+    source: 'Lecture 8, p. 6 (Properties iii, iv, v)',
     problem: 'Verify distributivity (iii, iv) and associativity of multiplication (v):',
     problemMath:
       '\\text{(iii) } x(D+2); \\qquad \\text{(iv) } 3(D^2 - D); \\qquad \\text{(v) } D\\bigl((D+1)(D-2)\\bigr)',
@@ -355,7 +355,7 @@ export const differentialOperatorsExamples: WorkedExample[] = [
   },
   {
     id: 'differential-operators-ex-10',
-    source: 'diff eq 26 27 8 .pdf, p. 7 (Property vi)',
+    source: 'Lecture 8, p. 7 (Property vi)',
     problem: 'Verify distributivity of multiplication over addition for $L_1 = D,\\; L_2 = D^2,\\; L_3 = 3x$:',
     problemMath: 'L_1(L_2 + L_3)y \\stackrel{?}{=} (L_1 L_2 + L_1 L_3)y',
     steps: [

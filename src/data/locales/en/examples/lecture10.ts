@@ -3,7 +3,7 @@ import type { WorkedExample } from '../../../../types/course';
 export const undeterminedCoeffExamples: WorkedExample[] = [
   {
     id: 'undetermined-coeff-ex-1',
-    source: 'diff eq 26 27 10sol .pdf, p. 6 (Example 2)',
+    source: 'Lecture 10, p. 6 (Example 2)',
     problem: 'Find the general solution (resonance case $r = 1$):',
     problemMath: "y'' - y' - 2y = 2e^{-x}",
     steps: [
@@ -33,7 +33,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-2',
-    source: 'diff eq 26 27 10sol .pdf, p. 2–3 (Case i)',
+    source: 'Lecture 10, p. 2–3 (Case i)',
     problem: 'Find the general solution (polynomial right-hand side):',
     problemMath: "y'' + 2y' - 3y = 3x^2 - x + 5",
     steps: [
@@ -57,7 +57,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-3',
-    source: 'diff eq 26 27 10sol .pdf, p. 4 (Example 1 — Case i with resonance)',
+    source: 'Lecture 10, p. 4 (Example 1 — Case i with resonance)',
     problem: 'Find the general solution:',
     problemMath: "y''' + 2y'' = 4x + 6",
     steps: [
@@ -81,7 +81,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-4',
-    source: 'diff eq 26 27 10sol .pdf, p. 4 (Example 2 — Case i)',
+    source: 'Lecture 10, p. 4 (Example 2 — Case i)',
     problem: 'Find the general solution:',
     problemMath: "y'' + 3y' + 4y = (3x + 2)e^{0\\cdot x}",
     steps: [
@@ -101,7 +101,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-5',
-    source: 'diff eq 26 27 10sol .pdf, p. 6 (Example 1 — Case ii)',
+    source: 'Lecture 10, p. 6 (Example 1 — Case ii)',
     problem: 'Find the general solution:',
     problemMath: "y'' - 4y = 2e^{3x}",
     steps: [
@@ -120,7 +120,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-6',
-    source: 'diff eq 26 27 10sol .pdf, p. 7 (Example 1 — Case ii)',
+    source: 'Lecture 10, p. 7 (Example 1 — Case ii)',
     problem: 'Find the general solution:',
     problemMath: "y'' - y' - 2y = e^{3x}",
     steps: [
@@ -139,7 +139,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-7',
-    source: 'diff eq 26 27 10sol .pdf, p. 7 (Example 2 — Case ii)',
+    source: 'Lecture 10, p. 7 (Example 2 — Case ii)',
     problem: 'Solve the differential equation (independent variable $t$):',
     problemMath: "y'' - 6y' + 25y = 64e^{-t}",
     steps: [
@@ -158,7 +158,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-8',
-    source: 'diff eq 26 27 10sol .pdf, p. 8–9 (Case iii)',
+    source: 'Lecture 10, p. 8–9 (Case iii)',
     problem: 'Solve the 3rd-order equation:',
     problemMath: "y''' - 6y'' + 11y' - 6y = 2xe^{-x}",
     steps: [
@@ -182,7 +182,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-9',
-    source: 'diff eq 26 27 10sol .pdf, p. 10 (Case iv)',
+    source: 'Lecture 10, p. 10 (Case iv)',
     problem: 'Find the general solution:',
     problemMath: "y'' + y' - 2y = 2\\cos x",
     steps: [
@@ -201,7 +201,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-10',
-    source: 'diff eq 26 27 10sol .pdf, p. 11 (Case iv with resonance)',
+    source: 'Lecture 10, p. 11 (Case iv with resonance)',
     problem: 'Find the general solution:',
     problemMath: "y'' + 4y = 3\\sin 2x",
     steps: [
@@ -225,7 +225,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-11',
-    source: 'diff eq 26 27 10sol .pdf, p. 12 (Example 1 — Case iv with resonance)',
+    source: 'Lecture 10, p. 12 (Example 1 — Case iv with resonance)',
     problem: 'Find the general solution:',
     problemMath: "y'' + 6y' + 13y = e^{-3x}\\cos 2x",
     steps: [
@@ -244,7 +244,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-12',
-    source: 'diff eq 26 27 10sol .pdf, p. 12 (3 examples on setting up the ansatz yₚ)',
+    source: 'Lecture 10, p. 12 (3 examples on setting up the ansatz yₚ)',
     problem: 'Write the proper form of the trial particular solution $y_p$ (without solving for the coefficients) for three right-hand sides of the same equation $y\'\' + 6y\' + 13y = f(x)$:',
     problemMath:
       '\\text{(a) } x^2 e^{-3x}\\cos 2x; \\qquad \\text{(b) } (-x^2 + 5x)e^{-3x}\\cos 2x; \\qquad \\text{(c) } x^2 e^{-2x}\\sin x',
@@ -270,7 +270,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-13',
-    source: 'diff eq 26 27 10sol .pdf, p. 13 (superposition)',
+    source: 'Lecture 10, p. 13 (superposition)',
     problem: 'Find the general solution (superposition principle):',
     problemMath: "y'' - 3y' + 2y = 3e^{-x} - 10\\cos 3x",
     steps: [
@@ -294,7 +294,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-14',
-    source: 'diff eq 26 27 10sol .pdf, p. 14 (superposition)',
+    source: 'Lecture 10, p. 14 (superposition)',
     problem: 'Find the general solution of the 3rd-order equation:',
     problemMath: "y''' + y'' = 3e^x + 4x^2",
     steps: [
@@ -319,7 +319,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-15',
-    source: 'diff eq 26 27 10sol .pdf, p. 15 (double resonance r = 2)',
+    source: 'Lecture 10, p. 15 (double resonance r = 2)',
     problem: 'Find the general solution of the equation:',
     problemMath: "y'' - 6y' + 9y = e^{3x}",
     steps: [
@@ -338,7 +338,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-16',
-    source: 'diff eq 26 27 10sol .pdf, p. 16 (setting up the ansatz)',
+    source: 'Lecture 10, p. 16 (setting up the ansatz)',
     problem: 'Write the form of the trial particular solution $y_p$ for the equation:',
     problemMath: '\\frac{d^2 y}{dx^2} - 3\\frac{dy}{dx} + 2y = 2x^2 + e^x + 2xe^x + 4e^{3x}',
     steps: [

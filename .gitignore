@@ -16,3 +16,6 @@ Thumbs.db
 *.swo
 .vscode/*
 !.vscode/extensions.json
+
+# Local source lecture materials (kept local, never pushed)
+Lections/

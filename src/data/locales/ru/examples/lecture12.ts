@@ -3,7 +3,7 @@
 export const variationOfParametersExamples: WorkedExample[] = [
   {
     id: 'variation-of-parameters-ex-1',
-    source: 'diff eq 26 27 12 .pdf, стр. 2',
+    source: 'Лекция 12, стр. 2',
     problem: 'Найдите общее решение уравнения:',
     problemMath: "y'' + y = \\frac{1}{\\cos x}",
     steps: [
@@ -37,7 +37,7 @@ export const variationOfParametersExamples: WorkedExample[] = [
   },
   {
     id: 'variation-of-parameters-ex-2',
-    source: 'diff eq 26 27 12 .pdf, стр. 3',
+    source: 'Лекция 12, стр. 3',
     problem: 'Найдите общее решение методом вариации постоянных:',
     problemMath: "y'' - 2y' + y = \\frac{e^x}{x}",
     steps: [
@@ -61,7 +61,7 @@ export const variationOfParametersExamples: WorkedExample[] = [
   },
   {
     id: 'variation-of-parameters-ex-3',
-    source: 'diff eq 26 27 12 .pdf, стр. 4',
+    source: 'Лекция 12, стр. 4',
     problem:
       'Найдите общее решение уравнения ($x > 0$), зная ФСР однородного уравнения $y_1 = x,\\; y_2 = x^2$:',
     problemMath: "x^2 y'' - 2xy' + 2y = x^{9/2}, \\qquad y_1 = x, \\quad y_2 = x^2",
@@ -86,7 +86,7 @@ export const variationOfParametersExamples: WorkedExample[] = [
   },
   {
     id: 'variation-of-parameters-ex-4',
-    source: 'diff eq 26 27 12 .pdf, стр. 5',
+    source: 'Лекция 12, стр. 5',
     problem: 'Найдите общее решение методом вариации постоянных:',
     problemMath: "y'' + 4y' + 4y = e^{-2x} x^{-2}",
     steps: [
@@ -110,7 +110,7 @@ export const variationOfParametersExamples: WorkedExample[] = [
   },
   {
     id: 'variation-of-parameters-ex-5',
-    source: 'diff eq 26 27 12 .pdf, стр. 6',
+    source: 'Лекция 12, стр. 6',
     problem: 'Найдите общее решение методом вариации постоянных:',
     problemMath: "y'' - 5y' + 6y = x^2 e^{3x}",
     steps: [
@@ -137,7 +137,7 @@ export const variationOfParametersExamples: WorkedExample[] = [
 export const cauchyEulerExamples: WorkedExample[] = [
   {
     id: 'cauchy-euler-ex-1',
-    source: 'diff eq 26 27 12 .pdf, стр. 10',
+    source: 'Лекция 12, стр. 10',
     problem: 'Решите уравнение Коши–Эйлера для $x > 0$:',
     problemMath: "x^2 y'' + xy' - y = x^3",
     steps: [
@@ -166,7 +166,7 @@ export const cauchyEulerExamples: WorkedExample[] = [
   },
   {
     id: 'cauchy-euler-ex-2',
-    source: 'diff eq 26 27 12 .pdf, стр. 8 (Example 1)',
+    source: 'Лекция 12, стр. 8 (Example 1)',
     problem: 'Решите однородное уравнение Коши–Эйлера ($x > 0$):',
     problemMath: "x^2 y'' + xy' - 4y = 0",
     steps: [
@@ -185,7 +185,7 @@ export const cauchyEulerExamples: WorkedExample[] = [
   },
   {
     id: 'cauchy-euler-ex-3',
-    source: 'diff eq 26 27 12 .pdf, стр. 8 (Example 2)',
+    source: 'Лекция 12, стр. 8 (Example 2)',
     problem: 'Решите однородное уравнение Коши–Эйлера ($x > 0$):',
     problemMath: "x^2 y'' + xy' + y = 0",
     steps: [
@@ -204,7 +204,7 @@ export const cauchyEulerExamples: WorkedExample[] = [
   },
   {
     id: 'cauchy-euler-ex-4',
-    source: 'diff eq 26 27 12 .pdf, стр. 9',
+    source: 'Лекция 12, стр. 9',
     problem: 'Решите неоднородное уравнение Коши–Эйлера ($x > 0$):',
     problemMath: "x^2 y'' + xy' = x + x^2",
     steps: [

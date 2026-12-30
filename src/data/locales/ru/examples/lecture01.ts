@@ -3,7 +3,7 @@
 export const classificationExamples: WorkedExample[] = [
   {
     id: 'classification-ex-1',
-    source: 'diff eq 26 27 1.pdf, стр. 3 и 6',
+    source: 'Лекция 1, стр. 3 и 6',
     problem:
       'Часть А: определите порядок и степень уравнения. Часть Б: для уравнения с квадратом производной укажите общее, частное и особое решения.',
     problemMath:
@@ -33,7 +33,7 @@ export const classificationExamples: WorkedExample[] = [
   },
   {
     id: 'classification-ex-2',
-    source: 'diff eq 26 27 1.pdf, стр. 3',
+    source: 'Лекция 1, стр. 3',
     problem: 'Определите порядок и степень следующих уравнений:',
     problemMath:
       "(y''')^3 = (1 + y')^{5/2}; \\quad \\sin(y') + y = 0; \\quad \\ln(y') + y = 0; \\quad \\cos(y'') + y' = 0",
@@ -56,7 +56,7 @@ export const classificationExamples: WorkedExample[] = [
   },
   {
     id: 'classification-ex-3',
-    source: 'diff eq 26 27 1.pdf, стр. 5',
+    source: 'Лекция 1, стр. 5',
     problem: 'Выполните полную классификацию четырёх дифференциальных уравнений (порядок, степень, линейность, коэффициенты, однородность):',
     problemMath:
       "\\text{(1) } y''+5y'+6y=0; \\quad \\text{(2) } y^{(4)}+x^3y'''-xe^xy=\\sin x; \\quad \\text{(3) } y''+2y'-y^2=0; \\quad \\text{(4) } (y^{(4)})^2+x^3(y''')^3-xe^xy=\\sin x",
@@ -77,7 +77,7 @@ export const classificationExamples: WorkedExample[] = [
   },
   {
     id: 'classification-ex-4',
-    source: 'diff eq 26 27 1.pdf, стр. 5',
+    source: 'Лекция 1, стр. 5',
     problem: 'Найдите общее решение и приведите примеры частных решений уравнения:',
     problemMath: "y' = 3x^2",
     steps: [
@@ -98,7 +98,7 @@ export const classificationExamples: WorkedExample[] = [
   },
   {
     id: 'classification-ex-5',
-    source: 'diff eq 26 27 1.pdf, стр. 6',
+    source: 'Лекция 1, стр. 6',
     problem: 'Проверьте, что функция $y = c_1 \\sin 2x + c_2 \\cos 2x$ является решением уравнения:',
     problemMath: "y'' + 4y = 0",
     steps: [
@@ -117,7 +117,7 @@ export const classificationExamples: WorkedExample[] = [
   },
   {
     id: 'classification-ex-6',
-    source: 'diff eq 26 27 1.pdf, стр. 7 (Example 1)',
+    source: 'Лекция 1, стр. 7 (Example 1)',
     problem: 'Покажите, что функция $y(t) = e^{2t} - \\frac{3}{2}$ является решением уравнения:',
     problemMath: "\\frac{dy}{dt} = 2y + 3",
     steps: [
@@ -136,7 +136,7 @@ export const classificationExamples: WorkedExample[] = [
   },
   {
     id: 'classification-ex-7',
-    source: 'diff eq 26 27 1.pdf, стр. 7 (Example 2)',
+    source: 'Лекция 1, стр. 7 (Example 2)',
     problem: 'Проверьте, что $f(x) = (x^3 + c)e^{-3x}$ является решением уравнения (для любого $c$):',
     problemMath: "y' + 3y = 3x^2 e^{-3x}",
     steps: [
@@ -155,7 +155,7 @@ export const classificationExamples: WorkedExample[] = [
   },
   {
     id: 'classification-ex-8',
-    source: 'diff eq 26 27 1.pdf, стр. 8',
+    source: 'Лекция 1, стр. 8',
     problem: 'Проверьте, что функция $y = e^x + 1$ является решением уравнения:',
     problemMath: "y'' - y' = 0",
     steps: [
@@ -177,7 +177,7 @@ export const classificationExamples: WorkedExample[] = [
 export const familyOfCurvesExamples: WorkedExample[] = [
   {
     id: 'family-of-curves-ex-1',
-    source: 'diff eq 26 27 1.pdf, стр. 12',
+    source: 'Лекция 1, стр. 12',
     problem: 'Найдите дифференциальное уравнение семейства парабол:',
     problemMath: 'y = cx^2',
     steps: [
@@ -204,7 +204,7 @@ export const familyOfCurvesExamples: WorkedExample[] = [
   },
   {
     id: 'family-of-curves-ex-2',
-    source: 'diff eq 26 27 1.pdf, стр. 9 (Example 1)',
+    source: 'Лекция 1, стр. 9 (Example 1)',
     problem: 'Найдите общее решение уравнения прямым интегрированием:',
     problemMath: "y' = x",
     steps: [
@@ -218,7 +218,7 @@ export const familyOfCurvesExamples: WorkedExample[] = [
   },
   {
     id: 'family-of-curves-ex-3',
-    source: 'diff eq 26 27 1.pdf, стр. 9 (Example 2)',
+    source: 'Лекция 1, стр. 9 (Example 2)',
     problem: 'Найдите общее решение уравнения второго порядка:',
     problemMath: "y'' = \\sin x",
     steps: [
@@ -238,7 +238,7 @@ export const familyOfCurvesExamples: WorkedExample[] = [
   },
   {
     id: 'family-of-curves-ex-4',
-    source: 'diff eq 26 27 1.pdf, стр. 10',
+    source: 'Лекция 1, стр. 10',
     problem: 'Определите, какая из задач является задачей Коши (IVP), а какая — краевой задачей (BVP):',
     problemMath:
       "\\text{(1) } y'' + 2y' = e^x,\\; y(\\pi)=1,\\; y'(\\pi)=2; \\qquad \\text{(2) } y'' + 2y' = e^x,\\; y(0)=1,\\; y(1)=1",
@@ -253,7 +253,7 @@ export const familyOfCurvesExamples: WorkedExample[] = [
   },
   {
     id: 'family-of-curves-ex-5',
-    source: 'diff eq 26 27 1.pdf, стр. 11',
+    source: 'Лекция 1, стр. 11',
     problem: 'Решите задачу Коши (найдите частное решение):',
     problemMath: "y' = x^3, \\qquad y(1) = 2",
     steps: [
@@ -272,7 +272,7 @@ export const familyOfCurvesExamples: WorkedExample[] = [
   },
   {
     id: 'family-of-curves-ex-6',
-    source: 'diff eq 26 27 1.pdf, стр. 13 (Example 1)',
+    source: 'Лекция 1, стр. 13 (Example 1)',
     problem: 'Найдите дифференциальное уравнение семейства гипербол:',
     problemMath: '3x^2 - y^2 = c',
     steps: [
@@ -287,7 +287,7 @@ export const familyOfCurvesExamples: WorkedExample[] = [
   },
   {
     id: 'family-of-curves-ex-7',
-    source: 'diff eq 26 27 1.pdf, стр. 13 (Example 2)',
+    source: 'Лекция 1, стр. 13 (Example 2)',
     problem: 'Найдите дифференциальное уравнение двухпараметрического семейства кривых:',
     problemMath: 'y = Ae^x + Be^{-x}',
     steps: [
@@ -306,7 +306,7 @@ export const familyOfCurvesExamples: WorkedExample[] = [
   },
   {
     id: 'family-of-curves-ex-8',
-    source: 'diff eq 26 27 1.pdf, стр. 14',
+    source: 'Лекция 1, стр. 14',
     problem: 'Найдите дифференциальное уравнение двухпараметрического семейства кривых:',
     problemMath: 'y = c_1 \\sin x + c_2 \\cos x',
     steps: [

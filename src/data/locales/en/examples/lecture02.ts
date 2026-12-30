@@ -3,7 +3,7 @@ import type { WorkedExample } from '../../../../types/course';
 export const separableExamples: WorkedExample[] = [
   {
     id: 'separable-ex-1',
-    source: 'diff eq 26 27 2.pdf, p. 1',
+    source: 'Lecture 2, p. 1',
     problem: 'Solve the differential equation:',
     problemMath: "y' = x(1 + y^2)",
     steps: [
@@ -30,7 +30,7 @@ export const separableExamples: WorkedExample[] = [
   },
   {
     id: 'separable-ex-2',
-    source: 'diff eq 26 27 2.pdf, p. 2 (Problem)',
+    source: 'Lecture 2, p. 2 (Problem)',
     problem: 'Find all solutions of the equation:',
     problemMath: "y' = 2xy^2",
     steps: [
@@ -51,7 +51,7 @@ export const separableExamples: WorkedExample[] = [
   },
   {
     id: 'separable-ex-3',
-    source: 'diff eq 26 27 2.pdf, p. 2 (Example)',
+    source: 'Lecture 2, p. 2 (Example)',
     problem: 'Solve the differential equation:',
     problemMath: '(x - 4)y^4\\,dx - x^3(y^2 - 3)\\,dy = 0',
     steps: [
@@ -75,7 +75,7 @@ export const separableExamples: WorkedExample[] = [
   },
   {
     id: 'separable-ex-4',
-    source: 'diff eq 26 27 2.pdf, p. 3 (Example 1)',
+    source: 'Lecture 2, p. 3 (Example 1)',
     problem: 'Solve the differential equation:',
     problemMath: '(1 + y^2)\\,dx + (1 + x^2)\\,dy = 0',
     steps: [
@@ -94,7 +94,7 @@ export const separableExamples: WorkedExample[] = [
   },
   {
     id: 'separable-ex-5',
-    source: 'diff eq 26 27 2.pdf, p. 3 (Example 2)',
+    source: 'Lecture 2, p. 3 (Example 2)',
     problem: 'Solve the differential equation ($x \\neq 3$):',
     problemMath: "y' = -\\frac{y}{x - 3} \\quad (x \\neq 3)",
     steps: [
@@ -113,7 +113,7 @@ export const separableExamples: WorkedExample[] = [
   },
   {
     id: 'separable-ex-6',
-    source: 'diff eq 26 27 2.pdf, p. 4 (Example 1)',
+    source: 'Lecture 2, p. 4 (Example 1)',
     problem: 'Solve the differential equation:',
     problemMath: '\\frac{dy}{dx} = (x - 2)^2(y - 3)',
     steps: [
@@ -132,7 +132,7 @@ export const separableExamples: WorkedExample[] = [
   },
   {
     id: 'separable-ex-7',
-    source: 'diff eq 26 27 2.pdf, p. 4 (Example 2 — IVP)',
+    source: 'Lecture 2, p. 4 (Example 2 — IVP)',
     problem: 'Solve the initial-value problem:',
     problemMath: '\\cos x\\, e^{\\sin x - \\cos y}\\,dx - \\sin y\\,dy = 0, \\qquad y(0) = 0',
     steps: [
@@ -157,7 +157,7 @@ export const separableExamples: WorkedExample[] = [
   },
   {
     id: 'separable-ex-8',
-    source: 'diff eq 26 27 2.pdf, p. 5 (Example 1 and Exercise 2)',
+    source: 'Lecture 2, p. 5 (Example 1 and Exercise 2)',
     problem: 'Solve the differential equation:',
     problemMath: '(1 + x)\\,dy - y\\,dx = 0',
     steps: [
@@ -176,7 +176,7 @@ export const separableExamples: WorkedExample[] = [
   },
   {
     id: 'separable-ex-9',
-    source: 'diff eq 26 27 2.pdf, p. 5 (Example 2 — IVP)',
+    source: 'Lecture 2, p. 5 (Example 2 — IVP)',
     problem: 'Solve the initial-value problem:',
     problemMath: '\\frac{dy}{dx} = -\\frac{x}{y}, \\qquad y(4) = -3',
     steps: [
@@ -195,7 +195,7 @@ export const separableExamples: WorkedExample[] = [
   },
   {
     id: 'separable-ex-10',
-    source: 'diff eq 26 27 2.pdf, p. 5 (Exercise 1)',
+    source: 'Lecture 2, p. 5 (Exercise 1)',
     problem: 'Solve the exercise:',
     problemMath: "y' = \\frac{1}{2}x(1 - y^2)",
     steps: [
@@ -222,7 +222,7 @@ export const separableExamples: WorkedExample[] = [
 export const exactExamples: WorkedExample[] = [
   {
     id: 'exact-ex-1',
-    source: 'diff eq 26 27 2.pdf, p. 9',
+    source: 'Lecture 2, p. 9',
     problem: 'Solve the differential equation:',
     problemMath: '(3x^2 + 4xy)\\,dx + (2x^2 + 2y)\\,dy = 0',
     steps: [
@@ -248,7 +248,7 @@ export const exactExamples: WorkedExample[] = [
   },
   {
     id: 'exact-ex-2',
-    source: 'diff eq 26 27 2.pdf, p. 7',
+    source: 'Lecture 2, p. 7',
     problem: 'Show that the equation is **not** exact on any open rectangle:',
     problemMath: '3x^2 y\\,dx + 4x^3\\,dy = 0',
     steps: [
@@ -269,7 +269,7 @@ export const exactExamples: WorkedExample[] = [
   },
   {
     id: 'exact-ex-3',
-    source: 'diff eq 26 27 2.pdf, p. 10',
+    source: 'Lecture 2, p. 10',
     problem: 'Solve the differential equation:',
     problemMath: '(3x^2 y + 2xy)\\,dx + (x^3 + x^2 + 2y)\\,dy = 0',
     steps: [
@@ -293,7 +293,7 @@ export const exactExamples: WorkedExample[] = [
   },
   {
     id: 'exact-ex-4',
-    source: 'diff eq 26 27 2.pdf, p. 11 (Example 1)',
+    source: 'Lecture 2, p. 11 (Example 1)',
     problem: 'Solve the differential equation:',
     problemMath: '(2xy + 3y^3)\\,dx + (x^2 + 9xy^2)\\,dy = 0',
     steps: [
@@ -312,7 +312,7 @@ export const exactExamples: WorkedExample[] = [
   },
   {
     id: 'exact-ex-5',
-    source: 'diff eq 26 27 2.pdf, p. 11 (Example 2) and p. 13',
+    source: 'Lecture 2, p. 11 (Example 2) and p. 13',
     problem: 'Solve the differential equation:',
     problemMath: '(1 + x^2)\\,dy + (2xy - \\tan x)\\,dx = 0',
     steps: [
@@ -336,7 +336,7 @@ export const exactExamples: WorkedExample[] = [
   },
   {
     id: 'exact-ex-6',
-    source: 'diff eq 26 27 2.pdf, p. 12',
+    source: 'Lecture 2, p. 12',
     problem: 'Solve the differential equation:',
     problemMath: '(e^x \\sin y - 2y\\sin x)\\,dx + (e^x \\cos y + 2\\cos x)\\,dy = 0',
     steps: [
@@ -363,7 +363,7 @@ export const exactExamples: WorkedExample[] = [
 export const integratingFactorExamples: WorkedExample[] = [
   {
     id: 'integrating-factor-ex-1',
-    source: 'diff eq 26 27 2.pdf, p. 15–16',
+    source: 'Lecture 2, p. 15–16',
     problem: 'Find an integrating factor and solve the equation:',
     problemMath: '(x^2 + y^2 + x)\\,dx + xy\\,dy = 0',
     steps: [
@@ -394,7 +394,7 @@ export const integratingFactorExamples: WorkedExample[] = [
   },
   {
     id: 'integrating-factor-ex-2',
-    source: 'diff eq 26 27 2.pdf, p. 14',
+    source: 'Lecture 2, p. 14',
     problem: 'Show that $\\lambda = xy^2$ is an integrating factor for the equation ($y \\neq 0$), and solve it:',
     problemMath: '(2y - 6x)\\,dx + (3x - 4x^2 y^{-1})\\,dy = 0',
     steps: [
@@ -418,7 +418,7 @@ export const integratingFactorExamples: WorkedExample[] = [
   },
   {
     id: 'integrating-factor-ex-3',
-    source: 'diff eq 26 27 2.pdf, p. 15 (Örnek 2)',
+    source: 'Lecture 2, p. 15 (Örnek 2)',
     problem: 'Find an integrating factor and solve the equation:',
     problemMath: '(2x - 3)y\\,dx + (y^2 - x^2 + 3x)\\,dy = 0',
     steps: [
@@ -442,7 +442,7 @@ export const integratingFactorExamples: WorkedExample[] = [
   },
   {
     id: 'integrating-factor-ex-4',
-    source: 'diff eq 26 27 2.pdf, p. 17 and p. 20 (Exercise 2)',
+    source: 'Lecture 2, p. 17 and p. 20 (Exercise 2)',
     problem: 'Find an integrating factor and solve the equation:',
     problemMath: '(2xy^3 - 2x^3 y^3 - 4xy^2 + 2x)\\,dx + (3x^2 y^2 + 4y)\\,dy = 0',
     steps: [
@@ -471,7 +471,7 @@ export const integratingFactorExamples: WorkedExample[] = [
   },
   {
     id: 'integrating-factor-ex-5',
-    source: 'diff eq 26 27 2.pdf, p. 18',
+    source: 'Lecture 2, p. 18',
     problem: 'Find an integrating factor and solve the equation:',
     problemMath: '2xy^3\\,dx + (3x^2 y^2 + x^2 y^3 + 1)\\,dy = 0',
     steps: [
@@ -495,7 +495,7 @@ export const integratingFactorExamples: WorkedExample[] = [
   },
   {
     id: 'integrating-factor-ex-6',
-    source: 'diff eq 26 27 2.pdf, p. 19 (Örnek) and p. 20 (Exercise 1)',
+    source: 'Lecture 2, p. 19 (Örnek) and p. 20 (Exercise 1)',
     problem: 'Solve the differential equation:',
     problemMath: '(2xy^2 - 3y^3)\\,dx + (7 - 3xy^2)\\,dy = 0',
     steps: [

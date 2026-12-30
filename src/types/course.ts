@@ -1,11 +1,27 @@
 export type Locale = 'ru' | 'en' | 'tr';
 
-export type BranchId =
-  | 'basics'
-  | 'first-order'
-  | 'higher-degree'
-  | 'higher-order'
-  | 'systems-laplace';
+export type SubjectId = 'difeq' | 'thermodynamics';
+
+export type SubjectStatus = 'ready' | 'coming-soon';
+
+export type FlowchartLayout = 'tree' | 'sequence';
+
+export interface SubjectMeta {
+  id: SubjectId;
+  status: SubjectStatus;
+  layout: FlowchartLayout;
+  hasContinuation?: boolean;
+  accentColor: string;
+  mark: string;
+  title: Record<Locale, string>;
+  subtitle: Record<Locale, string>;
+  description: Record<Locale, string>;
+  searchPlaceholder?: Record<Locale, string>;
+  cardGeneralFormLabel?: Record<Locale, string>;
+  plannedModules?: Record<Locale, string[]>;
+}
+
+export type BranchId = string;
 
 export interface Branch {
   id: BranchId;
@@ -13,12 +29,31 @@ export interface Branch {
   subtitleEn: string;
   accentColor: string;
   lectureRange: string;
+  stepNumber?: number;
 }
 
 export interface ExampleStep {
   title: string;
   math?: string;
   explanation: string;
+}
+
+export interface PropertyTableDef {
+  id: string;
+  bookCode: string;
+  bookTitle: string;
+  title: Record<Locale, string>;
+  subHeader?: string;
+  columns: string[];
+  rows: string[][];
+  footnote?: Record<Locale, string>;
+}
+
+export interface ExampleTableRef {
+  tableId: string;
+  highlightKeys: string[];
+  contextRows?: number;
+  caption?: string;
 }
 
 export interface WorkedExample {
@@ -29,6 +64,7 @@ export interface WorkedExample {
   steps: ExampleStep[];
   answerMath: string;
   note?: string;
+  tableRefs?: ExampleTableRef[];
 }
 
 export interface TheoryBlock {
@@ -51,7 +87,6 @@ export interface Topic {
   branchId: BranchId;
   title: string;
   titleEn: string;
-  sourcePdf: string;
   totalLectureExamples: number;
   generalFormLatex: string;
   previewExampleLatex: string;
@@ -65,12 +100,18 @@ export interface CourseData {
   branches: Branch[];
   topics: Topic[];
   topicsByBranch: Record<BranchId, Topic[]>;
+  propertyTables?: Record<string, PropertyTableDef>;
 }
 
 export interface UIStrings {
-  pageTitle: string;
-  appTitle: string;
+  pageTitleSuffix: string;
   appSubtitle: string;
+  subjectSwitcherAria: string;
+  subjectDropdownLabel: string;
+  subjectComingSoonBadge: string;
+  placeholderStatusBadge: string;
+  placeholderPlannedHeading: string;
+  placeholderBackToSubject: string;
   navHint: string;
   rootNodeTitle: string;
   rootNodeSubtitle: string;
@@ -102,6 +143,10 @@ export interface UIStrings {
   modalExpandAll: string;
   modalShowSolution: string;
   modalHideSolution: string;
+  modalShowTables: (count: number) => string;
+  modalHideTables: string;
+  modalTablesHeading: string;
+  modalTablesHighlightNote: string;
   modalPrevTopic: string;
   modalNextTopic: string;
   modalTipLabel: string;

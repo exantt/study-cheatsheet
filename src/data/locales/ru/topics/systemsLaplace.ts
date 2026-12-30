@@ -7,6 +7,7 @@ import {
   laplaceBasicsExamples,
   laplaceOdeSystemsExamples,
 } from '../examples/lecture14';
+import { powerSeriesExamples } from '../examples/lecture15';
 
 export const systemsLaplaceTopics: Topic[] = [
   {
@@ -14,7 +15,6 @@ export const systemsLaplaceTopics: Topic[] = [
     branchId: 'systems-laplace',
     title: 'Нормальная и матричная форма',
     titleEn: 'Normal & Matrix Form',
-    sourcePdf: 'diff eq 26 27 13sol .pdf',
     totalLectureExamples: systemsNormalMatrixExamples.length,
     generalFormLatex: "\\mathbf{x}' = A(t)\\mathbf{x} + \\mathbf{F}(t)",
     previewExampleLatex: "y^{(4)}+3y''-\\sin(t)y'+8y=t^2",
@@ -57,7 +57,6 @@ export const systemsLaplaceTopics: Topic[] = [
     branchId: 'systems-laplace',
     title: 'Метод исключения для систем',
     titleEn: 'Operator Elimination',
-    sourcePdf: 'diff eq 26 27 13sol .pdf',
     totalLectureExamples: systemsEliminationExamples.length,
     generalFormLatex: '(L_1 L_4 - L_2 L_3)x = L_4 f_1 - L_2 f_2',
     previewExampleLatex: "x' = y,\\; y' = x",
@@ -101,7 +100,6 @@ export const systemsLaplaceTopics: Topic[] = [
     branchId: 'systems-laplace',
     title: 'Лаплас: таблица, L⁻¹ и свёртка',
     titleEn: 'Laplace Basics & Convolution',
-    sourcePdf: 'diff eq 26 27 14 (1).pdf',
     totalLectureExamples: laplaceBasicsExamples.length,
     generalFormLatex: 'F(s) = \\int_0^\\infty e^{-st} f(t)\\,dt',
     previewExampleLatex: '\\mathcal{L}^{-1}\\!\\left\\{\\frac{s+4}{s^2+4s+8}\\right\\}',
@@ -171,7 +169,6 @@ export const systemsLaplaceTopics: Topic[] = [
     branchId: 'systems-laplace',
     title: 'Решение задач Коши и систем через Лапласа',
     titleEn: 'Solving IVPs & Systems via Laplace',
-    sourcePdf: 'diff eq 26 27 14 (1).pdf',
     totalLectureExamples: laplaceOdeSystemsExamples.length,
     generalFormLatex: "\\mathcal{L}\\{y''\\} = s^2 Y - sy(0) - y'(0)",
     previewExampleLatex: "y'' - 6y' + 5y = 3e^{2t}",
@@ -206,5 +203,77 @@ export const systemsLaplaceTopics: Topic[] = [
       },
     ],
     examples: laplaceOdeSystemsExamples,
+  },
+  {
+    id: 'power-series-solutions',
+    branchId: 'systems-laplace',
+    title: 'Решение степенными рядами',
+    titleEn: 'Power Series Solutions',
+    totalLectureExamples: powerSeriesExamples.length,
+    generalFormLatex: 'y(x) = \\sum_{n=0}^{\\infty} c_n(x - a)^n',
+    previewExampleLatex: "(x - 3)y' + 2y = 0",
+    shortHint: 'Подставьте степенной ряд, сдвиньте индексы и найдите рекурренту для cₙ',
+    algorithm: [
+      'Предположите решение в виде степенного ряда с центром в $a = 0$: $y = \\sum_{n=0}^{\\infty} c_n x^n$.',
+      "Продифференцируйте ряд почленно нужное число раз: $y' = \\sum_{n=1}^{\\infty} n c_n x^{n-1}$ и $y'' = \\sum_{n=2}^{\\infty} n(n - 1)c_n x^{n-2}$.",
+      'Подставьте ряды в ДУ и внесите все полиномиальные множители ($x$, $x^2$, $x - 3$ и т.д.) внутрь сумм.',
+      'Сдвиньте индексы суммирования так, чтобы везде стояло $x^n$, и вынесите младшие слагаемые ($n = 0$, $n = 1$, ...), чтобы все суммы начинались с одного индекса.',
+      'Объедините ряды в одну сумму и примените принцип тождественности (приравняйте коэффициент при $x^n$ к $0$), получив рекуррентное соотношение.',
+      'Выразите коэффициенты через $c_0$ (и $c_1$ для 2-го порядка), сгруппируйте по произвольным постоянным и по возможности сверните в известные ряды Маклорена.',
+    ],
+    theory: [
+      {
+        heading: 'Что такое степенной ряд',
+        body: 'Многие дифференциальные уравнения с переменными коэффициентами не решаются в элементарных комбинациях $e^x$, $\\sin x$ или многочленов. В этом случае решение ищут в виде **бесконечного многочлена** — **степенного ряда** с центром в $x = a$ (чаще всего $a = 0$):\n\nНа интервале $I$, где частичные суммы $\\sum_{n=0}^{N} c_n x^n$ стремятся к конечному пределу при $N \\to \\infty$, ряд сходится и задаёт гладкую функцию $f(x)$. Даже конечная частичная сумма даёт хорошее приближение — например, для $e^x$ сумма до $N = 10$ повторяет кривую гораздо точнее, чем при $N = 5$.',
+        formula:
+          '\\sum_{n=0}^{\\infty} c_n(x - a)^n = c_0 + c_1(x - a) + c_2(x - a)^2 + \\cdots \\xrightarrow{\\;a = 0\\;} \\sum_{n=0}^{\\infty} c_n x^n',
+      },
+      {
+        heading: 'Стандартные разложения в степенной ряд',
+        body: 'После решения рекуррентного соотношения часто удаётся узнать один из этих рядов и записать ответ в замкнутом виде:',
+        table: {
+          headers: ['Функция', 'Разложение в степенной ряд', 'Сходимость'],
+          rows: [
+            ['$e^x$', '$\\sum_{n=0}^{\\infty} \\dfrac{x^n}{n!} = 1 + x + \\dfrac{x^2}{2!} + \\dfrac{x^3}{3!} + \\cdots$', 'Все $x \\in \\mathbb{R}$'],
+            ['$\\cos x$', '$\\sum_{n=0}^{\\infty} \\dfrac{(-1)^n x^{2n}}{(2n)!} = 1 - \\dfrac{x^2}{2!} + \\dfrac{x^4}{4!} - \\cdots$', 'Все $x \\in \\mathbb{R}$'],
+            ['$\\sin x$', '$\\sum_{n=0}^{\\infty} \\dfrac{(-1)^n x^{2n+1}}{(2n + 1)!} = x - \\dfrac{x^3}{3!} + \\dfrac{x^5}{5!} - \\cdots$', 'Все $x \\in \\mathbb{R}$'],
+            ['$\\ln(1 + x)$', '$\\sum_{n=1}^{\\infty} \\dfrac{(-1)^{n+1} x^n}{n} = x - \\dfrac{x^2}{2} + \\dfrac{x^3}{3} - \\cdots$', '$-1 < x \\le 1$'],
+            ['$\\dfrac{1}{1 - x}$', '$\\sum_{n=0}^{\\infty} x^n = 1 + x + x^2 + x^3 + \\cdots$', '$|x| < 1$'],
+          ],
+        },
+      },
+      {
+        heading: 'Дифференцирование, сложение и сдвиг индекса',
+        body: 'Внутри интервала сходимости степенной ряд ведёт себя как обычный многочлен — его можно дифференцировать почленно (например, из $\\frac{1}{1 - x} = \\sum_{n=0}^{\\infty} x^n$ сразу получаем $\\frac{1}{(1 - x)^2} = \\sum_{n=1}^{\\infty} n x^{n-1}$). Чтобы складывать или вычитать два ряда, они **обязаны** иметь одинаковый нижний индекс и одинаковую степень $x^n$.',
+        formula:
+          '\\sum_{n=T}^{\\infty} a_n x^n = \\sum_{n=T+k}^{\\infty} a_{n-k} x^{n-k} = \\sum_{n=T-k}^{\\infty} a_{n+k} x^{n+k}',
+        bullets: [
+          '**Вынесение начальных членов:** если одна сумма начинается позже другой, выпишите лишние слагаемые отдельно: $\\sum_{n=0}^{\\infty} c_n x^n = c_0 + c_1 x + \\sum_{n=2}^{\\infty} c_n x^n$.',
+          '**Добавление нулевого члена:** сумму вида $\\sum_{n=1}^{\\infty} n c_n x^n$ можно спокойно начать с $n = 0$, ведь её член при $n = 0$ равен $0 \\cdot c_0 = 0$.',
+        ],
+      },
+      {
+        heading: 'Принцип тождественности и рекуррентные соотношения',
+        body: 'Если два степенных ряда совпадают на открытом интервале $I$, то **все их соответствующие коэффициенты равны**: $\\sum_{n=0}^{\\infty} a_n x^n = \\sum_{n=0}^{\\infty} b_n x^n \\implies a_n = b_n$ для всех $n \\ge 0$. В частности, $\\sum_{n=0}^{\\infty} a_n x^n = 0$ влечёт $a_n = 0$ для всех $n \\ge 0$, откуда и возникает **рекуррентное соотношение**.',
+        callout: {
+          kind: 'warning',
+          text: 'Прежде чем приравнивать коэффициенты к нулю, проверьте, что во всех суммах совпадают **и** степень $x^n$, **и** нижний предел суммирования. Оставшиеся младшие члены выписывайте отдельно (например, $2c_2 = 0$ в уравнении $(x^2 + 1)y\'\' + xy\' + 2xy = 0$).',
+        },
+      },
+      {
+        heading: 'Радиус сходимости',
+        body: 'Для степенного ряда $\\sum c_n(x - a)^n$, если существует предел $\\rho = \\lim_{n \\to \\infty} \\left|\\dfrac{c_n}{c_{n+1}}\\right|$ (конечный или бесконечный), то $\\rho$ называется **радиусом сходимости**:',
+        bullets: [
+          '**$\\rho = 0$:** ряд расходится при всех $x \\neq a$.',
+          '**$0 < \\rho < \\infty$:** сходится при $|x - a| < \\rho$ и расходится при $|x - a| > \\rho$.',
+          '**$\\rho = \\infty$:** сходится при всех действительных $x$.',
+        ],
+        callout: {
+          kind: 'tip',
+          text: 'Проверяйте число свободных констант: ДУ **1-го порядка** оставляет **одну** произвольную постоянную ($c_0$), а ДУ **2-го порядка** — **две** ($c_0$ и $c_1$), отвечающие двум линейно независимым решениям в виде рядов.',
+        },
+      },
+    ],
+    examples: powerSeriesExamples,
   },
 ];

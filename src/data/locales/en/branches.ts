@@ -31,9 +31,9 @@ export const BRANCHES: Branch[] = [
   },
   {
     id: 'systems-laplace',
-    title: 'Systems & Laplace Transform',
-    subtitleEn: 'Systems & Laplace Transform',
+    title: 'Systems, Laplace & Series',
+    subtitleEn: 'Systems, Laplace & Power Series',
     accentColor: '#0E7490',
-    lectureRange: 'Lectures 13–14',
+    lectureRange: 'Lectures 13–15',
   },
 ];

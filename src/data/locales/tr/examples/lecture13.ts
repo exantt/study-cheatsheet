@@ -3,7 +3,7 @@ import type { WorkedExample } from '../../../../types/course';
 export const systemsNormalMatrixExamples: WorkedExample[] = [
   {
     id: 'systems-normal-ex-1',
-    source: 'diff eq 26 27 13sol .pdf, s. 2 (Example 2)',
+    source: 'Ders 13, s. 2 (Example 2)',
     problem:
       '4. mertebeden lineer diferansiyel denklemi (başlangıç koşullarıyla birlikte) birinci mertebeden lineer diferansiyel denklemler sistemi olarak yazın:',
     problemMath: "y^{(4)} + 3y'' - \\sin(t)y' + 8y = t^2, \\quad y(0)=1,\\; y'(0)=2,\\; y''(0)=3,\\; y'''(0)=4",
@@ -29,7 +29,7 @@ export const systemsNormalMatrixExamples: WorkedExample[] = [
   },
   {
     id: 'systems-normal-ex-2',
-    source: 'diff eq 26 27 13sol .pdf, s. 2 (Example 1)',
+    source: 'Ders 13, s. 2 (Example 1)',
     problem: '2. mertebeden lineer diferansiyel denklemi (başlangıç koşullarıyla birlikte) birinci mertebeden sistem olarak yazın:',
     problemMath: "2y'' - 5y' + y = 0, \\qquad y(3) = 6, \\quad y'(3) = -1",
     steps: [
@@ -49,7 +49,7 @@ export const systemsNormalMatrixExamples: WorkedExample[] = [
   },
   {
     id: 'systems-normal-ex-3',
-    source: 'diff eq 26 27 13sol .pdf, s. 3 (Example 3)',
+    source: 'Ders 13, s. 3 (Example 3)',
     problem: 'Lineer diferansiyel denklemler sistemini matris biçimine dönüştürün:',
     problemMath: "x_1' = 4x_1 + 7x_2, \\qquad x_2' = -2x_1 - 5x_2",
     steps: [
@@ -67,7 +67,7 @@ export const systemsNormalMatrixExamples: WorkedExample[] = [
 export const systemsEliminationExamples: WorkedExample[] = [
   {
     id: 'systems-elimination-ex-1',
-    source: 'diff eq 26 27 13sol .pdf, s. 5',
+    source: 'Ders 13, s. 5',
     problem: 'Sistemi operatörle yok etme yöntemiyle çözün:',
     problemMath: '\\begin{cases} \\dfrac{dx}{dt} = y \\\\[6pt] \\dfrac{dy}{dt} = x \\end{cases}',
     steps: [
@@ -96,7 +96,7 @@ export const systemsEliminationExamples: WorkedExample[] = [
   },
   {
     id: 'systems-elimination-ex-2',
-    source: 'diff eq 26 27 13sol .pdf, s. 6',
+    source: 'Ders 13, s. 6',
     problem: 'Sistemi operatörle yok etme yöntemiyle çözün:',
     problemMath: "\\begin{cases} x' = 5x + 2y \\\\ y' = -x + 3y \\end{cases}",
     steps: [
@@ -121,7 +121,7 @@ export const systemsEliminationExamples: WorkedExample[] = [
   },
   {
     id: 'systems-elimination-ex-3',
-    source: 'diff eq 26 27 13sol .pdf, s. 7 (IVP)',
+    source: 'Ders 13, s. 7 (IVP)',
     problem: 'Sistem için başlangıç değer problemini çözün:',
     problemMath: "\\begin{cases} x' = 4x + 6y \\\\ y' = -3x - 5y \\end{cases}, \\qquad x(0) = 1, \\quad y(0) = 0",
     steps: [
@@ -145,7 +145,7 @@ export const systemsEliminationExamples: WorkedExample[] = [
   },
   {
     id: 'systems-elimination-ex-4',
-    source: 'diff eq 26 27 13sol .pdf, s. 8 (IVP)',
+    source: 'Ders 13, s. 8 (IVP)',
     problem: 'Sistem için başlangıç değer problemini çözün:',
     problemMath: "\\begin{cases} x' = 4x - 3y \\\\ y' = 6x - 7y \\end{cases}, \\qquad x(0) = 2, \\quad y(0) = -1",
     steps: [
@@ -169,7 +169,7 @@ export const systemsEliminationExamples: WorkedExample[] = [
   },
   {
     id: 'systems-elimination-ex-5',
-    source: 'diff eq 26 27 13sol .pdf, s. 9 (2. mertebe sistem)',
+    source: 'Ders 13, s. 9 (2. mertebe sistem)',
     problem: '2. mertebeden diferansiyel denklemler sistemini çözün:',
     problemMath: '\\begin{cases} (D^2 + 3)x - y = 0 \\\\ -2x + (D^2 + 2)y = 0 \\end{cases}',
     steps: [
@@ -194,7 +194,7 @@ export const systemsEliminationExamples: WorkedExample[] = [
   },
   {
     id: 'systems-elimination-ex-6',
-    source: 'diff eq 26 27 13sol .pdf, s. 10 (homojen olmayan sistem)',
+    source: 'Ders 13, s. 10 (homojen olmayan sistem)',
     problem: 'Homojen olmayan sistemi operatörle yok etme yöntemiyle çözün:',
     problemMath: "\\begin{cases} 2x' - 2y' - 3x = t \\\\ 2x' + 2y' + 3x + 8y = 2 \\end{cases}",
     steps: [

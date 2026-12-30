@@ -3,7 +3,7 @@ import type { WorkedExample } from '../../../../types/course';
 export const undeterminedCoeffExamples: WorkedExample[] = [
   {
     id: 'undetermined-coeff-ex-1',
-    source: 'diff eq 26 27 10sol .pdf, s. 6 (Example 2)',
+    source: 'Ders 10, s. 6 (Example 2)',
     problem: 'Denklemin genel çözümünü bulun ($r = 1$ rezonans durumu):',
     problemMath: "y'' - y' - 2y = 2e^{-x}",
     steps: [
@@ -33,7 +33,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-2',
-    source: 'diff eq 26 27 10sol .pdf, s. 2–3 (Case i)',
+    source: 'Ders 10, s. 2–3 (Case i)',
     problem: 'Genel çözümü bulun (sağ taraf polinomdur):',
     problemMath: "y'' + 2y' - 3y = 3x^2 - x + 5",
     steps: [
@@ -57,7 +57,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-3',
-    source: 'diff eq 26 27 10sol .pdf, s. 4 (Example 1 — Case i rezonanslı)',
+    source: 'Ders 10, s. 4 (Example 1 — Case i rezonanslı)',
     problem: 'Genel çözümü bulun:',
     problemMath: "y''' + 2y'' = 4x + 6",
     steps: [
@@ -81,7 +81,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-4',
-    source: 'diff eq 26 27 10sol .pdf, s. 4 (Example 2 — Case i)',
+    source: 'Ders 10, s. 4 (Example 2 — Case i)',
     problem: 'Genel çözümü bulun:',
     problemMath: "y'' + 3y' + 4y = (3x + 2)e^{0\\cdot x}",
     steps: [
@@ -101,7 +101,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-5',
-    source: 'diff eq 26 27 10sol .pdf, s. 6 (Example 1 — Case ii)',
+    source: 'Ders 10, s. 6 (Example 1 — Case ii)',
     problem: 'Genel çözümü bulun:',
     problemMath: "y'' - 4y = 2e^{3x}",
     steps: [
@@ -120,7 +120,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-6',
-    source: 'diff eq 26 27 10sol .pdf, s. 7 (Example 1 — Case ii)',
+    source: 'Ders 10, s. 7 (Example 1 — Case ii)',
     problem: 'Genel çözümü bulun:',
     problemMath: "y'' - y' - 2y = e^{3x}",
     steps: [
@@ -139,7 +139,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-7',
-    source: 'diff eq 26 27 10sol .pdf, s. 7 (Example 2 — Case ii)',
+    source: 'Ders 10, s. 7 (Example 2 — Case ii)',
     problem: 'Diferansiyel denklemi çözün (bağımsız değişken $t$):',
     problemMath: "y'' - 6y' + 25y = 64e^{-t}",
     steps: [
@@ -158,7 +158,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-8',
-    source: 'diff eq 26 27 10sol .pdf, s. 8–9 (Case iii)',
+    source: 'Ders 10, s. 8–9 (Case iii)',
     problem: '3. mertebeden denklemi çözün:',
     problemMath: "y''' - 6y'' + 11y' - 6y = 2xe^{-x}",
     steps: [
@@ -182,7 +182,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-9',
-    source: 'diff eq 26 27 10sol .pdf, s. 10 (Case iv)',
+    source: 'Ders 10, s. 10 (Case iv)',
     problem: 'Genel çözümü bulun:',
     problemMath: "y'' + y' - 2y = 2\\cos x",
     steps: [
@@ -201,7 +201,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-10',
-    source: 'diff eq 26 27 10sol .pdf, s. 11 (Case iv rezonanslı)',
+    source: 'Ders 10, s. 11 (Case iv rezonanslı)',
     problem: 'Genel çözümü bulun:',
     problemMath: "y'' + 4y = 3\\sin 2x",
     steps: [
@@ -225,7 +225,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-11',
-    source: 'diff eq 26 27 10sol .pdf, s. 12 (Example 1 — Case iv rezonanslı)',
+    source: 'Ders 10, s. 12 (Example 1 — Case iv rezonanslı)',
     problem: 'Genel çözümü bulun:',
     problemMath: "y'' + 6y' + 13y = e^{-3x}\\cos 2x",
     steps: [
@@ -244,7 +244,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-12',
-    source: 'diff eq 26 27 10sol .pdf, s. 12 (yₚ deneme formu için 3 örnek)',
+    source: 'Ders 10, s. 12 (yₚ deneme formu için 3 örnek)',
     problem: "Aynı $y'' + 6y' + 13y = f(x)$ denkleminin üç farklı sağ tarafı için $y_p$ özel çözümünün doğru deneme formunu (katsayıları hesaplamadan) yazın:",
     problemMath:
       '\\text{(a) } x^2 e^{-3x}\\cos 2x; \\qquad \\text{(b) } (-x^2 + 5x)e^{-3x}\\cos 2x; \\qquad \\text{(c) } x^2 e^{-2x}\\sin x',
@@ -270,7 +270,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-13',
-    source: 'diff eq 26 27 10sol .pdf, s. 13 (süperpozisyon)',
+    source: 'Ders 10, s. 13 (süperpozisyon)',
     problem: 'Genel çözümü bulun (süperpozisyon ilkesi):',
     problemMath: "y'' - 3y' + 2y = 3e^{-x} - 10\\cos 3x",
     steps: [
@@ -294,7 +294,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-14',
-    source: 'diff eq 26 27 10sol .pdf, s. 14 (süperpozisyon)',
+    source: 'Ders 10, s. 14 (süperpozisyon)',
     problem: '3. mertebeden denklemin genel çözümünü bulun:',
     problemMath: "y''' + y'' = 3e^x + 4x^2",
     steps: [
@@ -319,7 +319,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-15',
-    source: 'diff eq 26 27 10sol .pdf, s. 15 (iki katlı rezonans r = 2)',
+    source: 'Ders 10, s. 15 (iki katlı rezonans r = 2)',
     problem: 'Denklemin genel çözümünü bulun:',
     problemMath: "y'' - 6y' + 9y = e^{3x}",
     steps: [
@@ -338,7 +338,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-16',
-    source: 'diff eq 26 27 10sol .pdf, s. 16 (deneme formunun yazılması)',
+    source: 'Ders 10, s. 16 (deneme formunun yazılması)',
     problem: 'Denklem için $y_p$ özel çözümünün deneme formunu yazın:',
     problemMath: '\\frac{d^2 y}{dx^2} - 3\\frac{dy}{dx} + 2y = 2x^2 + e^x + 2xe^x + 4e^{3x}',
     steps: [

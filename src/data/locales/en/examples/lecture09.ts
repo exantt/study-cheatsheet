@@ -3,7 +3,7 @@ import type { WorkedExample } from '../../../../types/course';
 export const homogeneousConstCoeffExamples: WorkedExample[] = [
   {
     id: 'hom-const-coeff-ex-1',
-    source: 'diff eq 26 27 9 .pdf, p. 5 (Example 11 — IVP)',
+    source: 'Lecture 9, p. 5 (Example 11 — IVP)',
     problem: 'Solve the initial value problem (IVP):',
     problemMath: "y'' - 6y' + 13y = 0, \\quad y(0) = 0, \\quad y'(0) = 10",
     steps: [
@@ -32,7 +32,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-2',
-    source: 'diff eq 26 27 9 .pdf, p. 1 (Example 1)',
+    source: 'Lecture 9, p. 1 (Example 1)',
     problem: 'Find the general solution of the equation:',
     problemMath: "y'' - 3y' - 4y = 0",
     steps: [
@@ -46,7 +46,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-3',
-    source: 'diff eq 26 27 9 .pdf, p. 2 (Example 2)',
+    source: 'Lecture 9, p. 2 (Example 2)',
     problem: 'Find the general solution of the equation:',
     problemMath: "y'' + 2y' = 0",
     steps: [
@@ -60,7 +60,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-4',
-    source: 'diff eq 26 27 9 .pdf, p. 2 (Example 3)',
+    source: 'Lecture 9, p. 2 (Example 3)',
     problem: 'Find the general solution of the 3rd-order equation:',
     problemMath: '\\frac{d^3 y}{dx^3} - \\frac{d^2 y}{dx^2} - 2\\frac{dy}{dx} = 0',
     steps: [
@@ -74,7 +74,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-5',
-    source: 'diff eq 26 27 9 .pdf, p. 2 (Example 4)',
+    source: 'Lecture 9, p. 2 (Example 4)',
     problem: 'Find the general solution of the equation:',
     problemMath: "2y'' - 7y' + 3y = 0",
     steps: [
@@ -88,7 +88,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-6',
-    source: 'diff eq 26 27 9 .pdf, p. 3 (Example 5)',
+    source: 'Lecture 9, p. 3 (Example 5)',
     problem: 'Find the general solution of the equation:',
     problemMath: "y'' - 8y' + 16y = 0",
     steps: [
@@ -102,7 +102,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-7',
-    source: 'diff eq 26 27 9 .pdf, p. 3 (Example 6)',
+    source: 'Lecture 9, p. 3 (Example 6)',
     problem: 'Find the general solution of the equation:',
     problemMath: "9y'' - 12y' + 4y = 0",
     steps: [
@@ -116,7 +116,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-8',
-    source: 'diff eq 26 27 9 .pdf, p. 3 (Example 7 — IVP)',
+    source: 'Lecture 9, p. 3 (Example 7 — IVP)',
     problem: 'Solve the initial value problem:',
     problemMath: "y'' + 2y' + y = 0, \\qquad y(0) = 5, \\quad y'(0) = -3",
     steps: [
@@ -135,7 +135,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-9',
-    source: 'diff eq 26 27 9 .pdf, p. 4 (Example 8)',
+    source: 'Lecture 9, p. 4 (Example 8)',
     problem: 'Find the general solution of the 4th-order equation:',
     problemMath: '\\frac{d^4 y}{dx^4} - 5\\frac{d^3 y}{dx^3} + 6\\frac{d^2 y}{dx^2} + 4\\frac{dy}{dx} - 8y = 0',
     steps: [
@@ -149,7 +149,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-10',
-    source: 'diff eq 26 27 9 .pdf, p. 4 (Example 9)',
+    source: 'Lecture 9, p. 4 (Example 9)',
     problem: 'Write the general solution of the DE with the given characteristic equation:',
     problemMath: '(r - 1)^2\\left(r + \\frac{1}{2}\\right)^2 = 0',
     steps: [
@@ -163,7 +163,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-11',
-    source: 'diff eq 26 27 9 .pdf, p. 5 (Example 10)',
+    source: 'Lecture 9, p. 5 (Example 10)',
     problem: 'Find the general solution of the equation:',
     problemMath: "y'' - 4y' + 5y = 0",
     steps: [
@@ -177,7 +177,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-12',
-    source: 'diff eq 26 27 9 .pdf, p. 6 (Example 12 — IVP)',
+    source: 'Lecture 9, p. 6 (Example 12 — IVP)',
     problem: 'Solve the initial value problem:',
     problemMath: '\\frac{d^2 y}{dx^2} - 6\\frac{dy}{dx} + 25y = 0, \\qquad y(0) = -3, \\quad y\'(0) = -1',
     steps: [
@@ -196,7 +196,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-13',
-    source: 'diff eq 26 27 9 .pdf, p. 6 (Example 13)',
+    source: 'Lecture 9, p. 6 (Example 13)',
     problem: 'Find the general solution of the equation:',
     problemMath: "y''' - y = 0",
     steps: [
@@ -210,7 +210,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-14',
-    source: 'diff eq 26 27 9 .pdf, p. 7 (Example 14)',
+    source: 'Lecture 9, p. 7 (Example 14)',
     problem: 'Write the general solution from the characteristic equation:',
     problemMath: '(r - 2)(r + 1)^2(r^2 + 4) = 0',
     steps: [
@@ -224,7 +224,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-15',
-    source: 'diff eq 26 27 9 .pdf, p. 7 (Example 15)',
+    source: 'Lecture 9, p. 7 (Example 15)',
     problem: 'Find the general solution of the 5th-order equation:',
     problemMath: '9y^{(5)} - 6y^{(4)} + y\'\'\' = 0',
     steps: [
@@ -238,7 +238,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-16',
-    source: 'diff eq 26 27 9 .pdf, p. 7 (Example 16)',
+    source: 'Lecture 9, p. 7 (Example 16)',
     problem: 'Find the general solution of the 4th-order equation:',
     problemMath: 'y^{(4)} + 3y\'\' - 4y = 0',
     steps: [
@@ -252,7 +252,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-17',
-    source: 'diff eq 26 27 9 .pdf, p. 8 (Example 1)',
+    source: 'Lecture 9, p. 8 (Example 1)',
     problem: 'Solve the homogeneous equation:',
     problemMath: "y''' - 3y'' + 3y' - y = 0",
     steps: [
@@ -266,7 +266,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-18',
-    source: 'diff eq 26 27 9 .pdf, p. 8 (Example 2)',
+    source: 'Lecture 9, p. 8 (Example 2)',
     problem: 'Solve the homogeneous equation:',
     problemMath: "y''' - y'' + y' - y = 0",
     steps: [
@@ -280,7 +280,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-19',
-    source: 'diff eq 26 27 9 .pdf, p. 9 (Example 1)',
+    source: 'Lecture 9, p. 9 (Example 1)',
     problem: 'Solve the 5th-order homogeneous equation:',
     problemMath: "y^{(5)} - y''' - 4y' = 0",
     steps: [
@@ -300,7 +300,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-20',
-    source: 'diff eq 26 27 9 .pdf, p. 9 (Example 2)',
+    source: 'Lecture 9, p. 9 (Example 2)',
     problem: 'Solve the 4th-order homogeneous equation:',
     problemMath: "y^{(4)} - 2y'' + y = 0",
     steps: [
@@ -314,7 +314,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-21',
-    source: 'diff eq 26 27 9 .pdf, p. 9 (Example 3)',
+    source: 'Lecture 9, p. 9 (Example 3)',
     problem: 'Solve the 4th-order homogeneous equation:',
     problemMath: 'y^{(4)} - y = 0',
     steps: [
@@ -328,7 +328,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-22',
-    source: 'diff eq 26 27 9 .pdf, p. 10 (Example 1)',
+    source: 'Lecture 9, p. 10 (Example 1)',
     problem: 'Solve the 6th-order homogeneous equation:',
     problemMath: "y^{(6)} + 8y^{(4)} + 16y'' = 0",
     steps: [
@@ -343,7 +343,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-23',
-    source: 'diff eq 26 27 9 .pdf, p. 10 (Example 2)',
+    source: 'Lecture 9, p. 10 (Example 2)',
     problem: 'Solve the 5th-order equation:',
     problemMath: 'y^{(5)} = 0',
     steps: [
@@ -357,7 +357,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-24',
-    source: 'diff eq 26 27 9 .pdf, p. 10 (Example 3)',
+    source: 'Lecture 9, p. 10 (Example 3)',
     problem: 'Solve the 5th-order homogeneous equation:',
     problemMath: "y^{(5)} + 5y^{(4)} - 2y''' - 10y'' + y' + 5y = 0",
     steps: [
@@ -371,7 +371,7 @@ export const homogeneousConstCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'hom-const-coeff-ex-25',
-    source: 'diff eq 26 27 9 .pdf, p. 11 (IVP)',
+    source: 'Lecture 9, p. 11 (IVP)',
     problem: 'Solve the 4th-order initial value problem:',
     problemMath:
       "y^{(4)} - 3y''' + 3y'' - y' = 0, \\quad y(0)=0,\\; y'(0)=0,\\; y''(0)=1,\\; y'''(0)=1",

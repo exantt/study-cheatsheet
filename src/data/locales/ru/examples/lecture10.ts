@@ -3,7 +3,7 @@
 export const undeterminedCoeffExamples: WorkedExample[] = [
   {
     id: 'undetermined-coeff-ex-1',
-    source: 'diff eq 26 27 10sol .pdf, стр. 6 (Example 2)',
+    source: 'Лекция 10, стр. 6 (Example 2)',
     problem: 'Найдите общее решение уравнения (случай резонанса $r = 1$):',
     problemMath: "y'' - y' - 2y = 2e^{-x}",
     steps: [
@@ -33,7 +33,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-2',
-    source: 'diff eq 26 27 10sol .pdf, стр. 2–3 (Case i)',
+    source: 'Лекция 10, стр. 2–3 (Case i)',
     problem: 'Найдите общее решение (правая часть — многочлен):',
     problemMath: "y'' + 2y' - 3y = 3x^2 - x + 5",
     steps: [
@@ -57,7 +57,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-3',
-    source: 'diff eq 26 27 10sol .pdf, стр. 4 (Example 1 — Case i с резонансом)',
+    source: 'Лекция 10, стр. 4 (Example 1 — Case i с резонансом)',
     problem: 'Найдите общее решение:',
     problemMath: "y''' + 2y'' = 4x + 6",
     steps: [
@@ -81,7 +81,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-4',
-    source: 'diff eq 26 27 10sol .pdf, стр. 4 (Example 2 — Case i)',
+    source: 'Лекция 10, стр. 4 (Example 2 — Case i)',
     problem: 'Найдите общее решение:',
     problemMath: "y'' + 3y' + 4y = (3x + 2)e^{0\\cdot x}",
     steps: [
@@ -101,7 +101,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-5',
-    source: 'diff eq 26 27 10sol .pdf, стр. 6 (Example 1 — Case ii)',
+    source: 'Лекция 10, стр. 6 (Example 1 — Case ii)',
     problem: 'Найдите общее решение:',
     problemMath: "y'' - 4y = 2e^{3x}",
     steps: [
@@ -120,7 +120,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-6',
-    source: 'diff eq 26 27 10sol .pdf, стр. 7 (Example 1 — Case ii)',
+    source: 'Лекция 10, стр. 7 (Example 1 — Case ii)',
     problem: 'Найдите общее решение:',
     problemMath: "y'' - y' - 2y = e^{3x}",
     steps: [
@@ -139,7 +139,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-7',
-    source: 'diff eq 26 27 10sol .pdf, стр. 7 (Example 2 — Case ii)',
+    source: 'Лекция 10, стр. 7 (Example 2 — Case ii)',
     problem: 'Решите дифференциальное уравнение (независимая переменная $t$):',
     problemMath: "y'' - 6y' + 25y = 64e^{-t}",
     steps: [
@@ -158,7 +158,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-8',
-    source: 'diff eq 26 27 10sol .pdf, стр. 8–9 (Case iii)',
+    source: 'Лекция 10, стр. 8–9 (Case iii)',
     problem: 'Решите уравнение 3-го порядка:',
     problemMath: "y''' - 6y'' + 11y' - 6y = 2xe^{-x}",
     steps: [
@@ -182,7 +182,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-9',
-    source: 'diff eq 26 27 10sol .pdf, стр. 10 (Case iv)',
+    source: 'Лекция 10, стр. 10 (Case iv)',
     problem: 'Найдите общее решение:',
     problemMath: "y'' + y' - 2y = 2\\cos x",
     steps: [
@@ -201,7 +201,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-10',
-    source: 'diff eq 26 27 10sol .pdf, стр. 11 (Case iv с резонансом)',
+    source: 'Лекция 10, стр. 11 (Case iv с резонансом)',
     problem: 'Найдите общее решение:',
     problemMath: "y'' + 4y = 3\\sin 2x",
     steps: [
@@ -225,7 +225,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-11',
-    source: 'diff eq 26 27 10sol .pdf, стр. 12 (Example 1 — Case iv с резонансом)',
+    source: 'Лекция 10, стр. 12 (Example 1 — Case iv с резонансом)',
     problem: 'Найдите общее решение:',
     problemMath: "y'' + 6y' + 13y = e^{-3x}\\cos 2x",
     steps: [
@@ -244,7 +244,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-12',
-    source: 'diff eq 26 27 10sol .pdf, стр. 12 (3 примера на составление анзаца yₚ)',
+    source: 'Лекция 10, стр. 12 (3 примера на составление анзаца yₚ)',
     problem: 'Запишите правильную форму пробного частного решения $y_p$ (без вычисления коэффициентов) для трёх правых частей того же уравнения $y\'\' + 6y\' + 13y = f(x)$:',
     problemMath:
       '\\text{(a) } x^2 e^{-3x}\\cos 2x; \\qquad \\text{(b) } (-x^2 + 5x)e^{-3x}\\cos 2x; \\qquad \\text{(c) } x^2 e^{-2x}\\sin x',
@@ -270,7 +270,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-13',
-    source: 'diff eq 26 27 10sol .pdf, стр. 13 (суперпозиция)',
+    source: 'Лекция 10, стр. 13 (суперпозиция)',
     problem: 'Найдите общее решение (принцип суперпозиции):',
     problemMath: "y'' - 3y' + 2y = 3e^{-x} - 10\\cos 3x",
     steps: [
@@ -294,7 +294,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-14',
-    source: 'diff eq 26 27 10sol .pdf, стр. 14 (суперпозиция)',
+    source: 'Лекция 10, стр. 14 (суперпозиция)',
     problem: 'Найдите общее решение уравнения 3-го порядка:',
     problemMath: "y''' + y'' = 3e^x + 4x^2",
     steps: [
@@ -319,7 +319,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-15',
-    source: 'diff eq 26 27 10sol .pdf, стр. 15 (двукратный резонанс r = 2)',
+    source: 'Лекция 10, стр. 15 (двукратный резонанс r = 2)',
     problem: 'Найдите общее решение уравнения:',
     problemMath: "y'' - 6y' + 9y = e^{3x}",
     steps: [
@@ -338,7 +338,7 @@ export const undeterminedCoeffExamples: WorkedExample[] = [
   },
   {
     id: 'undetermined-coeff-ex-16',
-    source: 'diff eq 26 27 10sol .pdf, стр. 16 (составление анзаца)',
+    source: 'Лекция 10, стр. 16 (составление анзаца)',
     problem: 'Запишите форму пробного частного решения $y_p$ для уравнения:',
     problemMath: '\\frac{d^2 y}{dx^2} - 3\\frac{dy}{dx} + 2y = 2x^2 + e^x + 2xe^x + 4e^{3x}',
     steps: [

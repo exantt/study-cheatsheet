@@ -3,7 +3,7 @@
 export const operatorFactorizationExamples: WorkedExample[] = [
   {
     id: 'operator-factorization-ex-1',
-    source: 'diff eq 26 27 11 .pdf, стр. 2',
+    source: 'Лекция 11, стр. 2',
     problem: 'Решите методом факторизации операторов:',
     problemMath: "y'' - y = 2e^x",
     steps: [
@@ -32,7 +32,7 @@ export const operatorFactorizationExamples: WorkedExample[] = [
   },
   {
     id: 'operator-factorization-ex-2',
-    source: 'diff eq 26 27 11 .pdf, стр. 3',
+    source: 'Лекция 11, стр. 3',
     problem: 'Найдите общее решение методом факторизации операторов:',
     problemMath: "y'' + y' - 6y = 1 - 6x",
     steps: [
@@ -57,7 +57,7 @@ export const operatorFactorizationExamples: WorkedExample[] = [
   },
   {
     id: 'operator-factorization-ex-3',
-    source: 'diff eq 26 27 11 .pdf, стр. 4',
+    source: 'Лекция 11, стр. 4',
     problem: 'Решите уравнение с переменными коэффициентами методом факторизации:',
     problemMath: "xy'' + (x - 1)y' - y = x^2",
     steps: [
@@ -81,7 +81,7 @@ export const operatorFactorizationExamples: WorkedExample[] = [
   },
   {
     id: 'operator-factorization-ex-4',
-    source: 'diff eq 26 27 11 .pdf, стр. 5',
+    source: 'Лекция 11, стр. 5',
     problem: 'Решите однородное уравнение с переменными коэффициентами:',
     problemMath: "(x + 1)y'' + (x - 1)y' - 2y = 0",
     steps: [
@@ -105,7 +105,7 @@ export const operatorFactorizationExamples: WorkedExample[] = [
   },
   {
     id: 'operator-factorization-ex-5',
-    source: 'diff eq 26 27 11 .pdf, стр. 6',
+    source: 'Лекция 11, стр. 6',
     problem: 'Решите однородное уравнение с переменными коэффициентами:',
     problemMath: "xy'' - (1 + 3x)y' + 3y = 0",
     steps: [
@@ -129,7 +129,7 @@ export const operatorFactorizationExamples: WorkedExample[] = [
   },
   {
     id: 'operator-factorization-ex-6',
-    source: 'diff eq 26 27 11 .pdf, стр. 7',
+    source: 'Лекция 11, стр. 7',
     problem: 'Решите методом факторизации операторов:',
     problemMath: "y'' - y = 2\\cos x",
     steps: [
@@ -156,7 +156,7 @@ export const operatorFactorizationExamples: WorkedExample[] = [
 export const reductionOfOrderExamples: WorkedExample[] = [
   {
     id: 'reduction-of-order-ex-1',
-    source: 'diff eq 26 27 11 .pdf, стр. 8',
+    source: 'Лекция 11, стр. 8',
     problem:
       'Зная, что $y_1 = x$ — решение уравнения ниже, найдите общее решение методом понижения порядка:',
     problemMath: "x^2 y'' - 4xy' + 4y = 0, \\qquad y_1 = x",
@@ -187,7 +187,7 @@ export const reductionOfOrderExamples: WorkedExample[] = [
   },
   {
     id: 'reduction-of-order-ex-2',
-    source: 'diff eq 26 27 11 .pdf, стр. 9',
+    source: 'Лекция 11, стр. 9',
     problem:
       'Зная, что $y_1 = e^x$ — решение однородной части уравнения, найдите общее решение:',
     problemMath: "xy'' + 2(1 - x)y' + (x - 2)y = 2e^x, \\qquad y_1 = e^x",
@@ -212,7 +212,7 @@ export const reductionOfOrderExamples: WorkedExample[] = [
   },
   {
     id: 'reduction-of-order-ex-3',
-    source: 'diff eq 26 27 11 .pdf, стр. 10',
+    source: 'Лекция 11, стр. 10',
     problem: 'Зная, что $y_1 = e^x$ — решение уравнения, найдите общее решение:',
     problemMath: "xy'' - (x + 2)y' + 2y = 0, \\qquad y_1 = e^x",
     steps: [
@@ -236,7 +236,7 @@ export const reductionOfOrderExamples: WorkedExample[] = [
   },
   {
     id: 'reduction-of-order-ex-4',
-    source: 'diff eq 26 27 11 .pdf, стр. 11',
+    source: 'Лекция 11, стр. 11',
     problem: 'Зная, что $y_1 = x$ — решение однородной части, найдите общее решение ($x > 0$):',
     problemMath: "x^2 y'' - xy' + y = x, \\qquad y_1 = x",
     steps: [
@@ -260,7 +260,7 @@ export const reductionOfOrderExamples: WorkedExample[] = [
   },
   {
     id: 'reduction-of-order-ex-5',
-    source: 'diff eq 26 27 11 .pdf, стр. 12',
+    source: 'Лекция 11, стр. 12',
     problem: 'Зная, что $y_1 = x^2$ — решение однородной части, найдите общее решение:',
     problemMath: "x^2 y'' + xy' - 4y = -6x - 4, \\qquad y_1 = x^2",
     steps: [

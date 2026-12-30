@@ -7,7 +7,7 @@ import React, {
   useState,
 } from 'react';
 import { Maximize2, Minus, Plus } from 'lucide-react';
-import type { Branch, BranchId, Locale, Topic, UIStrings } from '../types/course';
+import type { Branch, BranchId, FlowchartLayout, Locale, Topic, UIStrings } from '../types/course';
 import { TopicCard } from './TopicCard';
 
 export interface FlowchartCanvasHandle {
@@ -17,6 +17,10 @@ export interface FlowchartCanvasHandle {
 
 interface FlowchartCanvasProps {
   locale: Locale;
+  layout?: FlowchartLayout;
+  hasContinuation?: boolean;
+  subjectAccent?: string;
+  subjectTitle?: string;
   branches: Branch[];
   topicsByBranch: Record<BranchId, Topic[]>;
   strings: UIStrings;
@@ -47,7 +51,22 @@ function clamp(value: number, min: number, max: number): number {
 }
 
 export const FlowchartCanvas = forwardRef<FlowchartCanvasHandle, FlowchartCanvasProps>(
-  ({ locale, branches, topicsByBranch, strings, activeTopicId, modalOpen, onSelectTopic }, ref) => {
+  (
+    {
+      locale,
+      layout = 'tree',
+      hasContinuation = false,
+      subjectAccent,
+      subjectTitle,
+      branches,
+      topicsByBranch,
+      strings,
+      activeTopicId,
+      modalOpen,
+      onSelectTopic,
+    },
+    ref,
+  ) => {
     const stageRef = useRef<HTMLDivElement>(null);
     const viewportRef = useRef<HTMLDivElement>(null);
     const treeRef = useRef<HTMLDivElement>(null);
@@ -252,6 +271,12 @@ export const FlowchartCanvas = forwardRef<FlowchartCanvasHandle, FlowchartCanvas
         const sidePadding = vw < 768 ? 20 : 48;
 
         if (vw < 768) {
+          if (layout === 'sequence') {
+            // Frame Chapter 1 and the arrow leading into Chapter 2 on narrow screens
+            const scale = 0.68;
+            applyTransform({ x: 16, y: topPadding, scale }, animate);
+            return;
+          }
           // On narrow mobile screens, start at a legible scale centered near the root node
           const scale = 0.62;
           const x = vw / 2 - (tw * scale) / 2;
@@ -259,16 +284,16 @@ export const FlowchartCanvas = forwardRef<FlowchartCanvasHandle, FlowchartCanvas
           return;
         }
 
-        // Fit desktop width across all 5 columns anchored near the top for legible browsing
+        // Fit desktop width across all columns anchored near the top for legible browsing
         const scaleX = (vw - sidePadding * 2) / tw;
-        const scale = clamp(scaleX, 0.45, 0.85);
+        const scale = clamp(scaleX, layout === 'sequence' ? 0.36 : 0.45, 0.85);
 
         const x = (vw - tw * scale) / 2;
         const y = topPadding;
 
         applyTransform({ x, y, scale }, animate);
       },
-      [applyTransform, getUnscaledTreeSize],
+      [applyTransform, getUnscaledTreeSize, layout],
     );
 
     const fitAllExact = useCallback(() => {
@@ -604,71 +629,199 @@ export const FlowchartCanvas = forwardRef<FlowchartCanvasHandle, FlowchartCanvas
       <div
         ref={stageRef}
         className="canvas-stage"
+        style={
+          subjectAccent
+            ? ({ '--subject-accent': subjectAccent } as React.CSSProperties)
+            : undefined
+        }
         onPointerDown={handlePointerDown}
         onPointerMove={handlePointerMove}
         onPointerUp={handlePointerUpOrCancel}
         onPointerCancel={handlePointerUpOrCancel}
         role="region"
-        aria-label={strings.rootNodeTitle}
+        aria-label={subjectTitle ?? strings.rootNodeTitle}
       >
         <div ref={viewportRef} className="canvas-viewport">
-          <div ref={treeRef} className="flowchart-tree">
-            {/* Root node matching the user's sketch */}
-            <div className="flowchart-root">
-              <div className="root-node">
-                <h1 className="root-node__title">{strings.rootNodeTitle}</h1>
-                <p className="root-node__subtitle">{strings.rootNodeSubtitle}</p>
-              </div>
-              <div className="root-stem" aria-hidden="true" />
-            </div>
-
-            {/* Orthogonal branch columns */}
-            <div className="flowchart-branches">
-              {branches.map((branch) => {
-                const branchTopics = topicsByBranch[branch.id] ?? [];
-                return (
-                  <section
-                    key={branch.id}
-                    className="branch-col"
-                    style={{ '--branch-accent': branch.accentColor } as React.CSSProperties}
-                    aria-label={branch.title}
-                  >
-                    <div className="branch-connector-top" aria-hidden="true" />
-                    <div className="branch-header">
-                      <span className="branch-header__bar" aria-hidden="true" />
-                      <div className="branch-header__body">
-                        <div className="branch-header__meta">
-                          <span>{branch.lectureRange}</span>
-                          <span>·</span>
-                          <span>{strings.branchTopicsCount(branchTopics.length)}</span>
+          {layout === 'sequence' ? (
+            <div ref={treeRef} className="flowchart-tree flowchart-tree--sequence">
+              <div className="flowchart-sequence">
+                {branches.map((branch, idx) => {
+                  const branchTopics = topicsByBranch[branch.id] ?? [];
+                  const stepNum = branch.stepNumber ?? idx + 1;
+                  return (
+                    <section
+                      key={branch.id}
+                      className="branch-col branch-col--sequence"
+                      style={{ '--branch-accent': branch.accentColor } as React.CSSProperties}
+                      aria-label={branch.title}
+                    >
+                      <div className="sequence-header-row">
+                        <div className="branch-header branch-header--sequence">
+                          <span className="branch-header__bar" aria-hidden="true" />
+                          <span className="branch-header__step" aria-hidden="true">
+                            {stepNum}
+                          </span>
+                          <div className="branch-header__body">
+                            <div className="branch-header__meta">
+                              <span>{branch.lectureRange}</span>
+                              <span>·</span>
+                              <span>{strings.branchTopicsCount(branchTopics.length)}</span>
+                            </div>
+                            <h2 className="branch-header__title">{branch.title}</h2>
+                            {locale !== 'en' &&
+                              branch.subtitleEn.toLowerCase() !== branch.title.toLowerCase() && (
+                                <span className="branch-header__subtitle">{branch.subtitleEn}</span>
+                              )}
+                          </div>
                         </div>
-                        <h2 className="branch-header__title">{branch.title}</h2>
-                        {locale !== 'en' &&
-                          branch.subtitleEn.toLowerCase() !== branch.title.toLowerCase() && (
-                            <span className="branch-header__subtitle">{branch.subtitleEn}</span>
-                          )}
+
+                        {idx < branches.length - 1 && (
+                          <div className="sequence-arrow" aria-hidden="true">
+                            <svg
+                              width="56"
+                              height="20"
+                              viewBox="0 0 56 20"
+                              fill="none"
+                              aria-hidden="true"
+                            >
+                              <line
+                                x1="0"
+                                y1="10"
+                                x2="50"
+                                y2="10"
+                                stroke="currentColor"
+                                strokeWidth="2"
+                              />
+                              <polyline
+                                points="43,4 52,10 43,16"
+                                stroke="currentColor"
+                                strokeWidth="2"
+                                strokeLinecap="round"
+                                strokeLinejoin="round"
+                                fill="none"
+                              />
+                            </svg>
+                          </div>
+                        )}
                       </div>
-                    </div>
 
-                    <div className="branch-spine">
-                      {branchTopics.map((topic) => (
-                        <div key={topic.id} className="branch-item">
-                          <TopicCard
-                            topic={topic}
-                            accentColor={branch.accentColor}
-                            strings={strings}
-                            showSubtitle={locale !== 'en'}
-                            highlighted={activeTopicId === topic.id || highlightedId === topic.id}
-                            onSelect={handleCardSelect}
-                          />
-                        </div>
-                      ))}
-                    </div>
-                  </section>
-                );
-              })}
+                      <div className="branch-spine">
+                        {branchTopics.map((topic) => (
+                          <div key={topic.id} className="branch-item">
+                            <TopicCard
+                              topic={topic}
+                              accentColor={branch.accentColor}
+                              strings={strings}
+                              showSubtitle={locale !== 'en'}
+                              highlighted={activeTopicId === topic.id || highlightedId === topic.id}
+                              onSelect={handleCardSelect}
+                            />
+                          </div>
+                        ))}
+                      </div>
+                    </section>
+                  );
+                })}
+
+                {hasContinuation && (
+                  <div className="sequence-continuation" aria-hidden="true">
+                    <svg
+                      width="136"
+                      height="20"
+                      viewBox="0 0 136 20"
+                      fill="none"
+                      aria-hidden="true"
+                    >
+                      <line
+                        x1="0"
+                        y1="10"
+                        x2="48"
+                        y2="10"
+                        stroke="currentColor"
+                        strokeWidth="2"
+                      />
+                      <polyline
+                        points="41,4 50,10 41,16"
+                        stroke="currentColor"
+                        strokeWidth="2"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        fill="none"
+                      />
+                      <line
+                        x1="62"
+                        y1="10"
+                        x2="132"
+                        y2="10"
+                        stroke="currentColor"
+                        strokeWidth="2"
+                        strokeDasharray="8 8"
+                        strokeLinecap="round"
+                      />
+                    </svg>
+                  </div>
+                )}
+              </div>
             </div>
-          </div>
+          ) : (
+            <div ref={treeRef} className="flowchart-tree">
+              {/* Root node matching the user's sketch */}
+              <div className="flowchart-root">
+                <div className="root-node">
+                  <h1 className="root-node__title">{strings.rootNodeTitle}</h1>
+                  <p className="root-node__subtitle">{strings.rootNodeSubtitle}</p>
+                </div>
+                <div className="root-stem" aria-hidden="true" />
+              </div>
+
+              {/* Orthogonal branch columns */}
+              <div className="flowchart-branches">
+                {branches.map((branch) => {
+                  const branchTopics = topicsByBranch[branch.id] ?? [];
+                  return (
+                    <section
+                      key={branch.id}
+                      className="branch-col"
+                      style={{ '--branch-accent': branch.accentColor } as React.CSSProperties}
+                      aria-label={branch.title}
+                    >
+                      <div className="branch-connector-top" aria-hidden="true" />
+                      <div className="branch-header">
+                        <span className="branch-header__bar" aria-hidden="true" />
+                        <div className="branch-header__body">
+                          <div className="branch-header__meta">
+                            <span>{branch.lectureRange}</span>
+                            <span>·</span>
+                            <span>{strings.branchTopicsCount(branchTopics.length)}</span>
+                          </div>
+                          <h2 className="branch-header__title">{branch.title}</h2>
+                          {locale !== 'en' &&
+                            branch.subtitleEn.toLowerCase() !== branch.title.toLowerCase() && (
+                              <span className="branch-header__subtitle">{branch.subtitleEn}</span>
+                            )}
+                        </div>
+                      </div>
+
+                      <div className="branch-spine">
+                        {branchTopics.map((topic) => (
+                          <div key={topic.id} className="branch-item">
+                            <TopicCard
+                              topic={topic}
+                              accentColor={branch.accentColor}
+                              strings={strings}
+                              showSubtitle={locale !== 'en'}
+                              highlighted={activeTopicId === topic.id || highlightedId === topic.id}
+                              onSelect={handleCardSelect}
+                            />
+                          </div>
+                        ))}
+                      </div>
+                    </section>
+                  );
+                })}
+              </div>
+            </div>
+          )}
         </div>
 
         {/* Floating zoom controls */}

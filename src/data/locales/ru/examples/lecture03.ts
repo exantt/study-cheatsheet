@@ -3,7 +3,7 @@
 export const linearFirstOrderExamples: WorkedExample[] = [
   {
     id: 'linear-first-order-ex-1',
-    source: 'diff eq 26 27 3.pdf, стр. 2 (Example 2)',
+    source: 'Лекция 3, стр. 2 (Example 2)',
     problem: 'Найдите общее решение уравнения ($x \\neq 0$):',
     problemMath: "x\\frac{dy}{dx} + 2y = x^2",
     steps: [
@@ -32,7 +32,7 @@ export const linearFirstOrderExamples: WorkedExample[] = [
   },
   {
     id: 'linear-first-order-ex-2',
-    source: 'diff eq 26 27 3.pdf, стр. 2 (Example 1)',
+    source: 'Лекция 3, стр. 2 (Example 1)',
     problem: 'Решите линейное дифференциальное уравнение:',
     problemMath: "y' + xy = x",
     steps: [
@@ -56,7 +56,7 @@ export const linearFirstOrderExamples: WorkedExample[] = [
   },
   {
     id: 'linear-first-order-ex-3',
-    source: 'diff eq 26 27 3.pdf, стр. 3 (Example 1 — IVP)',
+    source: 'Лекция 3, стр. 3 (Example 1 — IVP)',
     problem: 'Решите задачу Коши:',
     problemMath: "xy' + 3y = 2x^5, \\qquad y(2) = 1",
     steps: [
@@ -81,7 +81,7 @@ export const linearFirstOrderExamples: WorkedExample[] = [
   },
   {
     id: 'linear-first-order-ex-4',
-    source: 'diff eq 26 27 3.pdf, стр. 3 (Example 2)',
+    source: 'Лекция 3, стр. 3 (Example 2)',
     problem: 'Решите дифференциальное уравнение ($x \\neq 0$):',
     problemMath: "\\frac{dy}{dx} + \\left(\\frac{2x + 1}{x}\\right)y = e^{-2x}",
     steps: [
@@ -105,7 +105,7 @@ export const linearFirstOrderExamples: WorkedExample[] = [
   },
   {
     id: 'linear-first-order-ex-5',
-    source: 'diff eq 26 27 3.pdf, стр. 4',
+    source: 'Лекция 3, стр. 4',
     problem: 'Решите уравнение как линейное ДУ первого порядка:',
     problemMath: '(1 + x^2)\\,dy + (2xy - \\tan x)\\,dx = 0',
     steps: [
@@ -125,7 +125,7 @@ export const linearFirstOrderExamples: WorkedExample[] = [
   },
   {
     id: 'linear-first-order-ex-6',
-    source: 'diff eq 26 27 3.pdf, стр. 5 (Example — IVP)',
+    source: 'Лекция 3, стр. 5 (Example — IVP)',
     problem: 'Решите задачу Коши:',
     problemMath: "(1 + x^2)y' + 4xy = (1 + x^2)^{-2}, \\qquad y(0) = 1",
     steps: [
@@ -149,7 +149,7 @@ export const linearFirstOrderExamples: WorkedExample[] = [
   },
   {
     id: 'linear-first-order-ex-7',
-    source: 'diff eq 26 27 3.pdf, стр. 5 (Exercise 1)',
+    source: 'Лекция 3, стр. 5 (Exercise 1)',
     problem: 'Решите упражнение:',
     problemMath: "y' = \\csc x - y\\cot x",
     steps: [
@@ -168,7 +168,7 @@ export const linearFirstOrderExamples: WorkedExample[] = [
   },
   {
     id: 'linear-first-order-ex-8',
-    source: 'diff eq 26 27 3.pdf, стр. 5 (Exercise 2 — IVP)',
+    source: 'Лекция 3, стр. 5 (Exercise 2 — IVP)',
     problem: 'Решите задачу Коши:',
     problemMath: "y' - 3y = -9x, \\qquad y(2) = 13",
     steps: [
@@ -192,7 +192,7 @@ export const linearFirstOrderExamples: WorkedExample[] = [
   },
   {
     id: 'linear-first-order-ex-9',
-    source: 'diff eq 26 27 3.pdf, стр. 5 (Exercise 3)',
+    source: 'Лекция 3, стр. 5 (Exercise 3)',
     problem: 'Решите упражнение:',
     problemMath: "y' + \\frac{1}{x}y = \\sin x",
     steps: [
@@ -214,7 +214,7 @@ export const linearFirstOrderExamples: WorkedExample[] = [
 export const homogeneousExamples: WorkedExample[] = [
   {
     id: 'homogeneous-ex-1',
-    source: 'diff eq 26 27 3.pdf, стр. 9',
+    source: 'Лекция 3, стр. 9',
     problem: 'Решите дифференциальное уравнение:',
     problemMath: "y' = e^{y/x} + \\frac{y}{x}",
     steps: [
@@ -244,7 +244,7 @@ export const homogeneousExamples: WorkedExample[] = [
   },
   {
     id: 'homogeneous-ex-2',
-    source: 'diff eq 26 27 3.pdf, стр. 6',
+    source: 'Лекция 3, стр. 6',
     problem: 'Проверьте однородность функций и определите их степень:',
     problemMath: "f_1(x,y) = x^2 - 2xy, \\qquad f_2(x,y) = \\frac{2x + y}{x - 2y}",
     steps: [
@@ -263,7 +263,7 @@ export const homogeneousExamples: WorkedExample[] = [
   },
   {
     id: 'homogeneous-ex-3',
-    source: 'diff eq 26 27 3.pdf, стр. 7',
+    source: 'Лекция 3, стр. 7',
     problem: 'Решите однородное уравнение:',
     problemMath: 'x\\,dy = \\left(y + x e^{-y/x}\\right)dx',
     steps: [
@@ -282,7 +282,7 @@ export const homogeneousExamples: WorkedExample[] = [
   },
   {
     id: 'homogeneous-ex-4',
-    source: 'diff eq 26 27 3.pdf, стр. 8',
+    source: 'Лекция 3, стр. 8',
     problem: 'Покажите, что уравнение однородное, и решите его:',
     problemMath: 'x\\cos\\!\\left(\\frac{y}{x}\\right)\\frac{dy}{dx} = y\\cos\\!\\left(\\frac{y}{x}\\right) + x',
     steps: [
@@ -306,7 +306,7 @@ export const homogeneousExamples: WorkedExample[] = [
   },
   {
     id: 'homogeneous-ex-5',
-    source: 'diff eq 26 27 3.pdf, стр. 10',
+    source: 'Лекция 3, стр. 10',
     problem: 'Решите однородное уравнение:',
     problemMath: '\\left(-x\\cot\\!\\left(\\frac{y}{x}\\right) + 2y\\right)dx - 2x\\,dy = 0',
     steps: [
@@ -330,7 +330,7 @@ export const homogeneousExamples: WorkedExample[] = [
   },
   {
     id: 'homogeneous-ex-6',
-    source: 'diff eq 26 27 3.pdf, стр. 11',
+    source: 'Лекция 3, стр. 11',
     problem: 'Решите однородное уравнение:',
     problemMath: "x^2 y' = y^2 + xy - x^2",
     steps: [
@@ -354,7 +354,7 @@ export const homogeneousExamples: WorkedExample[] = [
   },
   {
     id: 'homogeneous-ex-7',
-    source: 'diff eq 26 27 3.pdf, стр. 12',
+    source: 'Лекция 3, стр. 12',
     problem: 'Решите однородное уравнение:',
     problemMath: '2x^3 y\\,dx + (x^4 + y^4)\\,dy = 0',
     steps: [
@@ -382,7 +382,7 @@ export const homogeneousExamples: WorkedExample[] = [
 export const reducibleHomogeneousExamples: WorkedExample[] = [
   {
     id: 'reducible-homogeneous-ex-1',
-    source: 'diff eq 26 27 3.pdf, стр. 14',
+    source: 'Лекция 3, стр. 14',
     problem: 'Решите дифференциальное уравнение:',
     problemMath: '\\frac{dy}{dx} = \\frac{2x + y}{4x + 2y - 1}',
     steps: [
@@ -417,7 +417,7 @@ export const reducibleHomogeneousExamples: WorkedExample[] = [
   },
   {
     id: 'reducible-homogeneous-ex-2',
-    source: 'diff eq 26 27 3.pdf, стр. 13',
+    source: 'Лекция 3, стр. 13',
     problem: 'Решите уравнение (случай параллельных прямых):',
     problemMath: '(2x + 3y + 1)\\,dx + (4x + 6y + 1)\\,dy = 0',
     steps: [
@@ -447,7 +447,7 @@ export const reducibleHomogeneousExamples: WorkedExample[] = [
   },
   {
     id: 'reducible-homogeneous-ex-3',
-    source: 'diff eq 26 27 3.pdf, стр. 15',
+    source: 'Лекция 3, стр. 15',
     problem: 'Решите уравнение (случай пересекающихся прямых):',
     problemMath: '(x - 2y + 1)\\,dx + (4x - 3y - 6)\\,dy = 0',
     steps: [
@@ -477,7 +477,7 @@ export const reducibleHomogeneousExamples: WorkedExample[] = [
   },
   {
     id: 'reducible-homogeneous-ex-4',
-    source: 'diff eq 26 27 3.pdf, стр. 16',
+    source: 'Лекция 3, стр. 16',
     problem: 'Решите уравнение (случай пересекающихся прямых):',
     problemMath: "y' = \\frac{2x - y + 9}{x - 3y + 2}",
     steps: [
@@ -506,7 +506,7 @@ export const reducibleHomogeneousExamples: WorkedExample[] = [
   },
   {
     id: 'reducible-homogeneous-ex-5',
-    source: 'diff eq 26 27 3.pdf, стр. 17 (Exercise 1)',
+    source: 'Лекция 3, стр. 17 (Exercise 1)',
     problem: 'Решите упражнение:',
     problemMath: '(x - y + 3)\\,dx + (2x + 4y - 1)\\,dy = 0',
     steps: [
@@ -531,7 +531,7 @@ export const reducibleHomogeneousExamples: WorkedExample[] = [
   },
   {
     id: 'reducible-homogeneous-ex-6',
-    source: 'diff eq 26 27 3.pdf, стр. 17 (Exercise 2)',
+    source: 'Лекция 3, стр. 17 (Exercise 2)',
     problem: 'Решите упражнение:',
     problemMath: "y' = \\frac{x - y + 1}{x + y + 3}",
     steps: [

@@ -3,7 +3,7 @@ import type { WorkedExample } from '../../../../types/course';
 export const variationOfParametersExamples: WorkedExample[] = [
   {
     id: 'variation-of-parameters-ex-1',
-    source: 'diff eq 26 27 12 .pdf, p. 2',
+    source: 'Lecture 12, p. 2',
     problem: 'Find the general solution of the equation:',
     problemMath: "y'' + y = \\frac{1}{\\cos x}",
     steps: [
@@ -37,7 +37,7 @@ export const variationOfParametersExamples: WorkedExample[] = [
   },
   {
     id: 'variation-of-parameters-ex-2',
-    source: 'diff eq 26 27 12 .pdf, p. 3',
+    source: 'Lecture 12, p. 3',
     problem: 'Find the general solution by variation of parameters:',
     problemMath: "y'' - 2y' + y = \\frac{e^x}{x}",
     steps: [
@@ -61,7 +61,7 @@ export const variationOfParametersExamples: WorkedExample[] = [
   },
   {
     id: 'variation-of-parameters-ex-3',
-    source: 'diff eq 26 27 12 .pdf, p. 4',
+    source: 'Lecture 12, p. 4',
     problem:
       'Find the general solution ($x > 0$), given the fundamental set of the homogeneous equation $y_1 = x,\\; y_2 = x^2$:',
     problemMath: "x^2 y'' - 2xy' + 2y = x^{9/2}, \\qquad y_1 = x, \\quad y_2 = x^2",
@@ -86,7 +86,7 @@ export const variationOfParametersExamples: WorkedExample[] = [
   },
   {
     id: 'variation-of-parameters-ex-4',
-    source: 'diff eq 26 27 12 .pdf, p. 5',
+    source: 'Lecture 12, p. 5',
     problem: 'Find the general solution by variation of parameters:',
     problemMath: "y'' + 4y' + 4y = e^{-2x} x^{-2}",
     steps: [
@@ -110,7 +110,7 @@ export const variationOfParametersExamples: WorkedExample[] = [
   },
   {
     id: 'variation-of-parameters-ex-5',
-    source: 'diff eq 26 27 12 .pdf, p. 6',
+    source: 'Lecture 12, p. 6',
     problem: 'Find the general solution by variation of parameters:',
     problemMath: "y'' - 5y' + 6y = x^2 e^{3x}",
     steps: [
@@ -137,7 +137,7 @@ export const variationOfParametersExamples: WorkedExample[] = [
 export const cauchyEulerExamples: WorkedExample[] = [
   {
     id: 'cauchy-euler-ex-1',
-    source: 'diff eq 26 27 12 .pdf, p. 10',
+    source: 'Lecture 12, p. 10',
     problem: 'Solve the Cauchy–Euler equation for $x > 0$:',
     problemMath: "x^2 y'' + xy' - y = x^3",
     steps: [
@@ -166,7 +166,7 @@ export const cauchyEulerExamples: WorkedExample[] = [
   },
   {
     id: 'cauchy-euler-ex-2',
-    source: 'diff eq 26 27 12 .pdf, p. 8 (Example 1)',
+    source: 'Lecture 12, p. 8 (Example 1)',
     problem: 'Solve the homogeneous Cauchy–Euler equation ($x > 0$):',
     problemMath: "x^2 y'' + xy' - 4y = 0",
     steps: [
@@ -185,7 +185,7 @@ export const cauchyEulerExamples: WorkedExample[] = [
   },
   {
     id: 'cauchy-euler-ex-3',
-    source: 'diff eq 26 27 12 .pdf, p. 8 (Example 2)',
+    source: 'Lecture 12, p. 8 (Example 2)',
     problem: 'Solve the homogeneous Cauchy–Euler equation ($x > 0$):',
     problemMath: "x^2 y'' + xy' + y = 0",
     steps: [
@@ -204,7 +204,7 @@ export const cauchyEulerExamples: WorkedExample[] = [
   },
   {
     id: 'cauchy-euler-ex-4',
-    source: 'diff eq 26 27 12 .pdf, p. 9',
+    source: 'Lecture 12, p. 9',
     problem: 'Solve the nonhomogeneous Cauchy–Euler equation ($x > 0$):',
     problemMath: "x^2 y'' + xy' = x + x^2",
     steps: [

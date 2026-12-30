@@ -3,7 +3,7 @@
 export const systemsNormalMatrixExamples: WorkedExample[] = [
   {
     id: 'systems-normal-ex-1',
-    source: 'diff eq 26 27 13sol .pdf, стр. 2 (Example 2)',
+    source: 'Лекция 13, стр. 2 (Example 2)',
     problem:
       'Запишите линейное ДУ 4-го порядка в виде системы линейных ДУ первого порядка (вместе с начальными условиями):',
     problemMath: "y^{(4)} + 3y'' - \\sin(t)y' + 8y = t^2, \\quad y(0)=1,\\; y'(0)=2,\\; y''(0)=3,\\; y'''(0)=4",
@@ -29,7 +29,7 @@ export const systemsNormalMatrixExamples: WorkedExample[] = [
   },
   {
     id: 'systems-normal-ex-2',
-    source: 'diff eq 26 27 13sol .pdf, стр. 2 (Example 1)',
+    source: 'Лекция 13, стр. 2 (Example 1)',
     problem: 'Запишите линейное ДУ 2-го порядка как систему первого порядка (вместе с начальными условиями):',
     problemMath: "2y'' - 5y' + y = 0, \\qquad y(3) = 6, \\quad y'(3) = -1",
     steps: [
@@ -49,7 +49,7 @@ export const systemsNormalMatrixExamples: WorkedExample[] = [
   },
   {
     id: 'systems-normal-ex-3',
-    source: 'diff eq 26 27 13sol .pdf, стр. 3 (Example 3)',
+    source: 'Лекция 13, стр. 3 (Example 3)',
     problem: 'Переведите систему линейных ДУ в матричную форму:',
     problemMath: "x_1' = 4x_1 + 7x_2, \\qquad x_2' = -2x_1 - 5x_2",
     steps: [
@@ -67,7 +67,7 @@ export const systemsNormalMatrixExamples: WorkedExample[] = [
 export const systemsEliminationExamples: WorkedExample[] = [
   {
     id: 'systems-elimination-ex-1',
-    source: 'diff eq 26 27 13sol .pdf, стр. 5',
+    source: 'Лекция 13, стр. 5',
     problem: 'Решите систему методом исключения:',
     problemMath: '\\begin{cases} \\dfrac{dx}{dt} = y \\\\[6pt] \\dfrac{dy}{dt} = x \\end{cases}',
     steps: [
@@ -96,7 +96,7 @@ export const systemsEliminationExamples: WorkedExample[] = [
   },
   {
     id: 'systems-elimination-ex-2',
-    source: 'diff eq 26 27 13sol .pdf, стр. 6',
+    source: 'Лекция 13, стр. 6',
     problem: 'Решите систему методом исключения:',
     problemMath: "\\begin{cases} x' = 5x + 2y \\\\ y' = -x + 3y \\end{cases}",
     steps: [
@@ -121,7 +121,7 @@ export const systemsEliminationExamples: WorkedExample[] = [
   },
   {
     id: 'systems-elimination-ex-3',
-    source: 'diff eq 26 27 13sol .pdf, стр. 7 (IVP)',
+    source: 'Лекция 13, стр. 7 (IVP)',
     problem: 'Решите задачу Коши для системы:',
     problemMath: "\\begin{cases} x' = 4x + 6y \\\\ y' = -3x - 5y \\end{cases}, \\qquad x(0) = 1, \\quad y(0) = 0",
     steps: [
@@ -145,7 +145,7 @@ export const systemsEliminationExamples: WorkedExample[] = [
   },
   {
     id: 'systems-elimination-ex-4',
-    source: 'diff eq 26 27 13sol .pdf, стр. 8 (IVP)',
+    source: 'Лекция 13, стр. 8 (IVP)',
     problem: 'Решите задачу Коши для системы:',
     problemMath: "\\begin{cases} x' = 4x - 3y \\\\ y' = 6x - 7y \\end{cases}, \\qquad x(0) = 2, \\quad y(0) = -1",
     steps: [
@@ -169,7 +169,7 @@ export const systemsEliminationExamples: WorkedExample[] = [
   },
   {
     id: 'systems-elimination-ex-5',
-    source: 'diff eq 26 27 13sol .pdf, стр. 9 (система 2-го порядка)',
+    source: 'Лекция 13, стр. 9 (система 2-го порядка)',
     problem: 'Решите систему дифференциальных уравнений 2-го порядка:',
     problemMath: '\\begin{cases} (D^2 + 3)x - y = 0 \\\\ -2x + (D^2 + 2)y = 0 \\end{cases}',
     steps: [
@@ -194,7 +194,7 @@ export const systemsEliminationExamples: WorkedExample[] = [
   },
   {
     id: 'systems-elimination-ex-6',
-    source: 'diff eq 26 27 13sol .pdf, стр. 10 (неоднородная система)',
+    source: 'Лекция 13, стр. 10 (неоднородная система)',
     problem: 'Решите неоднородную систему методом исключения:',
     problemMath: "\\begin{cases} 2x' - 2y' - 3x = t \\\\ 2x' + 2y' + 3x + 8y = 2 \\end{cases}",
     steps: [

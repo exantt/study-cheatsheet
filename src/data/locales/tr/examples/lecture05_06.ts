@@ -3,7 +3,7 @@ import type { WorkedExample } from '../../../../types/course';
 export const solvableForPExamples: WorkedExample[] = [
   {
     id: 'solvable-for-p-ex-1',
-    source: 'diff eq 26 27 5-6.pdf, s. 3',
+    source: 'Ders 5–6, s. 3',
     problem: "Denklemi çözün ($p = y'$ için çözülebilir):",
     problemMath: "(y')^2 - xy' - 6x^2 = 0",
     steps: [
@@ -32,7 +32,7 @@ export const solvableForPExamples: WorkedExample[] = [
   },
   {
     id: 'solvable-for-p-ex-2',
-    source: 'diff eq 26 27 5-6.pdf, s. 1',
+    source: 'Ders 5–6, s. 1',
     problem: "Denklemi çözün ($p = y'$):",
     problemMath: 'p^2 - 5p + 6 = 0',
     steps: [
@@ -51,7 +51,7 @@ export const solvableForPExamples: WorkedExample[] = [
   },
   {
     id: 'solvable-for-p-ex-3',
-    source: 'diff eq 26 27 5-6.pdf, s. 2',
+    source: 'Ders 5–6, s. 2',
     problem: "Denklemi çözün ($p = y'$):",
     problemMath: 'p^2 - p - 6 = 0',
     steps: [
@@ -70,7 +70,7 @@ export const solvableForPExamples: WorkedExample[] = [
   },
   {
     id: 'solvable-for-p-ex-4',
-    source: 'diff eq 26 27 5-6.pdf, s. 4 (Example)',
+    source: 'Ders 5–6, s. 4 (Example)',
     problem: 'Türeve göre 3. dereceden diferansiyel denklemi çözün:',
     problemMath: "(y')^3 + y(y')^2 - x^2 y^2 y' - x^2 y^3 = 0",
     steps: [
@@ -89,7 +89,7 @@ export const solvableForPExamples: WorkedExample[] = [
   },
   {
     id: 'solvable-for-p-ex-5',
-    source: 'diff eq 26 27 5-6.pdf, s. 4 (Exercise 1)',
+    source: 'Ders 5–6, s. 4 (Exercise 1)',
     problem: "Alıştırmayı çözün ($p = y'$):",
     problemMath: 'p^3 - 2p^2 - p + 2 = 0',
     steps: [
@@ -108,7 +108,7 @@ export const solvableForPExamples: WorkedExample[] = [
   },
   {
     id: 'solvable-for-p-ex-6',
-    source: 'diff eq 26 27 5-6.pdf, s. 4 (Exercise 2)',
+    source: 'Ders 5–6, s. 4 (Exercise 2)',
     problem: "Alıştırmayı çözün ($p = y'$, $|x| < |a|$):",
     problemMath: '(a^2 - x^2)p^3 + bx(a^2 - x^2)p^2 - p - bx = 0',
     steps: [
@@ -128,7 +128,7 @@ export const solvableForPExamples: WorkedExample[] = [
   },
   {
     id: 'solvable-for-p-ex-7',
-    source: 'diff eq 26 27 5-6.pdf, s. 8',
+    source: 'Ders 5–6, s. 8',
     problem: "Denklemi çözün ($p = y'$ göre çarpanlara ayrılmış biçimde):",
     problemMath: "(y' - 1)\\bigl((y')^2 - 4y\\bigr) = 0",
     steps: [
@@ -150,7 +150,7 @@ export const solvableForPExamples: WorkedExample[] = [
 export const solvableForYExamples: WorkedExample[] = [
   {
     id: 'solvable-for-y-ex-1',
-    source: 'diff eq 26 27 5-6.pdf, s. 6',
+    source: 'Ders 5–6, s. 6',
     problem: 'Diferansiyel denklemi çözün:',
     problemMath: "y = y' + \\ln y' \\quad (y' > 0)",
     steps: [
@@ -179,7 +179,7 @@ export const solvableForYExamples: WorkedExample[] = [
   },
   {
     id: 'solvable-for-y-ex-2',
-    source: 'diff eq 26 27 5-6.pdf, s. 5',
+    source: 'Ders 5–6, s. 5',
     problem: 'Denklemi çözün ($y$ için çözülebilir):',
     problemMath: "(y')^3 + y' - y = 0",
     steps: [
@@ -199,7 +199,7 @@ export const solvableForYExamples: WorkedExample[] = [
   },
   {
     id: 'solvable-for-y-ex-3',
-    source: 'diff eq 26 27 5-6.pdf, s. 7',
+    source: 'Ders 5–6, s. 7',
     problem: 'Diferansiyel denklemi çözün:',
     problemMath: "y = x^2 y' + 1",
     steps: [
@@ -222,7 +222,7 @@ export const solvableForYExamples: WorkedExample[] = [
 export const solvableForXExamples: WorkedExample[] = [
   {
     id: 'solvable-for-x-ex-1',
-    source: 'diff eq 26 27 5-6.pdf, s. 11',
+    source: 'Ders 5–6, s. 11',
     problem: 'Diferansiyel denklemi çözün:',
     problemMath: 'x = 1 + p^2, \\qquad p = \\frac{dy}{dx}',
     steps: [
@@ -247,7 +247,7 @@ export const solvableForXExamples: WorkedExample[] = [
   },
   {
     id: 'solvable-for-x-ex-2',
-    source: 'diff eq 26 27 5-6.pdf, s. 9',
+    source: 'Ders 5–6, s. 9',
     problem: 'Denklemi çözün ($x$ için çözülebilir):',
     problemMath: 'y = 2px + y^2 p^3',
     steps: [
@@ -276,7 +276,7 @@ export const solvableForXExamples: WorkedExample[] = [
   },
   {
     id: 'solvable-for-x-ex-3',
-    source: 'diff eq 26 27 5-6.pdf, s. 10',
+    source: 'Ders 5–6, s. 10',
     problem: 'Diferansiyel denklemi çözün ($|p| > 1$):',
     problemMath: 'e^{p - x} = p^2 - 1',
     steps: [
@@ -304,7 +304,7 @@ export const solvableForXExamples: WorkedExample[] = [
 export const clairautExamples: WorkedExample[] = [
   {
     id: 'clairaut-ex-1',
-    source: 'diff eq 26 27 5-6.pdf, s. 12 (Problem 1)',
+    source: 'Ders 5–6, s. 12 (Problem 1)',
     problem: 'Clairaut denkleminin genel ve tekil çözümlerini bulun:',
     problemMath: 'y = (x - a)p - p^2',
     steps: [
@@ -328,7 +328,7 @@ export const clairautExamples: WorkedExample[] = [
   },
   {
     id: 'clairaut-ex-2',
-    source: 'diff eq 26 27 5-6.pdf, s. 12 (Problem 2)',
+    source: 'Ders 5–6, s. 12 (Problem 2)',
     problem: 'Clairaut denkleminin genel ve tekil çözümlerini bulun:',
     problemMath: 'y = px + \\frac{ap}{(1 + p^2)^{1/2}}',
     steps: [
@@ -356,7 +356,7 @@ export const clairautExamples: WorkedExample[] = [
 export const lagrangeExamples: WorkedExample[] = [
   {
     id: 'lagrange-ex-1',
-    source: 'diff eq 26 27 5-6.pdf, s. 12 formülü için açıklayıcı örnek',
+    source: 'Ders 5–6, s. 12 formülü için açıklayıcı örnek',
     problem: 'Lagrange denklemini çözün:',
     problemMath: 'y = 2xp + p^2',
     steps: [

@@ -3,7 +3,7 @@
 export const solvableForPExamples: WorkedExample[] = [
   {
     id: 'solvable-for-p-ex-1',
-    source: 'diff eq 26 27 5-6.pdf, стр. 3',
+    source: 'Лекции 5–6, стр. 3',
     problem: "Решите уравнение (разрешимое относительно $p = y'$):",
     problemMath: "(y')^2 - xy' - 6x^2 = 0",
     steps: [
@@ -32,7 +32,7 @@ export const solvableForPExamples: WorkedExample[] = [
   },
   {
     id: 'solvable-for-p-ex-2',
-    source: 'diff eq 26 27 5-6.pdf, стр. 1',
+    source: 'Лекции 5–6, стр. 1',
     problem: "Решите уравнение ($p = y'$):",
     problemMath: 'p^2 - 5p + 6 = 0',
     steps: [
@@ -51,7 +51,7 @@ export const solvableForPExamples: WorkedExample[] = [
   },
   {
     id: 'solvable-for-p-ex-3',
-    source: 'diff eq 26 27 5-6.pdf, стр. 2',
+    source: 'Лекции 5–6, стр. 2',
     problem: "Решите уравнение ($p = y'$):",
     problemMath: 'p^2 - p - 6 = 0',
     steps: [
@@ -70,7 +70,7 @@ export const solvableForPExamples: WorkedExample[] = [
   },
   {
     id: 'solvable-for-p-ex-4',
-    source: 'diff eq 26 27 5-6.pdf, стр. 4 (Example)',
+    source: 'Лекции 5–6, стр. 4 (Example)',
     problem: 'Решите дифференциальное уравнение 3-й степени по производной:',
     problemMath: "(y')^3 + y(y')^2 - x^2 y^2 y' - x^2 y^3 = 0",
     steps: [
@@ -89,7 +89,7 @@ export const solvableForPExamples: WorkedExample[] = [
   },
   {
     id: 'solvable-for-p-ex-5',
-    source: 'diff eq 26 27 5-6.pdf, стр. 4 (Exercise 1)',
+    source: 'Лекции 5–6, стр. 4 (Exercise 1)',
     problem: "Решите упражнение ($p = y'$):",
     problemMath: 'p^3 - 2p^2 - p + 2 = 0',
     steps: [
@@ -108,7 +108,7 @@ export const solvableForPExamples: WorkedExample[] = [
   },
   {
     id: 'solvable-for-p-ex-6',
-    source: 'diff eq 26 27 5-6.pdf, стр. 4 (Exercise 2)',
+    source: 'Лекции 5–6, стр. 4 (Exercise 2)',
     problem: "Решите упражнение ($p = y'$, $|x| < |a|$):",
     problemMath: '(a^2 - x^2)p^3 + bx(a^2 - x^2)p^2 - p - bx = 0',
     steps: [
@@ -128,7 +128,7 @@ export const solvableForPExamples: WorkedExample[] = [
   },
   {
     id: 'solvable-for-p-ex-7',
-    source: 'diff eq 26 27 5-6.pdf, стр. 8',
+    source: 'Лекции 5–6, стр. 8',
     problem: "Решите уравнение (уже разложено на множители относительно $p = y'$):",
     problemMath: "(y' - 1)\\bigl((y')^2 - 4y\\bigr) = 0",
     steps: [
@@ -150,7 +150,7 @@ export const solvableForPExamples: WorkedExample[] = [
 export const solvableForYExamples: WorkedExample[] = [
   {
     id: 'solvable-for-y-ex-1',
-    source: 'diff eq 26 27 5-6.pdf, стр. 6',
+    source: 'Лекции 5–6, стр. 6',
     problem: 'Решите дифференциальное уравнение:',
     problemMath: "y = y' + \\ln y' \\quad (y' > 0)",
     steps: [
@@ -179,7 +179,7 @@ export const solvableForYExamples: WorkedExample[] = [
   },
   {
     id: 'solvable-for-y-ex-2',
-    source: 'diff eq 26 27 5-6.pdf, стр. 5',
+    source: 'Лекции 5–6, стр. 5',
     problem: 'Решите уравнение (разрешимое относительно $y$):',
     problemMath: "(y')^3 + y' - y = 0",
     steps: [
@@ -199,7 +199,7 @@ export const solvableForYExamples: WorkedExample[] = [
   },
   {
     id: 'solvable-for-y-ex-3',
-    source: 'diff eq 26 27 5-6.pdf, стр. 7',
+    source: 'Лекции 5–6, стр. 7',
     problem: 'Решите дифференциальное уравнение:',
     problemMath: "y = x^2 y' + 1",
     steps: [
@@ -222,7 +222,7 @@ export const solvableForYExamples: WorkedExample[] = [
 export const solvableForXExamples: WorkedExample[] = [
   {
     id: 'solvable-for-x-ex-1',
-    source: 'diff eq 26 27 5-6.pdf, стр. 11',
+    source: 'Лекции 5–6, стр. 11',
     problem: 'Решите дифференциальное уравнение:',
     problemMath: 'x = 1 + p^2, \\qquad p = \\frac{dy}{dx}',
     steps: [
@@ -247,7 +247,7 @@ export const solvableForXExamples: WorkedExample[] = [
   },
   {
     id: 'solvable-for-x-ex-2',
-    source: 'diff eq 26 27 5-6.pdf, стр. 9',
+    source: 'Лекции 5–6, стр. 9',
     problem: 'Решите уравнение (разрешимое относительно $x$):',
     problemMath: 'y = 2px + y^2 p^3',
     steps: [
@@ -276,7 +276,7 @@ export const solvableForXExamples: WorkedExample[] = [
   },
   {
     id: 'solvable-for-x-ex-3',
-    source: 'diff eq 26 27 5-6.pdf, стр. 10',
+    source: 'Лекции 5–6, стр. 10',
     problem: 'Решите дифференциальное уравнение ($|p| > 1$):',
     problemMath: 'e^{p - x} = p^2 - 1',
     steps: [
@@ -304,7 +304,7 @@ export const solvableForXExamples: WorkedExample[] = [
 export const clairautExamples: WorkedExample[] = [
   {
     id: 'clairaut-ex-1',
-    source: 'diff eq 26 27 5-6.pdf, стр. 12 (Problem 1)',
+    source: 'Лекции 5–6, стр. 12 (Problem 1)',
     problem: 'Найдите общее и особое решения уравнения Клеро:',
     problemMath: 'y = (x - a)p - p^2',
     steps: [
@@ -328,7 +328,7 @@ export const clairautExamples: WorkedExample[] = [
   },
   {
     id: 'clairaut-ex-2',
-    source: 'diff eq 26 27 5-6.pdf, стр. 12 (Problem 2)',
+    source: 'Лекции 5–6, стр. 12 (Problem 2)',
     problem: 'Найдите общее и особое решения уравнения Клеро:',
     problemMath: 'y = px + \\frac{ap}{(1 + p^2)^{1/2}}',
     steps: [
@@ -356,7 +356,7 @@ export const clairautExamples: WorkedExample[] = [
 export const lagrangeExamples: WorkedExample[] = [
   {
     id: 'lagrange-ex-1',
-    source: 'Иллюстративный пример к формуле из diff eq 26 27 5-6.pdf, стр. 12',
+    source: 'Иллюстративный пример к формуле из Лекций 5–6, стр. 12',
     problem: 'Решите уравнение Лагранжа:',
     problemMath: 'y = 2xp + p^2',
     steps: [

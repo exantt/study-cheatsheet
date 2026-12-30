@@ -7,6 +7,7 @@ import {
   laplaceBasicsExamples,
   laplaceOdeSystemsExamples,
 } from '../examples/lecture14';
+import { powerSeriesExamples } from '../examples/lecture15';
 
 export const systemsLaplaceTopics: Topic[] = [
   {
@@ -14,7 +15,6 @@ export const systemsLaplaceTopics: Topic[] = [
     branchId: 'systems-laplace',
     title: 'Normal ve Matris Biçimi',
     titleEn: 'Normal & Matrix Form',
-    sourcePdf: 'diff eq 26 27 13sol .pdf',
     totalLectureExamples: systemsNormalMatrixExamples.length,
     generalFormLatex: "\\mathbf{x}' = A(t)\\mathbf{x} + \\mathbf{F}(t)",
     previewExampleLatex: "y^{(4)}+3y''-\\sin(t)y'+8y=t^2",
@@ -57,7 +57,6 @@ export const systemsLaplaceTopics: Topic[] = [
     branchId: 'systems-laplace',
     title: 'Sistemler İçin Operatörle Yok Etme Yöntemi',
     titleEn: 'Operator Elimination',
-    sourcePdf: 'diff eq 26 27 13sol .pdf',
     totalLectureExamples: systemsEliminationExamples.length,
     generalFormLatex: '(L_1 L_4 - L_2 L_3)x = L_4 f_1 - L_2 f_2',
     previewExampleLatex: "x' = y,\\; y' = x",
@@ -101,7 +100,6 @@ export const systemsLaplaceTopics: Topic[] = [
     branchId: 'systems-laplace',
     title: 'Laplace: Tablo, L⁻¹ ve Konvolüsyon',
     titleEn: 'Laplace Basics & Convolution',
-    sourcePdf: 'diff eq 26 27 14 (1).pdf',
     totalLectureExamples: laplaceBasicsExamples.length,
     generalFormLatex: 'F(s) = \\int_0^\\infty e^{-st} f(t)\\,dt',
     previewExampleLatex: '\\mathcal{L}^{-1}\\!\\left\\{\\frac{s+4}{s^2+4s+8}\\right\\}',
@@ -171,7 +169,6 @@ export const systemsLaplaceTopics: Topic[] = [
     branchId: 'systems-laplace',
     title: 'Laplace ile BDP ve Sistemlerin Çözümü',
     titleEn: 'Solving IVPs & Systems via Laplace',
-    sourcePdf: 'diff eq 26 27 14 (1).pdf',
     totalLectureExamples: laplaceOdeSystemsExamples.length,
     generalFormLatex: "\\mathcal{L}\\{y''\\} = s^2 Y - sy(0) - y'(0)",
     previewExampleLatex: "y'' - 6y' + 5y = 3e^{2t}",
@@ -206,5 +203,77 @@ export const systemsLaplaceTopics: Topic[] = [
       },
     ],
     examples: laplaceOdeSystemsExamples,
+  },
+  {
+    id: 'power-series-solutions',
+    branchId: 'systems-laplace',
+    title: 'Kuvvet Serileriyle Çözüm',
+    titleEn: 'Power Series Solutions',
+    totalLectureExamples: powerSeriesExamples.length,
+    generalFormLatex: 'y(x) = \\sum_{n=0}^{\\infty} c_n(x - a)^n',
+    previewExampleLatex: "(x - 3)y' + 2y = 0",
+    shortHint: 'Kuvvet serisi yaz, indeksleri kaydır ve cₙ için yineleme bağıntısını çöz',
+    algorithm: [
+      '$a = 0$ merkezli bir kuvvet serisi çözümü varsayın: $y = \\sum_{n=0}^{\\infty} c_n x^n$.',
+      "Gerektiği kadar terim terim türev alın: $y' = \\sum_{n=1}^{\\infty} n c_n x^{n-1}$ ve $y'' = \\sum_{n=2}^{\\infty} n(n - 1)c_n x^{n-2}$.",
+      'Serileri DD içinde yerine yazın ve polinom çarpanlarını ($x$, $x^2$, $x - 3$ gibi) doğrudan toplamların içine dağıtın.',
+      'Her seride $x^n$ kuvveti kalacak şekilde indeks kaydırması yapın ve kalan toplamların aynı alt indeksten başlaması için baştaki ($n = 0$, $n = 1$, ...) terimleri dışarı çıkarın.',
+      'Tüm serileri tek toplam altında birleştirip özdeşlik ilkesini uygulayın ($x^n$ katsayılarını $0$\'a eşitleyin) ve yineleme bağıntısını bulun.',
+      'Katsayıları $c_0$ (ve 2. mertebe için $c_1$) cinsinden hesaplayın, keyfi sabitlere göre gruplayın ve mümkünse bilinen Maclaurin serilerini tanıyın.',
+    ],
+    theory: [
+      {
+        heading: 'Kuvvet Serisi Nedir?',
+        body: 'Değişken katsayılı birçok diferansiyel denklem, $e^x$, $\\sin x$ veya polinomların basit birleşimleriyle çözülemez. Bunun yerine çözümü **sonsuz dereceli bir polinom** — yani $x = a$ (çoğunlukla $a = 0$) merkezli bir **kuvvet serisi** olarak ararız:\n\nKısmi toplamların $\\sum_{n=0}^{N} c_n x^n$, $N \\to \\infty$ iken sonlu bir limite yaklaştığı her $I$ aralığında seri yakınsar ve düzgün bir $f(x)$ fonksiyonu tanımlar. Sonlu bir kısmi toplam bile oldukça iyi bir yaklaşım sunar — örneğin $e^x$ için $N = 10$ kısmi toplamı gerçek eğriyi $N = 5$\'e göre çok daha yakından izler.',
+        formula:
+          '\\sum_{n=0}^{\\infty} c_n(x - a)^n = c_0 + c_1(x - a) + c_2(x - a)^2 + \\cdots \\xrightarrow{\\;a = 0\\;} \\sum_{n=0}^{\\infty} c_n x^n',
+      },
+      {
+        heading: 'Temel Kuvvet Serisi Açılımları',
+        body: 'Yineleme bağıntısını çözdükten sonra aşağıdaki standart serilerden birini tanıyıp sonucu kapalı biçimde yazabilirsiniz:',
+        table: {
+          headers: ['Fonksiyon', 'Kuvvet serisi açılımı', 'Yakınsaklık'],
+          rows: [
+            ['$e^x$', '$\\sum_{n=0}^{\\infty} \\dfrac{x^n}{n!} = 1 + x + \\dfrac{x^2}{2!} + \\dfrac{x^3}{3!} + \\cdots$', 'Tüm $x \\in \\mathbb{R}$'],
+            ['$\\cos x$', '$\\sum_{n=0}^{\\infty} \\dfrac{(-1)^n x^{2n}}{(2n)!} = 1 - \\dfrac{x^2}{2!} + \\dfrac{x^4}{4!} - \\cdots$', 'Tüm $x \\in \\mathbb{R}$'],
+            ['$\\sin x$', '$\\sum_{n=0}^{\\infty} \\dfrac{(-1)^n x^{2n+1}}{(2n + 1)!} = x - \\dfrac{x^3}{3!} + \\dfrac{x^5}{5!} - \\cdots$', 'Tüm $x \\in \\mathbb{R}$'],
+            ['$\\ln(1 + x)$', '$\\sum_{n=1}^{\\infty} \\dfrac{(-1)^{n+1} x^n}{n} = x - \\dfrac{x^2}{2} + \\dfrac{x^3}{3} - \\cdots$', '$-1 < x \\le 1$'],
+            ['$\\dfrac{1}{1 - x}$', '$\\sum_{n=0}^{\\infty} x^n = 1 + x + x^2 + x^3 + \\cdots$', '$|x| < 1$'],
+          ],
+        },
+      },
+      {
+        heading: 'Türev, Toplama ve İndeks Kaydırma',
+        body: 'Yakınsaklık aralığı içinde bir kuvvet serisi tıpkı bir polinom gibi davranır — terim terim türev alabilirsiniz (örneğin $\\frac{1}{1 - x} = \\sum_{n=0}^{\\infty} x^n$ serisinin türevi doğrudan $\\frac{1}{(1 - x)^2} = \\sum_{n=1}^{\\infty} n x^{n-1}$ verir). İki seriyi toplamak veya çıkarmak için **aynı alt indekse** ve **aynı $x^n$ kuvvetine** sahip olmaları **zorunludur**.',
+        formula:
+          '\\sum_{n=T}^{\\infty} a_n x^n = \\sum_{n=T+k}^{\\infty} a_{n-k} x^{n-k} = \\sum_{n=T-k}^{\\infty} a_{n+k} x^{n+k}',
+        bullets: [
+          '**Baştaki terimleri ayırma:** bir toplam diğerinden daha büyük bir indeksten başlıyorsa baştaki terimleri ayrıca yazın: $\\sum_{n=0}^{\\infty} c_n x^n = c_0 + c_1 x + \\sum_{n=2}^{\\infty} c_n x^n$.',
+          '**Sıfır olan ilk terim:** $\\sum_{n=1}^{\\infty} n c_n x^n$ gibi bir toplam, $n = 0$ terimi $0 \\cdot c_0 = 0$ olduğundan güvenle $n = 0$\'dan başlatılabilir.',
+        ],
+      },
+      {
+        heading: 'Özdeşlik İlkesi ve Yineleme Bağıntıları',
+        body: 'İki kuvvet serisi açık bir $I$ aralığında eşitse **karşılık gelen tüm katsayılar eşittir**: $\\sum_{n=0}^{\\infty} a_n x^n = \\sum_{n=0}^{\\infty} b_n x^n \\implies$ her $n \\ge 0$ için $a_n = b_n$. Özellikle $\\sum_{n=0}^{\\infty} a_n x^n = 0$ ise her $n \\ge 0$ için $a_n = 0$ olur ve yüksek katsayıları öncekilere bağlayan **yineleme bağıntısı** elde edilir.',
+        callout: {
+          kind: 'warning',
+          text: 'Katsayıları sıfıra eşitlemeden önce tüm toplamlarda **hem** $x^n$ üssünün **hem de** alt toplam indeksinin eşleştiğinden emin olun. Artan düşük dereceli terimleri ayrıca çözün (örneğin $(x^2 + 1)y\'\' + xy\' + 2xy = 0$ denkleminde $2c_2 = 0$).',
+        },
+      },
+      {
+        heading: 'Yakınsaklık Yarıçapı',
+        body: '$\\sum c_n(x - a)^n$ kuvvet serisi için $\\rho = \\lim_{n \\to \\infty} \\left|\\dfrac{c_n}{c_{n+1}}\\right|$ limiti varsa (sonlu veya sonsuz), $\\rho$ sayısına **yakınsaklık yarıçapı** denir:',
+        bullets: [
+          '**$\\rho = 0$:** seri her $x \\neq a$ için ıraksar.',
+          '**$0 < \\rho < \\infty$:** $|x - a| < \\rho$ için yakınsar, $|x - a| > \\rho$ için ıraksar.',
+          '**$\\rho = \\infty$:** tüm reel $x$ değerleri için yakınsar.',
+        ],
+        callout: {
+          kind: 'tip',
+          text: 'Serbest sabit sayısını hızlı kontrol olarak kullanın: **1. mertebe** DD **bir** keyfi sabit ($c_0$), **2. mertebe** DD ise iki lineer bağımsız seri çözüme karşılık gelen **iki** keyfi sabit ($c_0$ ve $c_1$) bırakır.',
+        },
+      },
+    ],
+    examples: powerSeriesExamples,
   },
 ];

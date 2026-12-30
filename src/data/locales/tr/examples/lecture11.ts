@@ -3,7 +3,7 @@ import type { WorkedExample } from '../../../../types/course';
 export const operatorFactorizationExamples: WorkedExample[] = [
   {
     id: 'operator-factorization-ex-1',
-    source: 'diff eq 26 27 11 .pdf, s. 2',
+    source: 'Ders 11, s. 2',
     problem: 'Operatörlerin çarpanlara ayırma yöntemiyle çözün:',
     problemMath: "y'' - y = 2e^x",
     steps: [
@@ -32,7 +32,7 @@ export const operatorFactorizationExamples: WorkedExample[] = [
   },
   {
     id: 'operator-factorization-ex-2',
-    source: 'diff eq 26 27 11 .pdf, s. 3',
+    source: 'Ders 11, s. 3',
     problem: 'Operatörlerin çarpanlara ayırma yöntemiyle genel çözümü bulun:',
     problemMath: "y'' + y' - 6y = 1 - 6x",
     steps: [
@@ -57,7 +57,7 @@ export const operatorFactorizationExamples: WorkedExample[] = [
   },
   {
     id: 'operator-factorization-ex-3',
-    source: 'diff eq 26 27 11 .pdf, s. 4',
+    source: 'Ders 11, s. 4',
     problem: 'Değişken katsayılı denklemi çarpanlara ayırma yöntemiyle çözün:',
     problemMath: "xy'' + (x - 1)y' - y = x^2",
     steps: [
@@ -81,7 +81,7 @@ export const operatorFactorizationExamples: WorkedExample[] = [
   },
   {
     id: 'operator-factorization-ex-4',
-    source: 'diff eq 26 27 11 .pdf, s. 5',
+    source: 'Ders 11, s. 5',
     problem: 'Değişken katsayılı homojen denklemi çözün:',
     problemMath: "(x + 1)y'' + (x - 1)y' - 2y = 0",
     steps: [
@@ -105,7 +105,7 @@ export const operatorFactorizationExamples: WorkedExample[] = [
   },
   {
     id: 'operator-factorization-ex-5',
-    source: 'diff eq 26 27 11 .pdf, s. 6',
+    source: 'Ders 11, s. 6',
     problem: 'Değişken katsayılı homojen denklemi çözün:',
     problemMath: "xy'' - (1 + 3x)y' + 3y = 0",
     steps: [
@@ -129,7 +129,7 @@ export const operatorFactorizationExamples: WorkedExample[] = [
   },
   {
     id: 'operator-factorization-ex-6',
-    source: 'diff eq 26 27 11 .pdf, s. 7',
+    source: 'Ders 11, s. 7',
     problem: 'Operatörlerin çarpanlara ayırma yöntemiyle çözün:',
     problemMath: "y'' - y = 2\\cos x",
     steps: [
@@ -156,7 +156,7 @@ export const operatorFactorizationExamples: WorkedExample[] = [
 export const reductionOfOrderExamples: WorkedExample[] = [
   {
     id: 'reduction-of-order-ex-1',
-    source: 'diff eq 26 27 11 .pdf, s. 8',
+    source: 'Ders 11, s. 8',
     problem:
       '$y_1 = x$ fonksiyonunun aşağıdaki denklemin bir çözümü olduğunu bilerek mertebe indirgeme yöntemiyle genel çözümü bulun:',
     problemMath: "x^2 y'' - 4xy' + 4y = 0, \\qquad y_1 = x",
@@ -187,7 +187,7 @@ export const reductionOfOrderExamples: WorkedExample[] = [
   },
   {
     id: 'reduction-of-order-ex-2',
-    source: 'diff eq 26 27 11 .pdf, s. 9',
+    source: 'Ders 11, s. 9',
     problem:
       '$y_1 = e^x$ fonksiyonunun denklemin homojen kısmının bir çözümü olduğunu bilerek genel çözümü bulun:',
     problemMath: "xy'' + 2(1 - x)y' + (x - 2)y = 2e^x, \\qquad y_1 = e^x",
@@ -212,7 +212,7 @@ export const reductionOfOrderExamples: WorkedExample[] = [
   },
   {
     id: 'reduction-of-order-ex-3',
-    source: 'diff eq 26 27 11 .pdf, s. 10',
+    source: 'Ders 11, s. 10',
     problem: '$y_1 = e^x$ fonksiyonunun denklemin bir çözümü olduğunu bilerek genel çözümü bulun:',
     problemMath: "xy'' - (x + 2)y' + 2y = 0, \\qquad y_1 = e^x",
     steps: [
@@ -236,7 +236,7 @@ export const reductionOfOrderExamples: WorkedExample[] = [
   },
   {
     id: 'reduction-of-order-ex-4',
-    source: 'diff eq 26 27 11 .pdf, s. 11',
+    source: 'Ders 11, s. 11',
     problem: '$y_1 = x$ fonksiyonunun homojen kısmın bir çözümü olduğunu bilerek genel çözümü bulun ($x > 0$):',
     problemMath: "x^2 y'' - xy' + y = x, \\qquad y_1 = x",
     steps: [
@@ -260,7 +260,7 @@ export const reductionOfOrderExamples: WorkedExample[] = [
   },
   {
     id: 'reduction-of-order-ex-5',
-    source: 'diff eq 26 27 11 .pdf, s. 12',
+    source: 'Ders 11, s. 12',
     problem: '$y_1 = x^2$ fonksiyonunun homojen kısmın bir çözümü olduğunu bilerek genel çözümü bulun:',
     problemMath: "x^2 y'' + xy' - 4y = -6x - 4, \\qquad y_1 = x^2",
     steps: [
